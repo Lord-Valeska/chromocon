@@ -1,0 +1,199 @@
+{
+  "n_perm": 100,
+  "seed": 20261124,
+  "null": "Shuffle finite O/E values within each genomic offset, then recompute the selected PC.",
+  "chromosomes": [
+    {
+      "chrom": "chr1",
+      "definition": "all_pairs",
+      "observed_saddle": 0.5964683264058965,
+      "null_saddle_95": 0.05762825211583325,
+      "n_null_saddle_ge_observed": 0,
+      "passed": true
+    },
+    {
+      "chrom": "chr2",
+      "definition": "all_pairs",
+      "observed_saddle": 0.5380462982395414,
+      "null_saddle_95": 0.05008580392094526,
+      "n_null_saddle_ge_observed": 0,
+      "passed": true
+    },
+    {
+      "chrom": "chr3",
+      "definition": "all_pairs",
+      "observed_saddle": 0.48958070953226884,
+      "null_saddle_95": 0.05518938638600497,
+      "n_null_saddle_ge_observed": 0,
+      "passed": true
+    },
+    {
+      "chrom": "chr4",
+      "definition": "all_pairs",
+      "observed_saddle": 0.39507740496158256,
+      "null_saddle_95": 0.04950753464574051,
+      "n_null_saddle_ge_observed": 0,
+      "passed": true
+    },
+    {
+      "chrom": "chr5",
+      "definition": "all_pairs",
+      "observed_saddle": 0.4711143346092,
+      "null_saddle_95": 0.05555601739120354,
+      "n_null_saddle_ge_observed": 0,
+      "passed": true
+    },
+    {
+      "chrom": "chr6",
+      "definition": "all_pairs",
+      "observed_saddle": 0.5544046995627085,
+      "null_saddle_95": 0.06263402661420363,
+      "n_null_saddle_ge_observed": 0,
+      "passed": true
+    },
+    {
+      "chrom": "chr7",
+      "definition": "all_pairs",
+      "observed_saddle": 0.604499268135035,
+      "null_saddle_95": 0.06895457811413724,
+      "n_null_saddle_ge_observed": 0,
+      "passed": true
+    },
+    {
+      "chrom": "chr8",
+      "definition": "all_pairs",
+      "observed_saddle": 0.5083335278839822,
+      "null_saddle_95": 0.06297037434400593,
+      "n_null_saddle_ge_observed": 0,
+      "passed": true
+    },
+    {
+      "chrom": "chr9",
+      "definition": "all_pairs",
+      "observed_saddle": 0.5773239297939976,
+      "null_saddle_95": 0.08833057937115135,
+      "n_null_saddle_ge_observed": 0,
+      "passed": true
+    },
+    {
+      "chrom": "chr10",
+      "definition": "all_pairs",
+      "observed_saddle": 0.659815830062753,
+      "null_saddle_95": 0.08729283125907221,
+      "n_null_saddle_ge_observed": 0,
+      "passed": true
+    },
+    {
+      "chrom": "chr11",
+      "definition": "all_pairs",
+      "observed_saddle": 0.6914356960011638,
+      "null_saddle_95": 0.08277190724658358,
+      "n_null_saddle_ge_observed": 0,
+      "passed": true
+    },
+    {
+      "chrom": "chr12",
+      "definition": "all_pairs",
+      "observed_saddle": 0.6136958127483152,
+      "null_saddle_95": 0.07437818354400809,
+      "n_null_saddle_ge_observed": 0,
+      "passed": true
+    },
+    {
+      "chrom": "chr13",
+      "definition": "all_pairs",
+      "observed_saddle": 0.4711367953224299,
+      "null_saddle_95": 0.07304437420778936,
+      "n_null_saddle_ge_observed": 0,
+      "passed": true
+    },
+    {
+      "chrom": "chr14",
+      "definition": "all_pairs",
+      "observed_saddle": 0.6176560497183016,
+      "null_saddle_95": 0.08971860110920447,
+      "n_null_saddle_ge_observed": 0,
+      "passed": true
+    },
+    {
+      "chrom": "chr15",
+      "definition": "all_pairs",
+      "observed_saddle": 0.8051987099324358,
+      "null_saddle_95": 0.11827094538131111,
+      "n_null_saddle_ge_observed": 0,
+      "passed": true
+    },
+    {
+      "chrom": "chr16",
+      "definition": "all_pairs",
+      "observed_saddle": 0.8507494940624521,
+      "null_saddle_95": 0.13682909516874486,
+      "n_null_saddle_ge_observed": 0,
+      "passed": true
+    },
+    {
+      "chrom": "chr17",
+      "definition": "all_pairs",
+      "observed_saddle": 0.8825100855771524,
+      "null_saddle_95": 0.12791591947651437,
+      "n_null_saddle_ge_observed": 0,
+      "passed": true
+    },
+    {
+      "chrom": "chr18",
+      "definition": "all_pairs",
+      "observed_saddle": 0.5601393519674973,
+      "null_saddle_95": 0.09231478673157562,
+      "n_null_saddle_ge_observed": 0,
+      "passed": true
+    },
+    {
+      "chrom": "chr19",
+      "definition": "all_pairs",
+      "observed_saddle": 0.8095293934848733,
+      "null_saddle_95": 0.1434869865498308,
+      "n_null_saddle_ge_observed": 0,
+      "passed": true
+    },
+    {
+      "chrom": "chr20",
+      "definition": "all_pairs",
+      "observed_saddle": 0.7879327692859315,
+      "null_saddle_95": 0.1428857270551154,
+      "n_null_saddle_ge_observed": 0,
+      "passed": true
+    },
+    {
+      "chrom": "chr21",
+      "definition": "all_pairs",
+      "observed_saddle": 0.7890621991242531,
+      "null_saddle_95": 0.20407664467460462,
+      "n_null_saddle_ge_observed": 0,
+      "passed": true
+    },
+    {
+      "chrom": "chr22",
+      "definition": "all_pairs",
+      "observed_saddle": 0.6670573546459393,
+      "null_saddle_95": 0.16551238495591275,
+      "n_null_saddle_ge_observed": 0,
+      "passed": true
+    },
+    {
+      "chrom": "chrX",
+      "definition": "all_pairs",
+      "observed_saddle": 0.3549756383665044,
+      "null_saddle_95": 0.05671907510563849,
+      "n_null_saddle_ge_observed": 0,
+      "passed": true
+    },
+    {
+      "chrom": "chrY",
+      "definition": "all_pairs",
+      "observed_saddle": 0.3461091655349204,
+      "null_saddle_95": 0.23659696991852375,
+      "n_null_saddle_ge_observed": 0,
+      "passed": true
+    }
+  ]
+}

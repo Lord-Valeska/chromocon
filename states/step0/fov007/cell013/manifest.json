@@ -1,0 +1,482 @@
+{
+  "P0_UNTESTED": true,
+  "architecture": "CCMP_V4_N_PROTECTED_MULTILEVEL_SLP",
+  "blocker_count": 0,
+  "cell_key": "fov007/cell013",
+  "coordinates": "physical XYZ in micrometers; genomic knots in hg38 bp",
+  "copies": [
+    {
+      "chromosome": "chr1",
+      "coeff_key": "chr1_c0__coeff",
+      "copy": 0,
+      "degree": 3,
+      "has_vlocal": false,
+      "knots_key": "chr1_c0__knots",
+      "n_coeff": 499,
+      "source_state_sha256": "6bd96b6cbe450c3375d25ebc1580b2be1425c4f0abe14223f300f62eddd8e69a"
+    },
+    {
+      "chromosome": "chr1",
+      "coeff_key": "chr1_c1__coeff",
+      "copy": 1,
+      "degree": 3,
+      "has_vlocal": false,
+      "knots_key": "chr1_c1__knots",
+      "n_coeff": 499,
+      "source_state_sha256": "86cd579049a8493d933e03f13fd7978a33afadded71e69033baf56be0238a38a"
+    },
+    {
+      "chromosome": "chr2",
+      "coeff_key": "chr2_c0__coeff",
+      "copy": 0,
+      "degree": 3,
+      "has_vlocal": false,
+      "knots_key": "chr2_c0__knots",
+      "n_coeff": 487,
+      "source_state_sha256": "b8ce5dd7e94c156f318da677f53b53241d92ab24d5c40f6d3a29ac21b210f14a"
+    },
+    {
+      "chromosome": "chr2",
+      "coeff_key": "chr2_c1__coeff",
+      "copy": 1,
+      "degree": 3,
+      "has_vlocal": false,
+      "knots_key": "chr2_c1__knots",
+      "n_coeff": 487,
+      "source_state_sha256": "bd7b636a8d50f6034b925b5de79728075c9dcdde3b53880823a92d6b2686b200"
+    },
+    {
+      "chromosome": "chr3",
+      "coeff_key": "chr3_c0__coeff",
+      "copy": 0,
+      "degree": 3,
+      "has_vlocal": false,
+      "knots_key": "chr3_c0__knots",
+      "n_coeff": 399,
+      "source_state_sha256": "046cb8c78e7e5e59ac937da2dce1c1038de28dd13637860557269b65d386167b"
+    },
+    {
+      "chromosome": "chr3",
+      "coeff_key": "chr3_c1__coeff",
+      "copy": 1,
+      "degree": 3,
+      "has_vlocal": false,
+      "knots_key": "chr3_c1__knots",
+      "n_coeff": 399,
+      "source_state_sha256": "b29db239a856b94fd3aa1c8d1f598f96bb3f5782fe6354c6084248cf88f71cb2"
+    },
+    {
+      "chromosome": "chr4",
+      "coeff_key": "chr4_c0__coeff",
+      "copy": 0,
+      "degree": 3,
+      "has_vlocal": false,
+      "knots_key": "chr4_c0__knots",
+      "n_coeff": 383,
+      "source_state_sha256": "f404e5a8885dd2e282ebf003a26f0460d8248f8aeba4c8d3e8e62dd5f42c218d"
+    },
+    {
+      "chromosome": "chr4",
+      "coeff_key": "chr4_c1__coeff",
+      "copy": 1,
+      "degree": 3,
+      "has_vlocal": false,
+      "knots_key": "chr4_c1__knots",
+      "n_coeff": 383,
+      "source_state_sha256": "fefbedabcf0085c7eeeb733d9aa8e72e2820abb88b9278076204bdaf1d6e55cf"
+    },
+    {
+      "chromosome": "chr5",
+      "coeff_key": "chr5_c0__coeff",
+      "copy": 0,
+      "degree": 3,
+      "has_vlocal": false,
+      "knots_key": "chr5_c0__knots",
+      "n_coeff": 367,
+      "source_state_sha256": "49cf47e52d9314e89a8e9c08711fb2d742711e27cf508cfaf0ef26daa6b49b27"
+    },
+    {
+      "chromosome": "chr5",
+      "coeff_key": "chr5_c1__coeff",
+      "copy": 1,
+      "degree": 3,
+      "has_vlocal": false,
+      "knots_key": "chr5_c1__knots",
+      "n_coeff": 367,
+      "source_state_sha256": "3b5ae882c8f787a56605cb087a89991a40a41c73778955a7dab39f2c949bb290"
+    },
+    {
+      "chromosome": "chr6",
+      "coeff_key": "chr6_c0__coeff",
+      "copy": 0,
+      "degree": 3,
+      "has_vlocal": false,
+      "knots_key": "chr6_c0__knots",
+      "n_coeff": 343,
+      "source_state_sha256": "41ad11443c707ffc0fc7ac7cc31b7298915e18b9ae9f55ad168ce397539dd820"
+    },
+    {
+      "chromosome": "chr6",
+      "coeff_key": "chr6_c1__coeff",
+      "copy": 1,
+      "degree": 3,
+      "has_vlocal": false,
+      "knots_key": "chr6_c1__knots",
+      "n_coeff": 343,
+      "source_state_sha256": "4cdbd2ca680457798b42e704b551f335aaf0f631f0e636aea13dc7f5797c1cb1"
+    },
+    {
+      "chromosome": "chr7",
+      "coeff_key": "chr7_c0__coeff",
+      "copy": 0,
+      "degree": 3,
+      "has_vlocal": false,
+      "knots_key": "chr7_c0__knots",
+      "n_coeff": 323,
+      "source_state_sha256": "ed4b457d8b997240013e9306e61bda4a16f6c4aa8e3a7c88e585441230142425"
+    },
+    {
+      "chromosome": "chr7",
+      "coeff_key": "chr7_c1__coeff",
+      "copy": 1,
+      "degree": 3,
+      "has_vlocal": false,
+      "knots_key": "chr7_c1__knots",
+      "n_coeff": 323,
+      "source_state_sha256": "dc0bfcdca9f5dc2f3629b581bdaf1ba8ed540df28f30c242f53e72d27d8da6d6"
+    },
+    {
+      "chromosome": "chr8",
+      "coeff_key": "chr8_c0__coeff",
+      "copy": 0,
+      "degree": 3,
+      "has_vlocal": false,
+      "knots_key": "chr8_c0__knots",
+      "n_coeff": 295,
+      "source_state_sha256": "61612b3d38e3a93623483a5a58af464693b32a34afbd0c9bf5046a66dc22dbe6"
+    },
+    {
+      "chromosome": "chr8",
+      "coeff_key": "chr8_c1__coeff",
+      "copy": 1,
+      "degree": 3,
+      "has_vlocal": false,
+      "knots_key": "chr8_c1__knots",
+      "n_coeff": 295,
+      "source_state_sha256": "7d3033fc1880a1dc2d0b861006f496635ca9f59add5554b40445497c3de0bdff"
+    },
+    {
+      "chromosome": "chr9",
+      "coeff_key": "chr9_c0__coeff",
+      "copy": 0,
+      "degree": 3,
+      "has_vlocal": false,
+      "knots_key": "chr9_c0__knots",
+      "n_coeff": 279,
+      "source_state_sha256": "6486710c529d0a0f7661faf1744dce863b6f0d43bf7ad8b07725043e72417cdd"
+    },
+    {
+      "chromosome": "chr9",
+      "coeff_key": "chr9_c1__coeff",
+      "copy": 1,
+      "degree": 3,
+      "has_vlocal": false,
+      "knots_key": "chr9_c1__knots",
+      "n_coeff": 279,
+      "source_state_sha256": "83141766dbe728aa03913cb60deb1ace6f7e6b74386f5b23334b434429f5db10"
+    },
+    {
+      "chromosome": "chr10",
+      "coeff_key": "chr10_c0__coeff",
+      "copy": 0,
+      "degree": 3,
+      "has_vlocal": false,
+      "knots_key": "chr10_c0__knots",
+      "n_coeff": 271,
+      "source_state_sha256": "53fde602ad902a7791e39061d717ef2ccc9af2e39d642aeaeb6d734617beecf1"
+    },
+    {
+      "chromosome": "chr10",
+      "coeff_key": "chr10_c1__coeff",
+      "copy": 1,
+      "degree": 3,
+      "has_vlocal": false,
+      "knots_key": "chr10_c1__knots",
+      "n_coeff": 271,
+      "source_state_sha256": "870159300db88ae5a01a4b9c4513ed3fdfa6e92f13f8cb5644e09df4c68bb964"
+    },
+    {
+      "chromosome": "chr11",
+      "coeff_key": "chr11_c0__coeff",
+      "copy": 0,
+      "degree": 3,
+      "has_vlocal": false,
+      "knots_key": "chr11_c0__knots",
+      "n_coeff": 275,
+      "source_state_sha256": "4e08792e87a97f8bb713ad471d4664ab9dfab58f6e54a42b72a6407af0d43665"
+    },
+    {
+      "chromosome": "chr11",
+      "coeff_key": "chr11_c1__coeff",
+      "copy": 1,
+      "degree": 3,
+      "has_vlocal": false,
+      "knots_key": "chr11_c1__knots",
+      "n_coeff": 275,
+      "source_state_sha256": "520750b8330194e96a85a821942e324528fcb3ade50dd6b43f0e215b35eade1d"
+    },
+    {
+      "chromosome": "chr12",
+      "coeff_key": "chr12_c0__coeff",
+      "copy": 0,
+      "degree": 3,
+      "has_vlocal": false,
+      "knots_key": "chr12_c0__knots",
+      "n_coeff": 271,
+      "source_state_sha256": "5bea50fa35d6390f7784fde135c6abf055e1184ed8ffbbcbdb756c9833974b65"
+    },
+    {
+      "chromosome": "chr12",
+      "coeff_key": "chr12_c1__coeff",
+      "copy": 1,
+      "degree": 3,
+      "has_vlocal": false,
+      "knots_key": "chr12_c1__knots",
+      "n_coeff": 271,
+      "source_state_sha256": "a34fe421a97e5eb9c1fc53068fc30a806b3a05f015fdda2519dc1df7b5c34508"
+    },
+    {
+      "chromosome": "chr13",
+      "coeff_key": "chr13_c0__coeff",
+      "copy": 0,
+      "degree": 3,
+      "has_vlocal": false,
+      "knots_key": "chr13_c0__knots",
+      "n_coeff": 231,
+      "source_state_sha256": "19d57cb2056ba87ccd43ca470dec73e898ee12b06af9fb8e252e2a0cfbcfe0fe"
+    },
+    {
+      "chromosome": "chr13",
+      "coeff_key": "chr13_c1__coeff",
+      "copy": 1,
+      "degree": 3,
+      "has_vlocal": false,
+      "knots_key": "chr13_c1__knots",
+      "n_coeff": 231,
+      "source_state_sha256": "6a60005e06645aa75b227c6b6bc6aa504027acce2c3033c90eafa6d0ebcc1899"
+    },
+    {
+      "chromosome": "chr14",
+      "coeff_key": "chr14_c0__coeff",
+      "copy": 0,
+      "degree": 3,
+      "has_vlocal": false,
+      "knots_key": "chr14_c0__knots",
+      "n_coeff": 219,
+      "source_state_sha256": "a03e7a5351ed1c7b63cc587073ba13bb26edecad8bce2c1c32f285e6e045e899"
+    },
+    {
+      "chromosome": "chr14",
+      "coeff_key": "chr14_c1__coeff",
+      "copy": 1,
+      "degree": 3,
+      "has_vlocal": false,
+      "knots_key": "chr14_c1__knots",
+      "n_coeff": 219,
+      "source_state_sha256": "0878b649abadcf5c73e4922f455dea6985dbf95054a501e92f19a845d80342a4"
+    },
+    {
+      "chromosome": "chr15",
+      "coeff_key": "chr15_c0__coeff",
+      "copy": 0,
+      "degree": 3,
+      "has_vlocal": false,
+      "knots_key": "chr15_c0__knots",
+      "n_coeff": 207,
+      "source_state_sha256": "070d203a89d63c4f201eb5058f1d950d4eba980a6726d443f34424e71511d50f"
+    },
+    {
+      "chromosome": "chr15",
+      "coeff_key": "chr15_c1__coeff",
+      "copy": 1,
+      "degree": 3,
+      "has_vlocal": false,
+      "knots_key": "chr15_c1__knots",
+      "n_coeff": 207,
+      "source_state_sha256": "0971c347eff3e855da63e975c8ac98dc34a2286b2786bb055c9ddaa11cd10c4d"
+    },
+    {
+      "chromosome": "chr16",
+      "coeff_key": "chr16_c0__coeff",
+      "copy": 0,
+      "degree": 3,
+      "has_vlocal": false,
+      "knots_key": "chr16_c0__knots",
+      "n_coeff": 183,
+      "source_state_sha256": "0f73ddad17ada631c74ddb8f7d512ace5ed889b6adcfc8fb81bd9111b31b7445"
+    },
+    {
+      "chromosome": "chr16",
+      "coeff_key": "chr16_c1__coeff",
+      "copy": 1,
+      "degree": 3,
+      "has_vlocal": false,
+      "knots_key": "chr16_c1__knots",
+      "n_coeff": 183,
+      "source_state_sha256": "3ea6499f33be60bd0c6e7950fe7156180efe7bdabc32f8b621818401749fd9fa"
+    },
+    {
+      "chromosome": "chr17",
+      "coeff_key": "chr17_c0__coeff",
+      "copy": 0,
+      "degree": 3,
+      "has_vlocal": false,
+      "knots_key": "chr17_c0__knots",
+      "n_coeff": 171,
+      "source_state_sha256": "e2a8f80cea05911e68bc1e1cb0e44d45180dbe41a7eb4846cc40a162b6c95002"
+    },
+    {
+      "chromosome": "chr17",
+      "coeff_key": "chr17_c1__coeff",
+      "copy": 1,
+      "degree": 3,
+      "has_vlocal": false,
+      "knots_key": "chr17_c1__knots",
+      "n_coeff": 171,
+      "source_state_sha256": "c281b0098d2d63fd2fa2326bd16fba024c7a45e0b4c0037b95f6a41519bc1c8b"
+    },
+    {
+      "chromosome": "chr18",
+      "coeff_key": "chr18_c0__coeff",
+      "copy": 0,
+      "degree": 3,
+      "has_vlocal": false,
+      "knots_key": "chr18_c0__knots",
+      "n_coeff": 163,
+      "source_state_sha256": "a11680d7e8fb5c6b7fe47af19eb4e47a91f38932069c1e51d94ba27a834b8d6f"
+    },
+    {
+      "chromosome": "chr18",
+      "coeff_key": "chr18_c1__coeff",
+      "copy": 1,
+      "degree": 3,
+      "has_vlocal": false,
+      "knots_key": "chr18_c1__knots",
+      "n_coeff": 163,
+      "source_state_sha256": "3e69d39459b444e5fd6e3d3f2b2b357c611ab84edcf713890c65ff037d40f18a"
+    },
+    {
+      "chromosome": "chr19",
+      "coeff_key": "chr19_c0__coeff",
+      "copy": 0,
+      "degree": 3,
+      "has_vlocal": false,
+      "knots_key": "chr19_c0__knots",
+      "n_coeff": 119,
+      "source_state_sha256": "6075fe4159256d91d72bbcca65fc1d3b1f4cb2c9c06f7f7f8fd7abf944001236"
+    },
+    {
+      "chromosome": "chr19",
+      "coeff_key": "chr19_c1__coeff",
+      "copy": 1,
+      "degree": 3,
+      "has_vlocal": false,
+      "knots_key": "chr19_c1__knots",
+      "n_coeff": 119,
+      "source_state_sha256": "bc41d9eed708e071823362672aee9e4329eebe969ecfda73520bf8448f200154"
+    },
+    {
+      "chromosome": "chr20",
+      "coeff_key": "chr20_c0__coeff",
+      "copy": 0,
+      "degree": 3,
+      "has_vlocal": false,
+      "knots_key": "chr20_c0__knots",
+      "n_coeff": 131,
+      "source_state_sha256": "38d41f1cc5958ce67d46bbc7b0fdc5f043585031c4dc0d8067704924ab6af947"
+    },
+    {
+      "chromosome": "chr20",
+      "coeff_key": "chr20_c1__coeff",
+      "copy": 1,
+      "degree": 3,
+      "has_vlocal": false,
+      "knots_key": "chr20_c1__knots",
+      "n_coeff": 131,
+      "source_state_sha256": "a193fd5686213c271e4937ca8c90227b774b5e54ae44be8a586d9cc2bfd27a77"
+    },
+    {
+      "chromosome": "chr21",
+      "coeff_key": "chr21_c0__coeff",
+      "copy": 0,
+      "degree": 3,
+      "has_vlocal": false,
+      "knots_key": "chr21_c0__knots",
+      "n_coeff": 95,
+      "source_state_sha256": "063ab42ca43c8b45343bc85fa1aff6d6fbe540d215e870343c3b09022c41b0cd"
+    },
+    {
+      "chromosome": "chr21",
+      "coeff_key": "chr21_c1__coeff",
+      "copy": 1,
+      "degree": 3,
+      "has_vlocal": false,
+      "knots_key": "chr21_c1__knots",
+      "n_coeff": 95,
+      "source_state_sha256": "ec7462eb096e737527338dd3685f2f6f12df704de27fc8e4c2827d8926f40c7c"
+    },
+    {
+      "chromosome": "chr22",
+      "coeff_key": "chr22_c0__coeff",
+      "copy": 0,
+      "degree": 3,
+      "has_vlocal": false,
+      "knots_key": "chr22_c0__knots",
+      "n_coeff": 103,
+      "source_state_sha256": "55258cecfacb4ef8d071ead678455f78cb81dbf2a064960f78e12f01d9b7193c"
+    },
+    {
+      "chromosome": "chr22",
+      "coeff_key": "chr22_c1__coeff",
+      "copy": 1,
+      "degree": 3,
+      "has_vlocal": false,
+      "knots_key": "chr22_c1__knots",
+      "n_coeff": 103,
+      "source_state_sha256": "2a359923da6ac29e5a4db27a51cf9731cf13cc0ef3e5abe94a8dd93c8f2119f9"
+    },
+    {
+      "chromosome": "chrX",
+      "coeff_key": "chrX_c0__coeff",
+      "copy": 0,
+      "degree": 3,
+      "has_vlocal": false,
+      "knots_key": "chrX_c0__knots",
+      "n_coeff": 315,
+      "source_state_sha256": "2a237bea2cf0cf8e8142a13fffda3a8cecf455eaa26663ad41cce726d51ffceb"
+    },
+    {
+      "chromosome": "chrY",
+      "coeff_key": "chrY_c0__coeff",
+      "copy": 0,
+      "degree": 3,
+      "has_vlocal": false,
+      "knots_key": "chrY_c0__knots",
+      "n_coeff": 119,
+      "source_state_sha256": "b299ef292a10bc0b8f1675c6ab003033ceb5c2cc2e7b23bf61cdbfbe8973c1ec"
+    }
+  ],
+  "curves_sha256": "1a7cba02291b575417551519fe26be8e49d294716911e126db7b51994e93f631",
+  "dependency_lock_sha256": "8955116f2b1fa3d95935b97fb5321ef6f19d1a32e48b9d6781e4ec961c23d6af",
+  "final_replay_pass_count": 46,
+  "init_contract_sha256": "4a3eac987509f2642feb9df9ac17cd60a22e06ff93a53523f1cef40161b3e78f",
+  "n_copies": 46,
+  "representation": "clamped cubic B-spline, actual full knots and final coefficients; Vlocal optional P/U/C/base_knots",
+  "schema": "chromocon_step0_v1",
+  "source_freeze_sha256": "ef286c029f96593126844faff792c56d869c1c64fd41f9eb983b2166d2a686a2",
+  "source_output": "reports/production_integration/remaining9/fov007_cell013",
+  "source_scores_sha256": "5105e6eaf41d16cd58595690f7eb89430d4f184ba5cdd75e3045eb17bd380fad",
+  "source_version": 190,
+  "status": "ACCEPTED",
+  "validation_class": "ALL_DATA_QC_LABEL_CONDITIONED_DEVELOPMENT_VALIDATION"
+}

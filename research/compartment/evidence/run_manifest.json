@@ -1,0 +1,13 @@
+{
+  "frozen_sha256": "3ef1b6ef3f791d3109046203d50ff193cedb7bfc63f54a1769efe8418591d00b",
+  "mcool_sha256": "33e7349a021e0a77a0ca2f35792d1c35534a54a5cac179d2376965bdf6b7aa44",
+  "candidate_sha256": "1f6fdad95f6b535f758ab4118e3a1a03cc1efc263973018b8870601874968935",
+  "cooltools": "0.7.1",
+  "expected": "mean of balanced contacts over all valid-valid pairs at the same genomic bin offset, including zeros",
+  "cooltools_max_rel_expected": 5.438964481960187e-16,
+  "orientation": "GC correlation positive and gene-density correlation > 0.15",
+  "chrY_rule": "valid fraction < 0.5 is resolved only on non-isolated bins when the null, GC, gene density and jackknife pass",
+  "isolated_bin": "nearest other valid bin > 5 Mb is excluded from the call",
+  "kappa": "not computed",
+  "recommendation": "all_pairs"
+}

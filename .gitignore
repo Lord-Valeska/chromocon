@@ -1,1 +1,63 @@
+# Raw and derived scientific data. Kept on disk, not in Git.
 data/
+prepared/
+
+# Conditional samples, reference banks, and generation caches.
+states/ccmp_generation/
+
+# Step0 numerical assets. Keep the registry and lightweight manifests.
+states/step0/**
+!states/step0/
+!states/step0/**/
+!states/step0/registry.csv
+!states/step0/**/manifest.json
+
+# Run products, historical experiments, checkpoints, and large evidence.
+# Keep only the official Step0 evaluation trio.
+reports/**
+!reports/production_integration/
+!reports/production_integration/step0_fixed_qc_evaluation/
+!reports/production_integration/step0_fixed_qc_evaluation/summary.json
+!reports/production_integration/step0_fixed_qc_evaluation/pre_eval_lock.json
+!reports/production_integration/step0_fixed_qc_evaluation/heldout_rows.csv
+
+# Regenerable caches. The locked production steric.so is not one of these.
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.py[cod]
+*.egg-info/
+*.o
+*.a
+
+# Large arrays and visualization products outside the source tree.
+*.npz
+*.npy
+*.pt
+*.pth
+*.parquet
+*.tif
+*.tiff
+*.png
+*.pdf
+
+# Temporary packages, downloads, and logs.
+*.tar
+*.tar.zst
+*.tar.gz
+*.zip
+*.log
+
+# Local environments, editor state, and credentials.
+.venv/
+venv/
+.env
+.env.*
+*.pem
+.idea/
+.vscode/
+*.swp
+.cursor/*
+!.cursor/rules/
+!.cursor/rules/**

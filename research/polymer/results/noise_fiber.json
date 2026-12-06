@@ -1,0 +1,842 @@
+{
+ "bintu2018_IMR90_chr21_28-30Mb|raw": {
+  "x": {
+   "A": 0.13639464934491452,
+   "beta": 0.7164084702734607,
+   "nugget_msd": 0.035531888796421954,
+   "sigma_loc_um": 0.13328895077316416,
+   "msd_30kb": 0.04542149912904743
+  },
+  "y": {
+   "A": 0.13309566066347472,
+   "beta": 0.6900890643538082,
+   "nugget_msd": 0.033823296655632065,
+   "sigma_loc_um": 0.13004479354367107,
+   "msd_30kb": 0.04478780934231519
+  },
+  "z": {
+   "A": 0.11935889621973865,
+   "beta": 0.614804233681207,
+   "nugget_msd": 0.030307444202316517,
+   "sigma_loc_um": 0.1231004553247398,
+   "msd_30kb": 0.04277776300455516
+  }
+ },
+ "bintu2018_IMR90_chr21_28-30Mb|clean": {
+  "x": {
+   "A": 0.13692636063279087,
+   "beta": 0.700056517806071,
+   "nugget_msd": 0.013310635899883343,
+   "sigma_loc_um": 0.0815801320784765,
+   "msd_30kb": 0.02380870833277427
+  },
+  "y": {
+   "A": 0.13298896086591067,
+   "beta": 0.686460474650912,
+   "nugget_msd": 0.01256837043575243,
+   "sigma_loc_um": 0.07927285296919882,
+   "msd_30kb": 0.023435462030440057
+  },
+  "z": {
+   "A": 0.12060086320835041,
+   "beta": 0.5797518116324984,
+   "nugget_msd": 0.01070468356274893,
+   "sigma_loc_um": 0.07315970052819014,
+   "msd_30kb": 0.025179603353504453
+  }
+ },
+ "bintu2018_IMR90_chr21_18-20Mb|raw": {
+  "x": {
+   "A": 0.1693745813669147,
+   "beta": 0.3975070288015719,
+   "nugget_msd": 0.03506653640901055,
+   "sigma_loc_um": 0.13241324784365527,
+   "msd_30kb": 0.07715555073221038
+  },
+  "y": {
+   "A": 0.17270171349384952,
+   "beta": 0.3778857084345219,
+   "nugget_msd": 0.0318487534211416,
+   "sigma_loc_um": 0.12619182505444163,
+   "msd_30kb": 0.0781656824475765
+  },
+  "z": {
+   "A": 0.06776256201133556,
+   "beta": 0.1584544760324705,
+   "nugget_msd": 0.0037998656020811978,
+   "sigma_loc_um": 0.04358821860366169,
+   "msd_30kb": 0.042157026070814715
+  }
+ },
+ "bintu2018_IMR90_chr21_18-20Mb|clean": {
+  "x": {
+   "A": 0.16976381619148223,
+   "beta": 0.4138530096772812,
+   "nugget_msd": 6.676483610574955e-07,
+   "sigma_loc_um": 0.0005777751989560886,
+   "msd_30kb": 0.03999978268961483
+  },
+  "y": {
+   "A": 0.17016279780566965,
+   "beta": 0.4091630638163725,
+   "nugget_msd": 5.796601354193716e-08,
+   "sigma_loc_um": 0.00017024396250959556,
+   "msd_30kb": 0.04040635522980663
+  },
+  "z": {
+   "A": 0.05861362602527898,
+   "beta": 0.21756803130689784,
+   "nugget_msd": 1.6894084162197893e-06,
+   "sigma_loc_um": 0.0009190779118822814,
+   "msd_30kb": 0.02641240493113778
+  }
+ },
+ "bintu2018_IMR90_chr21_28-30Mb_cellcycle|raw": {
+  "x": {
+   "A": 0.14635688659122167,
+   "beta": 0.7190237016572157,
+   "nugget_msd": 0.038586777736557394,
+   "sigma_loc_um": 0.13890064387280102,
+   "msd_30kb": 0.049596771908044957
+  },
+  "y": {
+   "A": 0.1455315009901204,
+   "beta": 0.70334398343754,
+   "nugget_msd": 0.03748130303921293,
+   "sigma_loc_um": 0.13689649929638983,
+   "msd_30kb": 0.049320235097208974
+  },
+  "z": {
+   "A": 0.09653690307222956,
+   "beta": 0.5745990554250443,
+   "nugget_msd": 0.031048769496960633,
+   "sigma_loc_um": 0.12459688900000801,
+   "msd_30kb": 0.043396999634219335
+  }
+ },
+ "bintu2018_IMR90_chr21_28-30Mb_cellcycle|clean": {
+  "x": {
+   "A": 0.1441378386766838,
+   "beta": 0.70556980705518,
+   "nugget_msd": 0.012981671652137433,
+   "sigma_loc_um": 0.08056572364268018,
+   "msd_30kb": 0.024209038577400314
+  },
+  "y": {
+   "A": 0.14110680350020488,
+   "beta": 0.693050354283527,
+   "nugget_msd": 0.01237132303297472,
+   "sigma_loc_um": 0.07864897657622355,
+   "msd_30kb": 0.024011717152146516
+  },
+  "z": {
+   "A": 0.09578424298686983,
+   "beta": 0.5058487937847989,
+   "nugget_msd": 0.008061449472726061,
+   "sigma_loc_um": 0.0634879889141484,
+   "msd_30kb": 0.023630559060447216
+  }
+ },
+ "ideal_chain_grid": [
+  {
+   "kappa_fiber": 10,
+   "kuhn_nm": 60,
+   "s_Mb": 0.03,
+   "contour_um": 3.0,
+   "R_ideal_um": 0.4242640687119285
+  },
+  {
+   "kappa_fiber": 10,
+   "kuhn_nm": 60,
+   "s_Mb": 0.5,
+   "contour_um": 50.0,
+   "R_ideal_um": 1.7320508075688772
+  },
+  {
+   "kappa_fiber": 10,
+   "kuhn_nm": 60,
+   "s_Mb": 2.0,
+   "contour_um": 200.0,
+   "R_ideal_um": 3.4641016151377544
+  },
+  {
+   "kappa_fiber": 10,
+   "kuhn_nm": 60,
+   "s_Mb": 50.0,
+   "contour_um": 5000.0,
+   "R_ideal_um": 17.320508075688775
+  },
+  {
+   "kappa_fiber": 10,
+   "kuhn_nm": 100,
+   "s_Mb": 0.03,
+   "contour_um": 3.0,
+   "R_ideal_um": 0.5477225575051662
+  },
+  {
+   "kappa_fiber": 10,
+   "kuhn_nm": 100,
+   "s_Mb": 0.5,
+   "contour_um": 50.0,
+   "R_ideal_um": 2.23606797749979
+  },
+  {
+   "kappa_fiber": 10,
+   "kuhn_nm": 100,
+   "s_Mb": 2.0,
+   "contour_um": 200.0,
+   "R_ideal_um": 4.47213595499958
+  },
+  {
+   "kappa_fiber": 10,
+   "kuhn_nm": 100,
+   "s_Mb": 50.0,
+   "contour_um": 5000.0,
+   "R_ideal_um": 22.360679774997898
+  },
+  {
+   "kappa_fiber": 10,
+   "kuhn_nm": 200,
+   "s_Mb": 0.03,
+   "contour_um": 3.0,
+   "R_ideal_um": 0.7745966692414834
+  },
+  {
+   "kappa_fiber": 10,
+   "kuhn_nm": 200,
+   "s_Mb": 0.5,
+   "contour_um": 50.0,
+   "R_ideal_um": 3.1622776601683795
+  },
+  {
+   "kappa_fiber": 10,
+   "kuhn_nm": 200,
+   "s_Mb": 2.0,
+   "contour_um": 200.0,
+   "R_ideal_um": 6.324555320336759
+  },
+  {
+   "kappa_fiber": 10,
+   "kuhn_nm": 200,
+   "s_Mb": 50.0,
+   "contour_um": 5000.0,
+   "R_ideal_um": 31.622776601683793
+  },
+  {
+   "kappa_fiber": 10,
+   "kuhn_nm": 300,
+   "s_Mb": 0.03,
+   "contour_um": 3.0,
+   "R_ideal_um": 0.9486832980505138
+  },
+  {
+   "kappa_fiber": 10,
+   "kuhn_nm": 300,
+   "s_Mb": 0.5,
+   "contour_um": 50.0,
+   "R_ideal_um": 3.872983346207417
+  },
+  {
+   "kappa_fiber": 10,
+   "kuhn_nm": 300,
+   "s_Mb": 2.0,
+   "contour_um": 200.0,
+   "R_ideal_um": 7.745966692414834
+  },
+  {
+   "kappa_fiber": 10,
+   "kuhn_nm": 300,
+   "s_Mb": 50.0,
+   "contour_um": 5000.0,
+   "R_ideal_um": 38.72983346207417
+  },
+  {
+   "kappa_fiber": 10,
+   "kuhn_nm": 400,
+   "s_Mb": 0.03,
+   "contour_um": 3.0,
+   "R_ideal_um": 1.0954451150103324
+  },
+  {
+   "kappa_fiber": 10,
+   "kuhn_nm": 400,
+   "s_Mb": 0.5,
+   "contour_um": 50.0,
+   "R_ideal_um": 4.47213595499958
+  },
+  {
+   "kappa_fiber": 10,
+   "kuhn_nm": 400,
+   "s_Mb": 2.0,
+   "contour_um": 200.0,
+   "R_ideal_um": 8.94427190999916
+  },
+  {
+   "kappa_fiber": 10,
+   "kuhn_nm": 400,
+   "s_Mb": 50.0,
+   "contour_um": 5000.0,
+   "R_ideal_um": 44.721359549995796
+  },
+  {
+   "kappa_fiber": 20,
+   "kuhn_nm": 60,
+   "s_Mb": 0.03,
+   "contour_um": 1.5,
+   "R_ideal_um": 0.3
+  },
+  {
+   "kappa_fiber": 20,
+   "kuhn_nm": 60,
+   "s_Mb": 0.5,
+   "contour_um": 25.0,
+   "R_ideal_um": 1.224744871391589
+  },
+  {
+   "kappa_fiber": 20,
+   "kuhn_nm": 60,
+   "s_Mb": 2.0,
+   "contour_um": 100.0,
+   "R_ideal_um": 2.449489742783178
+  },
+  {
+   "kappa_fiber": 20,
+   "kuhn_nm": 60,
+   "s_Mb": 50.0,
+   "contour_um": 2500.0,
+   "R_ideal_um": 12.24744871391589
+  },
+  {
+   "kappa_fiber": 20,
+   "kuhn_nm": 100,
+   "s_Mb": 0.03,
+   "contour_um": 1.5,
+   "R_ideal_um": 0.3872983346207417
+  },
+  {
+   "kappa_fiber": 20,
+   "kuhn_nm": 100,
+   "s_Mb": 0.5,
+   "contour_um": 25.0,
+   "R_ideal_um": 1.5811388300841898
+  },
+  {
+   "kappa_fiber": 20,
+   "kuhn_nm": 100,
+   "s_Mb": 2.0,
+   "contour_um": 100.0,
+   "R_ideal_um": 3.1622776601683795
+  },
+  {
+   "kappa_fiber": 20,
+   "kuhn_nm": 100,
+   "s_Mb": 50.0,
+   "contour_um": 2500.0,
+   "R_ideal_um": 15.811388300841896
+  },
+  {
+   "kappa_fiber": 20,
+   "kuhn_nm": 200,
+   "s_Mb": 0.03,
+   "contour_um": 1.5,
+   "R_ideal_um": 0.5477225575051662
+  },
+  {
+   "kappa_fiber": 20,
+   "kuhn_nm": 200,
+   "s_Mb": 0.5,
+   "contour_um": 25.0,
+   "R_ideal_um": 2.23606797749979
+  },
+  {
+   "kappa_fiber": 20,
+   "kuhn_nm": 200,
+   "s_Mb": 2.0,
+   "contour_um": 100.0,
+   "R_ideal_um": 4.47213595499958
+  },
+  {
+   "kappa_fiber": 20,
+   "kuhn_nm": 200,
+   "s_Mb": 50.0,
+   "contour_um": 2500.0,
+   "R_ideal_um": 22.360679774997898
+  },
+  {
+   "kappa_fiber": 20,
+   "kuhn_nm": 300,
+   "s_Mb": 0.03,
+   "contour_um": 1.5,
+   "R_ideal_um": 0.6708203932499369
+  },
+  {
+   "kappa_fiber": 20,
+   "kuhn_nm": 300,
+   "s_Mb": 0.5,
+   "contour_um": 25.0,
+   "R_ideal_um": 2.7386127875258306
+  },
+  {
+   "kappa_fiber": 20,
+   "kuhn_nm": 300,
+   "s_Mb": 2.0,
+   "contour_um": 100.0,
+   "R_ideal_um": 5.477225575051661
+  },
+  {
+   "kappa_fiber": 20,
+   "kuhn_nm": 300,
+   "s_Mb": 50.0,
+   "contour_um": 2500.0,
+   "R_ideal_um": 27.386127875258307
+  },
+  {
+   "kappa_fiber": 20,
+   "kuhn_nm": 400,
+   "s_Mb": 0.03,
+   "contour_um": 1.5,
+   "R_ideal_um": 0.7745966692414834
+  },
+  {
+   "kappa_fiber": 20,
+   "kuhn_nm": 400,
+   "s_Mb": 0.5,
+   "contour_um": 25.0,
+   "R_ideal_um": 3.1622776601683795
+  },
+  {
+   "kappa_fiber": 20,
+   "kuhn_nm": 400,
+   "s_Mb": 2.0,
+   "contour_um": 100.0,
+   "R_ideal_um": 6.324555320336759
+  },
+  {
+   "kappa_fiber": 20,
+   "kuhn_nm": 400,
+   "s_Mb": 50.0,
+   "contour_um": 2500.0,
+   "R_ideal_um": 31.622776601683793
+  },
+  {
+   "kappa_fiber": 50,
+   "kuhn_nm": 60,
+   "s_Mb": 0.03,
+   "contour_um": 0.6,
+   "R_ideal_um": 0.18973665961010275
+  },
+  {
+   "kappa_fiber": 50,
+   "kuhn_nm": 60,
+   "s_Mb": 0.5,
+   "contour_um": 10.0,
+   "R_ideal_um": 0.7745966692414834
+  },
+  {
+   "kappa_fiber": 50,
+   "kuhn_nm": 60,
+   "s_Mb": 2.0,
+   "contour_um": 40.0,
+   "R_ideal_um": 1.5491933384829668
+  },
+  {
+   "kappa_fiber": 50,
+   "kuhn_nm": 60,
+   "s_Mb": 50.0,
+   "contour_um": 1000.0,
+   "R_ideal_um": 7.745966692414834
+  },
+  {
+   "kappa_fiber": 50,
+   "kuhn_nm": 100,
+   "s_Mb": 0.03,
+   "contour_um": 0.6,
+   "R_ideal_um": 0.2449489742783178
+  },
+  {
+   "kappa_fiber": 50,
+   "kuhn_nm": 100,
+   "s_Mb": 0.5,
+   "contour_um": 10.0,
+   "R_ideal_um": 1.0
+  },
+  {
+   "kappa_fiber": 50,
+   "kuhn_nm": 100,
+   "s_Mb": 2.0,
+   "contour_um": 40.0,
+   "R_ideal_um": 2.0
+  },
+  {
+   "kappa_fiber": 50,
+   "kuhn_nm": 100,
+   "s_Mb": 50.0,
+   "contour_um": 1000.0,
+   "R_ideal_um": 10.0
+  },
+  {
+   "kappa_fiber": 50,
+   "kuhn_nm": 200,
+   "s_Mb": 0.03,
+   "contour_um": 0.6,
+   "R_ideal_um": 0.34641016151377546
+  },
+  {
+   "kappa_fiber": 50,
+   "kuhn_nm": 200,
+   "s_Mb": 0.5,
+   "contour_um": 10.0,
+   "R_ideal_um": 1.4142135623730951
+  },
+  {
+   "kappa_fiber": 50,
+   "kuhn_nm": 200,
+   "s_Mb": 2.0,
+   "contour_um": 40.0,
+   "R_ideal_um": 2.8284271247461903
+  },
+  {
+   "kappa_fiber": 50,
+   "kuhn_nm": 200,
+   "s_Mb": 50.0,
+   "contour_um": 1000.0,
+   "R_ideal_um": 14.142135623730951
+  },
+  {
+   "kappa_fiber": 50,
+   "kuhn_nm": 300,
+   "s_Mb": 0.03,
+   "contour_um": 0.6,
+   "R_ideal_um": 0.4242640687119285
+  },
+  {
+   "kappa_fiber": 50,
+   "kuhn_nm": 300,
+   "s_Mb": 0.5,
+   "contour_um": 10.0,
+   "R_ideal_um": 1.7320508075688772
+  },
+  {
+   "kappa_fiber": 50,
+   "kuhn_nm": 300,
+   "s_Mb": 2.0,
+   "contour_um": 40.0,
+   "R_ideal_um": 3.4641016151377544
+  },
+  {
+   "kappa_fiber": 50,
+   "kuhn_nm": 300,
+   "s_Mb": 50.0,
+   "contour_um": 1000.0,
+   "R_ideal_um": 17.320508075688775
+  },
+  {
+   "kappa_fiber": 50,
+   "kuhn_nm": 400,
+   "s_Mb": 0.03,
+   "contour_um": 0.6,
+   "R_ideal_um": 0.4898979485566356
+  },
+  {
+   "kappa_fiber": 50,
+   "kuhn_nm": 400,
+   "s_Mb": 0.5,
+   "contour_um": 10.0,
+   "R_ideal_um": 2.0
+  },
+  {
+   "kappa_fiber": 50,
+   "kuhn_nm": 400,
+   "s_Mb": 2.0,
+   "contour_um": 40.0,
+   "R_ideal_um": 4.0
+  },
+  {
+   "kappa_fiber": 50,
+   "kuhn_nm": 400,
+   "s_Mb": 50.0,
+   "contour_um": 1000.0,
+   "R_ideal_um": 20.0
+  },
+  {
+   "kappa_fiber": 100,
+   "kuhn_nm": 60,
+   "s_Mb": 0.03,
+   "contour_um": 0.3,
+   "R_ideal_um": 0.1341640786499874
+  },
+  {
+   "kappa_fiber": 100,
+   "kuhn_nm": 60,
+   "s_Mb": 0.5,
+   "contour_um": 5.0,
+   "R_ideal_um": 0.5477225575051661
+  },
+  {
+   "kappa_fiber": 100,
+   "kuhn_nm": 60,
+   "s_Mb": 2.0,
+   "contour_um": 20.0,
+   "R_ideal_um": 1.0954451150103321
+  },
+  {
+   "kappa_fiber": 100,
+   "kuhn_nm": 60,
+   "s_Mb": 50.0,
+   "contour_um": 500.0,
+   "R_ideal_um": 5.477225575051661
+  },
+  {
+   "kappa_fiber": 100,
+   "kuhn_nm": 100,
+   "s_Mb": 0.03,
+   "contour_um": 0.3,
+   "R_ideal_um": 0.17320508075688773
+  },
+  {
+   "kappa_fiber": 100,
+   "kuhn_nm": 100,
+   "s_Mb": 0.5,
+   "contour_um": 5.0,
+   "R_ideal_um": 0.7071067811865476
+  },
+  {
+   "kappa_fiber": 100,
+   "kuhn_nm": 100,
+   "s_Mb": 2.0,
+   "contour_um": 20.0,
+   "R_ideal_um": 1.4142135623730951
+  },
+  {
+   "kappa_fiber": 100,
+   "kuhn_nm": 100,
+   "s_Mb": 50.0,
+   "contour_um": 500.0,
+   "R_ideal_um": 7.0710678118654755
+  },
+  {
+   "kappa_fiber": 100,
+   "kuhn_nm": 200,
+   "s_Mb": 0.03,
+   "contour_um": 0.3,
+   "R_ideal_um": 0.2449489742783178
+  },
+  {
+   "kappa_fiber": 100,
+   "kuhn_nm": 200,
+   "s_Mb": 0.5,
+   "contour_um": 5.0,
+   "R_ideal_um": 1.0
+  },
+  {
+   "kappa_fiber": 100,
+   "kuhn_nm": 200,
+   "s_Mb": 2.0,
+   "contour_um": 20.0,
+   "R_ideal_um": 2.0
+  },
+  {
+   "kappa_fiber": 100,
+   "kuhn_nm": 200,
+   "s_Mb": 50.0,
+   "contour_um": 500.0,
+   "R_ideal_um": 10.0
+  },
+  {
+   "kappa_fiber": 100,
+   "kuhn_nm": 300,
+   "s_Mb": 0.03,
+   "contour_um": 0.3,
+   "R_ideal_um": 0.3
+  },
+  {
+   "kappa_fiber": 100,
+   "kuhn_nm": 300,
+   "s_Mb": 0.5,
+   "contour_um": 5.0,
+   "R_ideal_um": 1.224744871391589
+  },
+  {
+   "kappa_fiber": 100,
+   "kuhn_nm": 300,
+   "s_Mb": 2.0,
+   "contour_um": 20.0,
+   "R_ideal_um": 2.449489742783178
+  },
+  {
+   "kappa_fiber": 100,
+   "kuhn_nm": 300,
+   "s_Mb": 50.0,
+   "contour_um": 500.0,
+   "R_ideal_um": 12.24744871391589
+  },
+  {
+   "kappa_fiber": 100,
+   "kuhn_nm": 400,
+   "s_Mb": 0.03,
+   "contour_um": 0.3,
+   "R_ideal_um": 0.34641016151377546
+  },
+  {
+   "kappa_fiber": 100,
+   "kuhn_nm": 400,
+   "s_Mb": 0.5,
+   "contour_um": 5.0,
+   "R_ideal_um": 1.4142135623730951
+  },
+  {
+   "kappa_fiber": 100,
+   "kuhn_nm": 400,
+   "s_Mb": 2.0,
+   "contour_um": 20.0,
+   "R_ideal_um": 2.8284271247461903
+  },
+  {
+   "kappa_fiber": 100,
+   "kuhn_nm": 400,
+   "s_Mb": 50.0,
+   "contour_um": 500.0,
+   "R_ideal_um": 14.142135623730951
+  },
+  {
+   "kappa_fiber": 150,
+   "kuhn_nm": 60,
+   "s_Mb": 0.03,
+   "contour_um": 0.2,
+   "R_ideal_um": 0.10954451150103323
+  },
+  {
+   "kappa_fiber": 150,
+   "kuhn_nm": 60,
+   "s_Mb": 0.5,
+   "contour_um": 3.3333333333333335,
+   "R_ideal_um": 0.4472135954999579
+  },
+  {
+   "kappa_fiber": 150,
+   "kuhn_nm": 60,
+   "s_Mb": 2.0,
+   "contour_um": 13.333333333333334,
+   "R_ideal_um": 0.8944271909999159
+  },
+  {
+   "kappa_fiber": 150,
+   "kuhn_nm": 60,
+   "s_Mb": 50.0,
+   "contour_um": 333.3333333333333,
+   "R_ideal_um": 4.472135954999579
+  },
+  {
+   "kappa_fiber": 150,
+   "kuhn_nm": 100,
+   "s_Mb": 0.03,
+   "contour_um": 0.2,
+   "R_ideal_um": 0.14142135623730953
+  },
+  {
+   "kappa_fiber": 150,
+   "kuhn_nm": 100,
+   "s_Mb": 0.5,
+   "contour_um": 3.3333333333333335,
+   "R_ideal_um": 0.5773502691896258
+  },
+  {
+   "kappa_fiber": 150,
+   "kuhn_nm": 100,
+   "s_Mb": 2.0,
+   "contour_um": 13.333333333333334,
+   "R_ideal_um": 1.1547005383792517
+  },
+  {
+   "kappa_fiber": 150,
+   "kuhn_nm": 100,
+   "s_Mb": 50.0,
+   "contour_um": 333.3333333333333,
+   "R_ideal_um": 5.773502691896258
+  },
+  {
+   "kappa_fiber": 150,
+   "kuhn_nm": 200,
+   "s_Mb": 0.03,
+   "contour_um": 0.2,
+   "R_ideal_um": 0.2
+  },
+  {
+   "kappa_fiber": 150,
+   "kuhn_nm": 200,
+   "s_Mb": 0.5,
+   "contour_um": 3.3333333333333335,
+   "R_ideal_um": 0.816496580927726
+  },
+  {
+   "kappa_fiber": 150,
+   "kuhn_nm": 200,
+   "s_Mb": 2.0,
+   "contour_um": 13.333333333333334,
+   "R_ideal_um": 1.632993161855452
+  },
+  {
+   "kappa_fiber": 150,
+   "kuhn_nm": 200,
+   "s_Mb": 50.0,
+   "contour_um": 333.3333333333333,
+   "R_ideal_um": 8.16496580927726
+  },
+  {
+   "kappa_fiber": 150,
+   "kuhn_nm": 300,
+   "s_Mb": 0.03,
+   "contour_um": 0.2,
+   "R_ideal_um": 0.2449489742783178
+  },
+  {
+   "kappa_fiber": 150,
+   "kuhn_nm": 300,
+   "s_Mb": 0.5,
+   "contour_um": 3.3333333333333335,
+   "R_ideal_um": 1.0
+  },
+  {
+   "kappa_fiber": 150,
+   "kuhn_nm": 300,
+   "s_Mb": 2.0,
+   "contour_um": 13.333333333333334,
+   "R_ideal_um": 2.0
+  },
+  {
+   "kappa_fiber": 150,
+   "kuhn_nm": 300,
+   "s_Mb": 50.0,
+   "contour_um": 333.3333333333333,
+   "R_ideal_um": 10.0
+  },
+  {
+   "kappa_fiber": 150,
+   "kuhn_nm": 400,
+   "s_Mb": 0.03,
+   "contour_um": 0.2,
+   "R_ideal_um": 0.28284271247461906
+  },
+  {
+   "kappa_fiber": 150,
+   "kuhn_nm": 400,
+   "s_Mb": 0.5,
+   "contour_um": 3.3333333333333335,
+   "R_ideal_um": 1.1547005383792517
+  },
+  {
+   "kappa_fiber": 150,
+   "kuhn_nm": 400,
+   "s_Mb": 2.0,
+   "contour_um": 13.333333333333334,
+   "R_ideal_um": 2.3094010767585034
+  },
+  {
+   "kappa_fiber": 150,
+   "kuhn_nm": 400,
+   "s_Mb": 50.0,
+   "contour_um": 333.3333333333333,
+   "R_ideal_um": 11.547005383792516
+  }
+ ]
+}

@@ -1,0 +1,410 @@
+{
+  "purpose": "TRACE_ONLY_NOT_RUNTIME_NOT_A_CONTRACT",
+  "files": [
+    {
+      "source_root": "history",
+      "source_path": "production_batch1_scope_before_install/docs/contracts/Chromocon_Official_Initialization_Contract_v1.0.md",
+      "source_name": "Chromocon_Official_Initialization_Contract_v1.0.md",
+      "kind": "contract",
+      "sha256": "8884c93bb1fa7761cab80fcc80616197eb052c34ab225af10c7b490afad8e426",
+      "stored_path": "provenance/ccmp/contracts/8884c93bb1fa7761cab80fcc80616197eb052c34ab225af10c7b490afad8e426.md",
+      "manifest_sha_reference": "8884c93bb1fa7761cab80fcc80616197eb052c34ab225af10c7b490afad8e426"
+    },
+    {
+      "source_root": "history",
+      "source_path": "production_batch1_scope_before_install/configs/ccmp_dependency_lock.json",
+      "source_name": "ccmp_dependency_lock.json",
+      "kind": "dependency_lock",
+      "sha256": "6110ab855b99c834a59bf4971504a03d0aa21b845b31b5cd3abcd74326deb8a0",
+      "stored_path": "provenance/ccmp/dependency_locks/6110ab855b99c834a59bf4971504a03d0aa21b845b31b5cd3abcd74326deb8a0.json",
+      "manifest_sha_reference": "6110ab855b99c834a59bf4971504a03d0aa21b845b31b5cd3abcd74326deb8a0"
+    },
+    {
+      "source_root": "history",
+      "source_path": "remaining25_before_install/docs/contracts/Chromocon_Official_Initialization_Contract_v1.0.md",
+      "source_name": "Chromocon_Official_Initialization_Contract_v1.0.md",
+      "kind": "contract",
+      "sha256": "b2aabf54ce7df1ff9fc3eac5a92c4d7d9caeaa455baaa770de67689a195d4435",
+      "stored_path": "provenance/ccmp/contracts/b2aabf54ce7df1ff9fc3eac5a92c4d7d9caeaa455baaa770de67689a195d4435.md",
+      "manifest_sha_reference": "b2aabf54ce7df1ff9fc3eac5a92c4d7d9caeaa455baaa770de67689a195d4435"
+    },
+    {
+      "source_root": "history",
+      "source_path": "remaining25_before_install/configs/ccmp_dependency_lock.json",
+      "source_name": "ccmp_dependency_lock.json",
+      "kind": "dependency_lock",
+      "sha256": "f926816fa3c17eb806e8f6b4892d34378e70ccf01e6b5a99789e6122f1667d2f",
+      "stored_path": "provenance/ccmp/dependency_locks/f926816fa3c17eb806e8f6b4892d34378e70ccf01e6b5a99789e6122f1667d2f.json",
+      "manifest_sha_reference": "f926816fa3c17eb806e8f6b4892d34378e70ccf01e6b5a99789e6122f1667d2f"
+    },
+    {
+      "source_root": "history",
+      "source_path": "remaining25_configs/d186f5e93afaaca263de6130b250651fb7a44c58cefa8002ba31bd60e81efd38.json",
+      "source_name": "d186f5e93afaaca263de6130b250651fb7a44c58cefa8002ba31bd60e81efd38.json",
+      "kind": "execution_config",
+      "sha256": "d186f5e93afaaca263de6130b250651fb7a44c58cefa8002ba31bd60e81efd38",
+      "stored_path": "provenance/ccmp/execution_configs/d186f5e93afaaca263de6130b250651fb7a44c58cefa8002ba31bd60e81efd38.json",
+      "manifest_sha_reference": null
+    },
+    {
+      "source_root": "history",
+      "source_path": "remaining25_configs/98b8ff5e3acf8626e0357a25367759c8c3a017a234ab00552bf474dc6b81a3ab.json",
+      "source_name": "98b8ff5e3acf8626e0357a25367759c8c3a017a234ab00552bf474dc6b81a3ab.json",
+      "kind": "execution_config",
+      "sha256": "98b8ff5e3acf8626e0357a25367759c8c3a017a234ab00552bf474dc6b81a3ab",
+      "stored_path": "provenance/ccmp/execution_configs/98b8ff5e3acf8626e0357a25367759c8c3a017a234ab00552bf474dc6b81a3ab.json",
+      "manifest_sha_reference": null
+    },
+    {
+      "source_root": "history",
+      "source_path": "remaining25_configs/98878ba0d0a95e91067260cf7b7d15b9aab09bb02f5edffb0af2e4a2f71836c9.json",
+      "source_name": "98878ba0d0a95e91067260cf7b7d15b9aab09bb02f5edffb0af2e4a2f71836c9.json",
+      "kind": "execution_config",
+      "sha256": "98878ba0d0a95e91067260cf7b7d15b9aab09bb02f5edffb0af2e4a2f71836c9",
+      "stored_path": "provenance/ccmp/execution_configs/98878ba0d0a95e91067260cf7b7d15b9aab09bb02f5edffb0af2e4a2f71836c9.json",
+      "manifest_sha_reference": null
+    },
+    {
+      "source_root": "history",
+      "source_path": "remaining25_configs/8ba23ff9e0b342035e22fca9d3ba4c57d0f604a81300fe77bd430399880a3fbc.json",
+      "source_name": "8ba23ff9e0b342035e22fca9d3ba4c57d0f604a81300fe77bd430399880a3fbc.json",
+      "kind": "execution_config",
+      "sha256": "8ba23ff9e0b342035e22fca9d3ba4c57d0f604a81300fe77bd430399880a3fbc",
+      "stored_path": "provenance/ccmp/execution_configs/8ba23ff9e0b342035e22fca9d3ba4c57d0f604a81300fe77bd430399880a3fbc.json",
+      "manifest_sha_reference": null
+    },
+    {
+      "source_root": "history",
+      "source_path": "remaining25_configs/fdefc6d837a1d2aada26226f451409153da06a9e69f4cd8b692d4017641b24a4.json",
+      "source_name": "fdefc6d837a1d2aada26226f451409153da06a9e69f4cd8b692d4017641b24a4.json",
+      "kind": "execution_config",
+      "sha256": "fdefc6d837a1d2aada26226f451409153da06a9e69f4cd8b692d4017641b24a4",
+      "stored_path": "provenance/ccmp/execution_configs/fdefc6d837a1d2aada26226f451409153da06a9e69f4cd8b692d4017641b24a4.json",
+      "manifest_sha_reference": null
+    },
+    {
+      "source_root": "history",
+      "source_path": "remaining25_configs/9f0accf5bb0bc18ffce76bdf457415c2ccd416623c42e13e3e33319e757a556e.json",
+      "source_name": "9f0accf5bb0bc18ffce76bdf457415c2ccd416623c42e13e3e33319e757a556e.json",
+      "kind": "execution_config",
+      "sha256": "9f0accf5bb0bc18ffce76bdf457415c2ccd416623c42e13e3e33319e757a556e",
+      "stored_path": "provenance/ccmp/execution_configs/9f0accf5bb0bc18ffce76bdf457415c2ccd416623c42e13e3e33319e757a556e.json",
+      "manifest_sha_reference": null
+    },
+    {
+      "source_root": "history",
+      "source_path": "remaining25_configs/b7824366edf1a8e2ee954a4c31b97c9176cf51cd5c2c33bb68164bf6ac234916.json",
+      "source_name": "b7824366edf1a8e2ee954a4c31b97c9176cf51cd5c2c33bb68164bf6ac234916.json",
+      "kind": "execution_config",
+      "sha256": "b7824366edf1a8e2ee954a4c31b97c9176cf51cd5c2c33bb68164bf6ac234916",
+      "stored_path": "provenance/ccmp/execution_configs/b7824366edf1a8e2ee954a4c31b97c9176cf51cd5c2c33bb68164bf6ac234916.json",
+      "manifest_sha_reference": null
+    },
+    {
+      "source_root": "history",
+      "source_path": "remaining25_configs/79d4dfbd57e79d99b6477a4bcd1ae9f64c1b32d63422e26419bceaef39174267.json",
+      "source_name": "79d4dfbd57e79d99b6477a4bcd1ae9f64c1b32d63422e26419bceaef39174267.json",
+      "kind": "execution_config",
+      "sha256": "79d4dfbd57e79d99b6477a4bcd1ae9f64c1b32d63422e26419bceaef39174267",
+      "stored_path": "provenance/ccmp/execution_configs/79d4dfbd57e79d99b6477a4bcd1ae9f64c1b32d63422e26419bceaef39174267.json",
+      "manifest_sha_reference": null
+    },
+    {
+      "source_root": "history",
+      "source_path": "remaining25_configs/21efe12771c4c3469ec0e2da2ae086b270555455aa20963f44f66b629718d4eb.json",
+      "source_name": "21efe12771c4c3469ec0e2da2ae086b270555455aa20963f44f66b629718d4eb.json",
+      "kind": "execution_config",
+      "sha256": "21efe12771c4c3469ec0e2da2ae086b270555455aa20963f44f66b629718d4eb",
+      "stored_path": "provenance/ccmp/execution_configs/21efe12771c4c3469ec0e2da2ae086b270555455aa20963f44f66b629718d4eb.json",
+      "manifest_sha_reference": null
+    },
+    {
+      "source_root": "history",
+      "source_path": "remaining25_configs/a2a1ae56c1957bdcd9728cfedaa54eb1dab1b62fe96573e2e089adca88f62460.json",
+      "source_name": "a2a1ae56c1957bdcd9728cfedaa54eb1dab1b62fe96573e2e089adca88f62460.json",
+      "kind": "execution_config",
+      "sha256": "a2a1ae56c1957bdcd9728cfedaa54eb1dab1b62fe96573e2e089adca88f62460",
+      "stored_path": "provenance/ccmp/execution_configs/a2a1ae56c1957bdcd9728cfedaa54eb1dab1b62fe96573e2e089adca88f62460.json",
+      "manifest_sha_reference": null
+    },
+    {
+      "source_root": "history",
+      "source_path": "remaining25_configs/9154a536c4d94452639c6971d20ce10a87720b4b90c63ebd578b5b9ebda9c59a.json",
+      "source_name": "9154a536c4d94452639c6971d20ce10a87720b4b90c63ebd578b5b9ebda9c59a.json",
+      "kind": "execution_config",
+      "sha256": "9154a536c4d94452639c6971d20ce10a87720b4b90c63ebd578b5b9ebda9c59a",
+      "stored_path": "provenance/ccmp/execution_configs/9154a536c4d94452639c6971d20ce10a87720b4b90c63ebd578b5b9ebda9c59a.json",
+      "manifest_sha_reference": null
+    },
+    {
+      "source_root": "history",
+      "source_path": "remaining25_configs/bf16616086cc91c3e6de3c5d4c827726f8ca72570df3d9a1754aad1732a16619.json",
+      "source_name": "bf16616086cc91c3e6de3c5d4c827726f8ca72570df3d9a1754aad1732a16619.json",
+      "kind": "execution_config",
+      "sha256": "bf16616086cc91c3e6de3c5d4c827726f8ca72570df3d9a1754aad1732a16619",
+      "stored_path": "provenance/ccmp/execution_configs/bf16616086cc91c3e6de3c5d4c827726f8ca72570df3d9a1754aad1732a16619.json",
+      "manifest_sha_reference": null
+    },
+    {
+      "source_root": "history",
+      "source_path": "remaining25_configs/2494a43a8341b02d34e11ed1aa9e84168c049cdb98a61ac07a7c808d59ee9b69.json",
+      "source_name": "2494a43a8341b02d34e11ed1aa9e84168c049cdb98a61ac07a7c808d59ee9b69.json",
+      "kind": "execution_config",
+      "sha256": "2494a43a8341b02d34e11ed1aa9e84168c049cdb98a61ac07a7c808d59ee9b69",
+      "stored_path": "provenance/ccmp/execution_configs/2494a43a8341b02d34e11ed1aa9e84168c049cdb98a61ac07a7c808d59ee9b69.json",
+      "manifest_sha_reference": null
+    },
+    {
+      "source_root": "history",
+      "source_path": "remaining25_configs/96aa0ee836d3bd314a98dfa5c5abe88a87e92841de581db3497a961e0cd1ae39.json",
+      "source_name": "96aa0ee836d3bd314a98dfa5c5abe88a87e92841de581db3497a961e0cd1ae39.json",
+      "kind": "execution_config",
+      "sha256": "96aa0ee836d3bd314a98dfa5c5abe88a87e92841de581db3497a961e0cd1ae39",
+      "stored_path": "provenance/ccmp/execution_configs/96aa0ee836d3bd314a98dfa5c5abe88a87e92841de581db3497a961e0cd1ae39.json",
+      "manifest_sha_reference": null
+    },
+    {
+      "source_root": "history",
+      "source_path": "remaining25_configs/74c169fe2d16e34bcc9ac95244a30e5ff4eacb4e8ebf6d4dbe9db92b0a1054ed.json",
+      "source_name": "74c169fe2d16e34bcc9ac95244a30e5ff4eacb4e8ebf6d4dbe9db92b0a1054ed.json",
+      "kind": "execution_config",
+      "sha256": "74c169fe2d16e34bcc9ac95244a30e5ff4eacb4e8ebf6d4dbe9db92b0a1054ed",
+      "stored_path": "provenance/ccmp/execution_configs/74c169fe2d16e34bcc9ac95244a30e5ff4eacb4e8ebf6d4dbe9db92b0a1054ed.json",
+      "manifest_sha_reference": null
+    },
+    {
+      "source_root": "history",
+      "source_path": "remaining25_configs/862212a3cdbbb04789d758ca9aa83f634a12c8c7abc351c702ee7b146d71fdaa.json",
+      "source_name": "862212a3cdbbb04789d758ca9aa83f634a12c8c7abc351c702ee7b146d71fdaa.json",
+      "kind": "execution_config",
+      "sha256": "862212a3cdbbb04789d758ca9aa83f634a12c8c7abc351c702ee7b146d71fdaa",
+      "stored_path": "provenance/ccmp/execution_configs/862212a3cdbbb04789d758ca9aa83f634a12c8c7abc351c702ee7b146d71fdaa.json",
+      "manifest_sha_reference": null
+    },
+    {
+      "source_root": "history",
+      "source_path": "remaining25_configs/b40f2946784dd27171d29f5e2f07930fdba3e142433ab149c1b4fed431a6dd59.json",
+      "source_name": "b40f2946784dd27171d29f5e2f07930fdba3e142433ab149c1b4fed431a6dd59.json",
+      "kind": "execution_config",
+      "sha256": "b40f2946784dd27171d29f5e2f07930fdba3e142433ab149c1b4fed431a6dd59",
+      "stored_path": "provenance/ccmp/execution_configs/b40f2946784dd27171d29f5e2f07930fdba3e142433ab149c1b4fed431a6dd59.json",
+      "manifest_sha_reference": null
+    },
+    {
+      "source_root": "history",
+      "source_path": "remaining25_configs/db2afa41cb2bea669ee25b1259c523914cc93a0e651783359d3f87c7b0c6968c.json",
+      "source_name": "db2afa41cb2bea669ee25b1259c523914cc93a0e651783359d3f87c7b0c6968c.json",
+      "kind": "execution_config",
+      "sha256": "db2afa41cb2bea669ee25b1259c523914cc93a0e651783359d3f87c7b0c6968c",
+      "stored_path": "provenance/ccmp/execution_configs/db2afa41cb2bea669ee25b1259c523914cc93a0e651783359d3f87c7b0c6968c.json",
+      "manifest_sha_reference": null
+    },
+    {
+      "source_root": "history",
+      "source_path": "remaining25_configs/88c86083d4c6f3202ddfc14e4fa3e3c0f17b62336eed203336d0fb2b091b5f9d.json",
+      "source_name": "88c86083d4c6f3202ddfc14e4fa3e3c0f17b62336eed203336d0fb2b091b5f9d.json",
+      "kind": "execution_config",
+      "sha256": "88c86083d4c6f3202ddfc14e4fa3e3c0f17b62336eed203336d0fb2b091b5f9d",
+      "stored_path": "provenance/ccmp/execution_configs/88c86083d4c6f3202ddfc14e4fa3e3c0f17b62336eed203336d0fb2b091b5f9d.json",
+      "manifest_sha_reference": null
+    },
+    {
+      "source_root": "history",
+      "source_path": "remaining25_configs/5d3c5799ba248e988d6cd2df6be46fd009b5a6f0ba9bdb92e5d3ef9869a7d492.json",
+      "source_name": "5d3c5799ba248e988d6cd2df6be46fd009b5a6f0ba9bdb92e5d3ef9869a7d492.json",
+      "kind": "execution_config",
+      "sha256": "5d3c5799ba248e988d6cd2df6be46fd009b5a6f0ba9bdb92e5d3ef9869a7d492",
+      "stored_path": "provenance/ccmp/execution_configs/5d3c5799ba248e988d6cd2df6be46fd009b5a6f0ba9bdb92e5d3ef9869a7d492.json",
+      "manifest_sha_reference": null
+    },
+    {
+      "source_root": "history",
+      "source_path": "remaining25_configs/5e5a7e2d887105748d85f294c946384cba78bcf2a643a0f70574a9aedc5ad419.json",
+      "source_name": "5e5a7e2d887105748d85f294c946384cba78bcf2a643a0f70574a9aedc5ad419.json",
+      "kind": "execution_config",
+      "sha256": "5e5a7e2d887105748d85f294c946384cba78bcf2a643a0f70574a9aedc5ad419",
+      "stored_path": "provenance/ccmp/execution_configs/5e5a7e2d887105748d85f294c946384cba78bcf2a643a0f70574a9aedc5ad419.json",
+      "manifest_sha_reference": null
+    },
+    {
+      "source_root": "history",
+      "source_path": "remaining25_configs/bfe23ad268c40f2970ea2bda9f2bfe8d2d11bc0e1e4bde6edc8628c37d2e5ed8.json",
+      "source_name": "bfe23ad268c40f2970ea2bda9f2bfe8d2d11bc0e1e4bde6edc8628c37d2e5ed8.json",
+      "kind": "execution_config",
+      "sha256": "bfe23ad268c40f2970ea2bda9f2bfe8d2d11bc0e1e4bde6edc8628c37d2e5ed8",
+      "stored_path": "provenance/ccmp/execution_configs/bfe23ad268c40f2970ea2bda9f2bfe8d2d11bc0e1e4bde6edc8628c37d2e5ed8.json",
+      "manifest_sha_reference": null
+    },
+    {
+      "source_root": "history",
+      "source_path": "remaining25_configs/62e39ab814336d55fed515a936eb9a15f976419fa49133aee9b5752f60610044.json",
+      "source_name": "62e39ab814336d55fed515a936eb9a15f976419fa49133aee9b5752f60610044.json",
+      "kind": "execution_config",
+      "sha256": "62e39ab814336d55fed515a936eb9a15f976419fa49133aee9b5752f60610044",
+      "stored_path": "provenance/ccmp/execution_configs/62e39ab814336d55fed515a936eb9a15f976419fa49133aee9b5752f60610044.json",
+      "manifest_sha_reference": null
+    },
+    {
+      "source_root": "history",
+      "source_path": "remaining25_configs/da27893aff4cb92a485e1608f78875168b7659ca5c35a03214e309f65987d0aa.json",
+      "source_name": "da27893aff4cb92a485e1608f78875168b7659ca5c35a03214e309f65987d0aa.json",
+      "kind": "execution_config",
+      "sha256": "da27893aff4cb92a485e1608f78875168b7659ca5c35a03214e309f65987d0aa",
+      "stored_path": "provenance/ccmp/execution_configs/da27893aff4cb92a485e1608f78875168b7659ca5c35a03214e309f65987d0aa.json",
+      "manifest_sha_reference": null
+    },
+    {
+      "source_root": "history",
+      "source_path": "remaining9_before_install/configs/ccmp_dependency_lock.json",
+      "source_name": "ccmp_dependency_lock.json",
+      "kind": "dependency_lock",
+      "sha256": "472ec9a3605799b47442c9203ac6aa7ff8e0c45003c516f5ec7500536ef5d80f",
+      "stored_path": "provenance/ccmp/dependency_locks/472ec9a3605799b47442c9203ac6aa7ff8e0c45003c516f5ec7500536ef5d80f.json",
+      "manifest_sha_reference": "472ec9a3605799b47442c9203ac6aa7ff8e0c45003c516f5ec7500536ef5d80f"
+    },
+    {
+      "source_root": "history",
+      "source_path": "remaining9_before_install/docs/contracts/Chromocon_Official_Initialization_Contract_v1.0.md",
+      "source_name": "Chromocon_Official_Initialization_Contract_v1.0.md",
+      "kind": "contract",
+      "sha256": "87f5820122c537d8a5890ddd92bf7f95446cd64529cf2867f3b3dffaa315e780",
+      "stored_path": "provenance/ccmp/contracts/87f5820122c537d8a5890ddd92bf7f95446cd64529cf2867f3b3dffaa315e780.md",
+      "manifest_sha_reference": "87f5820122c537d8a5890ddd92bf7f95446cd64529cf2867f3b3dffaa315e780"
+    },
+    {
+      "source_root": "history",
+      "source_path": "remaining9_configs/f4ba1e60f8701a710ce45570c620bc60e78438fe4d38249d8ac6f95f3db5cfbb.json",
+      "source_name": "f4ba1e60f8701a710ce45570c620bc60e78438fe4d38249d8ac6f95f3db5cfbb.json",
+      "kind": "execution_config",
+      "sha256": "f4ba1e60f8701a710ce45570c620bc60e78438fe4d38249d8ac6f95f3db5cfbb",
+      "stored_path": "provenance/ccmp/execution_configs/f4ba1e60f8701a710ce45570c620bc60e78438fe4d38249d8ac6f95f3db5cfbb.json",
+      "manifest_sha_reference": null
+    },
+    {
+      "source_root": "history",
+      "source_path": "remaining9_configs/ffc0a7a607f8f4abbe5b8082ec4c91ee59b1b719f4e9a896cf04a523c635bc2e.json",
+      "source_name": "ffc0a7a607f8f4abbe5b8082ec4c91ee59b1b719f4e9a896cf04a523c635bc2e.json",
+      "kind": "execution_config",
+      "sha256": "ffc0a7a607f8f4abbe5b8082ec4c91ee59b1b719f4e9a896cf04a523c635bc2e",
+      "stored_path": "provenance/ccmp/execution_configs/ffc0a7a607f8f4abbe5b8082ec4c91ee59b1b719f4e9a896cf04a523c635bc2e.json",
+      "manifest_sha_reference": null
+    },
+    {
+      "source_root": "history",
+      "source_path": "remaining9_configs/199cd0e88faa151a713f6ce0f979d7e9048d4209e9276886d564fd81643151c0.json",
+      "source_name": "199cd0e88faa151a713f6ce0f979d7e9048d4209e9276886d564fd81643151c0.json",
+      "kind": "execution_config",
+      "sha256": "199cd0e88faa151a713f6ce0f979d7e9048d4209e9276886d564fd81643151c0",
+      "stored_path": "provenance/ccmp/execution_configs/199cd0e88faa151a713f6ce0f979d7e9048d4209e9276886d564fd81643151c0.json",
+      "manifest_sha_reference": null
+    },
+    {
+      "source_root": "history",
+      "source_path": "remaining9_configs/b44c700f1d6822490a7bc347520a598858c8a8bd6550adf60675c735ce5f192b.json",
+      "source_name": "b44c700f1d6822490a7bc347520a598858c8a8bd6550adf60675c735ce5f192b.json",
+      "kind": "execution_config",
+      "sha256": "b44c700f1d6822490a7bc347520a598858c8a8bd6550adf60675c735ce5f192b",
+      "stored_path": "provenance/ccmp/execution_configs/b44c700f1d6822490a7bc347520a598858c8a8bd6550adf60675c735ce5f192b.json",
+      "manifest_sha_reference": null
+    },
+    {
+      "source_root": "history",
+      "source_path": "remaining9_configs/7130f0a6d2a1ee8f6c8b8222c8bd2b49db54b72d32e9d56070f93bccf10186ff.json",
+      "source_name": "7130f0a6d2a1ee8f6c8b8222c8bd2b49db54b72d32e9d56070f93bccf10186ff.json",
+      "kind": "execution_config",
+      "sha256": "7130f0a6d2a1ee8f6c8b8222c8bd2b49db54b72d32e9d56070f93bccf10186ff",
+      "stored_path": "provenance/ccmp/execution_configs/7130f0a6d2a1ee8f6c8b8222c8bd2b49db54b72d32e9d56070f93bccf10186ff.json",
+      "manifest_sha_reference": null
+    },
+    {
+      "source_root": "history",
+      "source_path": "remaining9_configs/8124a6d378028609768e548d4424028581571706fd9f2942cf9e7e7319d55c3b.json",
+      "source_name": "8124a6d378028609768e548d4424028581571706fd9f2942cf9e7e7319d55c3b.json",
+      "kind": "execution_config",
+      "sha256": "8124a6d378028609768e548d4424028581571706fd9f2942cf9e7e7319d55c3b",
+      "stored_path": "provenance/ccmp/execution_configs/8124a6d378028609768e548d4424028581571706fd9f2942cf9e7e7319d55c3b.json",
+      "manifest_sha_reference": null
+    },
+    {
+      "source_root": "history",
+      "source_path": "remaining9_configs/979c1d4d4499c7a0f1dd043095a76c086465be4a2fb025afa42aa1cd82a08cde.json",
+      "source_name": "979c1d4d4499c7a0f1dd043095a76c086465be4a2fb025afa42aa1cd82a08cde.json",
+      "kind": "execution_config",
+      "sha256": "979c1d4d4499c7a0f1dd043095a76c086465be4a2fb025afa42aa1cd82a08cde",
+      "stored_path": "provenance/ccmp/execution_configs/979c1d4d4499c7a0f1dd043095a76c086465be4a2fb025afa42aa1cd82a08cde.json",
+      "manifest_sha_reference": null
+    },
+    {
+      "source_root": "history",
+      "source_path": "remaining9_configs/2e246d8d942b28e58a15a33355a0d44ac06493a8a21aecf8dffd23e366419fc6.json",
+      "source_name": "2e246d8d942b28e58a15a33355a0d44ac06493a8a21aecf8dffd23e366419fc6.json",
+      "kind": "execution_config",
+      "sha256": "2e246d8d942b28e58a15a33355a0d44ac06493a8a21aecf8dffd23e366419fc6",
+      "stored_path": "provenance/ccmp/execution_configs/2e246d8d942b28e58a15a33355a0d44ac06493a8a21aecf8dffd23e366419fc6.json",
+      "manifest_sha_reference": null
+    },
+    {
+      "source_root": "history",
+      "source_path": "remaining9_configs/38be02ed0fce459dfb31314bd120ade303c0fb8ae26610091393c0e7808a6d7b.json",
+      "source_name": "38be02ed0fce459dfb31314bd120ade303c0fb8ae26610091393c0e7808a6d7b.json",
+      "kind": "execution_config",
+      "sha256": "38be02ed0fce459dfb31314bd120ade303c0fb8ae26610091393c0e7808a6d7b",
+      "stored_path": "provenance/ccmp/execution_configs/38be02ed0fce459dfb31314bd120ade303c0fb8ae26610091393c0e7808a6d7b.json",
+      "manifest_sha_reference": null
+    },
+    {
+      "source_root": "history",
+      "source_path": "remaining3_before_install/configs/ccmp_dependency_lock.json",
+      "source_name": "ccmp_dependency_lock.json",
+      "kind": "dependency_lock",
+      "sha256": "8955116f2b1fa3d95935b97fb5321ef6f19d1a32e48b9d6781e4ec961c23d6af",
+      "stored_path": "provenance/ccmp/dependency_locks/8955116f2b1fa3d95935b97fb5321ef6f19d1a32e48b9d6781e4ec961c23d6af.json",
+      "manifest_sha_reference": "8955116f2b1fa3d95935b97fb5321ef6f19d1a32e48b9d6781e4ec961c23d6af"
+    },
+    {
+      "source_root": "history",
+      "source_path": "remaining3_before_install/docs/contracts/Chromocon_Official_Initialization_Contract_v1.0.md",
+      "source_name": "Chromocon_Official_Initialization_Contract_v1.0.md",
+      "kind": "contract",
+      "sha256": "4a3eac987509f2642feb9df9ac17cd60a22e06ff93a53523f1cef40161b3e78f",
+      "stored_path": "provenance/ccmp/contracts/4a3eac987509f2642feb9df9ac17cd60a22e06ff93a53523f1cef40161b3e78f.md",
+      "manifest_sha_reference": "4a3eac987509f2642feb9df9ac17cd60a22e06ff93a53523f1cef40161b3e78f"
+    },
+    {
+      "source_root": "history",
+      "source_path": "final1_steric_before_install/configs/ccmp_dependency_lock.json",
+      "source_name": "ccmp_dependency_lock.json",
+      "kind": "dependency_lock",
+      "sha256": "bfc4ca7a7666a4ff3d2fe7ed0843d3abb95e1200dbe202d14bc25f8b185b517e",
+      "stored_path": "provenance/ccmp/dependency_locks/bfc4ca7a7666a4ff3d2fe7ed0843d3abb95e1200dbe202d14bc25f8b185b517e.json",
+      "manifest_sha_reference": "bfc4ca7a7666a4ff3d2fe7ed0843d3abb95e1200dbe202d14bc25f8b185b517e"
+    },
+    {
+      "source_root": "history",
+      "source_path": "final1_steric_before_install/docs/contracts/Chromocon_Official_Initialization_Contract_v1.0.md",
+      "source_name": "Chromocon_Official_Initialization_Contract_v1.0.md",
+      "kind": "contract",
+      "sha256": "b6fc42a5c625b7dfdf49739a9707671620e7505be0579da97848cfd6b47ee4e2",
+      "stored_path": "provenance/ccmp/contracts/b6fc42a5c625b7dfdf49739a9707671620e7505be0579da97848cfd6b47ee4e2.md",
+      "manifest_sha_reference": "b6fc42a5c625b7dfdf49739a9707671620e7505be0579da97848cfd6b47ee4e2"
+    },
+    {
+      "source_root": "history",
+      "source_path": "initialization_finalization_20261206/configs/ccmp_dependency_lock.json",
+      "source_name": "ccmp_dependency_lock.json",
+      "kind": "dependency_lock",
+      "sha256": "4433c161679670a668eb6de8259fa715cc3a9159452745fe68f1a9193cbff46a",
+      "stored_path": "provenance/ccmp/dependency_locks/4433c161679670a668eb6de8259fa715cc3a9159452745fe68f1a9193cbff46a.json",
+      "manifest_sha_reference": "4433c161679670a668eb6de8259fa715cc3a9159452745fe68f1a9193cbff46a"
+    },
+    {
+      "source_root": "history",
+      "source_path": "initialization_finalization_20261206/docs/contracts/Chromocon_Official_Initialization_Contract_v1.0.md",
+      "source_name": "Chromocon_Official_Initialization_Contract_v1.0.md",
+      "kind": "contract",
+      "sha256": "eb7daa9eeaca8e2c02a54fdfad49a33700beff0b07e5d4831b5198c2a6381748",
+      "stored_path": "provenance/ccmp/contracts/eb7daa9eeaca8e2c02a54fdfad49a33700beff0b07e5d4831b5198c2a6381748.md",
+      "manifest_sha_reference": "eb7daa9eeaca8e2c02a54fdfad49a33700beff0b07e5d4831b5198c2a6381748"
+    }
+  ]
+}

@@ -1,0 +1,3164 @@
+[
+  {
+    "rho": 80.22330182492192,
+    "dg": 4869,
+    "d": 0.3906072565855448,
+    "cell": "fov016/cell005",
+    "chrom": "chr12",
+    "copy": 1,
+    "edge_g_Mb": 0.004869,
+    "edge_d": 0.39060725658554474,
+    "edge_z": 1.2895273253369037,
+    "edge_z2": 1.6628807227905487,
+    "points": [
+      {
+        "row_id": "fov016/cell005|chr12|38097922|1778",
+        "fit_xyz": [
+          8.5584619140625,
+          1.733359375,
+          1.8
+        ],
+        "qc_xyz": [
+          8.5584619140625,
+          1.733359375,
+          1.8
+        ],
+        "pos": 38097922,
+        "amp": 1778,
+        "qc_copy": 1,
+        "official_copy": 1,
+        "official_source": "FULL_DATA_QC_CLEAN_LABELS",
+        "official_version": "full_data_qc_clean_v1",
+        "official_role": "FIT",
+        "fitonly_copy": 1,
+        "mle": 0,
+        "cluster": 0,
+        "outlier": 0,
+        "stored_score": 1.931264053757476,
+        "recomputed_S": 1.931264053757476,
+        "terms": [
+          [
+            "prev",
+            5.264255,
+            2.4046811829620927,
+            1.706722177193177
+          ],
+          [
+            "next",
+            0.004869,
+            0.39060725658554474,
+            1.2895273253369037
+          ],
+          [
+            "skip",
+            5.269124,
+            2.2922370563343,
+            1.6261971772070234
+          ]
+        ],
+        "prev": {
+          "row_id": "fov016/cell005|chr12|32833667|617",
+          "pos": 32833667,
+          "role": "FIT",
+          "copy": 1,
+          "xyz": [
+            8.23345703125,
+            3.7917236328125,
+            3.0
+          ]
+        },
+        "next": {
+          "row_id": "fov016/cell005|chr12|38102791|136",
+          "pos": 38102791,
+          "role": "FIT",
+          "copy": 1,
+          "xyz": [
+            8.883466796875,
+            1.950029296875,
+            1.8
+          ]
+        },
+        "in_deletion_log": false,
+        "chain_scale": 0.5,
+        "search": "exhaustive",
+        "other_homolog_near": null,
+        "coord_match": true
+      },
+      {
+        "row_id": "fov016/cell005|chr12|38102791|136",
+        "fit_xyz": [
+          8.883466796875,
+          1.950029296875,
+          1.8
+        ],
+        "qc_xyz": [
+          8.883466796875,
+          1.950029296875,
+          1.8
+        ],
+        "pos": 38102791,
+        "amp": 136,
+        "qc_copy": 1,
+        "official_copy": 1,
+        "official_source": "FULL_DATA_QC_CLEAN_LABELS",
+        "official_version": "full_data_qc_clean_v1",
+        "official_role": "FIT",
+        "fitonly_copy": 1,
+        "mle": 0,
+        "cluster": 0,
+        "outlier": 0,
+        "stored_score": 1.4253274803789489,
+        "recomputed_S": 1.4253274803789489,
+        "terms": [
+          [
+            "prev",
+            0.004869,
+            0.39060725658554474,
+            1.2895273253369037
+          ],
+          [
+            "next",
+            13.048372,
+            1.435892490889481,
+            0.656253201678848
+          ],
+          [
+            "skip",
+            13.053241,
+            1.7889170551598457,
+            0.8174481678524569
+          ]
+        ],
+        "prev": {
+          "row_id": "fov016/cell005|chr12|38097922|1778",
+          "pos": 38097922,
+          "role": "FIT",
+          "copy": 1,
+          "xyz": [
+            8.5584619140625,
+            1.733359375,
+            1.8
+          ]
+        },
+        "next": {
+          "row_id": "fov016/cell005|chr12|51151163|1320",
+          "pos": 51151163,
+          "role": "FIT",
+          "copy": 1,
+          "xyz": [
+            9.750146484375,
+            2.9250439453125,
+            2.4
+          ]
+        },
+        "in_deletion_log": false,
+        "chain_scale": 0.5,
+        "search": "exhaustive",
+        "other_homolog_near": null,
+        "coord_match": true
+      }
+    ]
+  },
+  {
+    "rho": 57.017677673279934,
+    "dg": 7834,
+    "d": 0.446676486892475,
+    "cell": "fov019/cell003",
+    "chrom": "chr16",
+    "copy": 1,
+    "edge_g_Mb": 0.007834,
+    "edge_d": 0.446676486892475,
+    "edge_z": 1.4661275283861592,
+    "edge_z2": 2.1495299294917083,
+    "points": [
+      {
+        "row_id": "fov019/cell003|chr16|20792235|430",
+        "fit_xyz": [
+          13.216865234375,
+          20.0419677734375,
+          1.5
+        ],
+        "qc_xyz": [
+          13.216865234375,
+          20.0419677734375,
+          1.5
+        ],
+        "pos": 20792235,
+        "amp": 430,
+        "qc_copy": 1,
+        "official_copy": 1,
+        "official_source": "FULL_DATA_QC_CLEAN_LABELS",
+        "official_version": "full_data_qc_clean_v1",
+        "official_role": "FIT",
+        "fitonly_copy": 1,
+        "mle": 1,
+        "cluster": 1,
+        "outlier": 0,
+        "stored_score": 2.1495299294917083,
+        "recomputed_S": 2.1495299294917083,
+        "terms": [
+          [
+            "next",
+            0.007834,
+            0.446676486892475,
+            1.4661275283861592
+          ]
+        ],
+        "prev": null,
+        "next": {
+          "row_id": "fov019/cell003|chr16|20800069|768",
+          "pos": 20800069,
+          "role": "FIT",
+          "copy": 1,
+          "xyz": [
+            13.650205078125,
+            19.9336328125,
+            1.5
+          ]
+        },
+        "in_deletion_log": false,
+        "chain_scale": 0.5,
+        "search": "exhaustive",
+        "other_homolog_near": null,
+        "coord_match": true
+      },
+      {
+        "row_id": "fov019/cell003|chr16|20800069|768",
+        "fit_xyz": [
+          13.650205078125,
+          19.9336328125,
+          1.5
+        ],
+        "qc_xyz": [
+          13.650205078125,
+          19.9336328125,
+          1.5
+        ],
+        "pos": 20800069,
+        "amp": 768,
+        "qc_copy": 1,
+        "official_copy": 1,
+        "official_source": "FULL_DATA_QC_CLEAN_LABELS",
+        "official_version": "full_data_qc_clean_v1",
+        "official_role": "FIT",
+        "fitonly_copy": 1,
+        "mle": 1,
+        "cluster": 1,
+        "outlier": 0,
+        "stored_score": 2.5557879654518487,
+        "recomputed_S": 2.5557879654518487,
+        "terms": [
+          [
+            "prev",
+            0.007834,
+            0.446676486892475,
+            1.4661275283861592
+          ],
+          [
+            "next",
+            2.883198,
+            0.8155284938646552,
+            0.7678810831306379
+          ],
+          [
+            "skip",
+            2.891032,
+            0.4553730751958181,
+            0.428232789344465
+          ]
+        ],
+        "prev": {
+          "row_id": "fov019/cell003|chr16|20792235|430",
+          "pos": 20792235,
+          "role": "FIT",
+          "copy": 1,
+          "xyz": [
+            13.216865234375,
+            20.0419677734375,
+            1.5
+          ]
+        },
+        "next": {
+          "row_id": "fov019/cell003|chr16|23683267|916",
+          "pos": 23683267,
+          "role": "FIT",
+          "copy": 1,
+          "xyz": [
+            12.8918603515625,
+            19.9336328125,
+            1.8
+          ]
+        },
+        "in_deletion_log": false,
+        "chain_scale": 0.5,
+        "search": "exhaustive",
+        "other_homolog_near": null,
+        "coord_match": true
+      }
+    ]
+  },
+  {
+    "rho": 51.66303595664725,
+    "dg": 10415,
+    "d": 0.5380705194884812,
+    "cell": "fov007/cell010",
+    "chrom": "chr13",
+    "copy": 1,
+    "edge_g_Mb": 0.010415,
+    "edge_d": 0.5380705194884812,
+    "edge_z": 1.7573365813274588,
+    "edge_z2": 3.0882318600716805,
+    "points": [
+      {
+        "row_id": "fov007/cell010|chr13|76944468|859",
+        "fit_xyz": [
+          9.5334765625,
+          13.216865234375,
+          2.7
+        ],
+        "qc_xyz": [
+          9.5334765625,
+          13.216865234375,
+          2.7
+        ],
+        "pos": 76944468,
+        "amp": 859,
+        "qc_copy": 1,
+        "official_copy": 1,
+        "official_source": "FULL_DATA_QC_CLEAN_LABELS",
+        "official_version": "full_data_qc_clean_v1",
+        "official_role": "FIT",
+        "fitonly_copy": 1,
+        "mle": 2,
+        "cluster": 1,
+        "outlier": 0,
+        "stored_score": 3.0662774728449995,
+        "recomputed_S": 3.0662774728449995,
+        "terms": [
+          [
+            "prev",
+            38.261144,
+            1.6666283932972255,
+            0.44760436806617
+          ],
+          [
+            "next",
+            0.010415,
+            0.5380705194884812,
+            1.7573365813274588
+          ],
+          [
+            "skip",
+            38.271559,
+            1.7558073905267841,
+            0.4714913122620567
+          ]
+        ],
+        "prev": {
+          "row_id": "fov007/cell010|chr13|38683324|885",
+          "pos": 38683324,
+          "role": "FIT",
+          "copy": 1,
+          "xyz": [
+            7.9084521484375,
+            13.0001953125,
+            2.4
+          ]
+        },
+        "next": {
+          "row_id": "fov007/cell010|chr13|76954883|152",
+          "pos": 76954883,
+          "role": "FIT",
+          "copy": 1,
+          "xyz": [
+            9.4251416015625,
+            13.650205078125,
+            3.0
+          ]
+        },
+        "in_deletion_log": false,
+        "chain_scale": 0.5,
+        "search": "exhaustive",
+        "other_homolog_near": null,
+        "coord_match": true
+      },
+      {
+        "row_id": "fov007/cell010|chr13|76954883|152",
+        "fit_xyz": [
+          9.4251416015625,
+          13.650205078125,
+          3.0
+        ],
+        "qc_xyz": [
+          9.4251416015625,
+          13.650205078125,
+          3.0
+        ],
+        "pos": 76954883,
+        "amp": 152,
+        "qc_copy": 1,
+        "official_copy": 1,
+        "official_source": "FULL_DATA_QC_CLEAN_LABELS",
+        "official_version": "full_data_qc_clean_v1",
+        "official_role": "FIT",
+        "fitonly_copy": 1,
+        "mle": 2,
+        "cluster": 1,
+        "outlier": 0,
+        "stored_score": 3.4798362728674674,
+        "recomputed_S": 3.4798362728674674,
+        "terms": [
+          [
+            "prev",
+            0.010415,
+            0.5380705194884812,
+            1.7573365813274588
+          ],
+          [
+            "next",
+            3.805937,
+            0.8977328608450892,
+            0.7429340645933411
+          ],
+          [
+            "skip",
+            3.816352,
+            0.4844886739920681,
+            0.40043303002798825
+          ]
+        ],
+        "prev": {
+          "row_id": "fov007/cell010|chr13|76944468|859",
+          "pos": 76944468,
+          "role": "FIT",
+          "copy": 1,
+          "xyz": [
+            9.5334765625,
+            13.216865234375,
+            2.7
+          ]
+        },
+        "next": {
+          "row_id": "fov007/cell010|chr13|80760820|665",
+          "pos": 80760820,
+          "role": "FIT",
+          "copy": 1,
+          "xyz": [
+            9.96681640625,
+            13.0001953125,
+            2.7
+          ]
+        },
+        "in_deletion_log": false,
+        "chain_scale": 0.5,
+        "search": "exhaustive",
+        "other_homolog_near": null,
+        "coord_match": true
+      }
+    ]
+  },
+  {
+    "rho": 47.197755641206506,
+    "dg": 15169,
+    "d": 0.7159427553214615,
+    "cell": "fov016/cell002",
+    "chrom": "chr22",
+    "copy": 0,
+    "edge_g_Mb": 0.015169,
+    "edge_d": 0.7159427553214615,
+    "edge_z": 2.3172114883505435,
+    "edge_z2": 5.369469081743741,
+    "points": [
+      {
+        "row_id": "fov016/cell002|chr22|37026394|353",
+        "fit_xyz": [
+          9.5334765625,
+          15.7085693359375,
+          2.4
+        ],
+        "qc_xyz": [
+          9.5334765625,
+          15.7085693359375,
+          2.4
+        ],
+        "pos": 37026394,
+        "amp": 353,
+        "qc_copy": 0,
+        "official_copy": 0,
+        "official_source": "FULL_DATA_QC_CLEAN_LABELS",
+        "official_version": "full_data_qc_clean_v1",
+        "official_role": "FIT",
+        "fitonly_copy": 0,
+        "mle": 0,
+        "cluster": 0,
+        "outlier": 0,
+        "stored_score": 5.530845610054531,
+        "recomputed_S": 5.530845610054531,
+        "terms": [
+          [
+            "prev",
+            19.119092,
+            2.043122786920095,
+            0.7737284855674386
+          ],
+          [
+            "next",
+            0.015169,
+            0.7159427553214615,
+            2.3172114883505435
+          ],
+          [
+            "skip",
+            19.134261,
+            1.7468487564599593,
+            0.6612709286424836
+          ]
+        ],
+        "prev": {
+          "row_id": "fov016/cell002|chr22|17907302|522",
+          "pos": 17907302,
+          "role": "FIT",
+          "copy": 0,
+          "xyz": [
+            9.4251416015625,
+            13.7585400390625,
+            3.0
+          ]
+        },
+        "next": {
+          "row_id": "fov016/cell002|chr22|37041563|818",
+          "pos": 37041563,
+          "role": "FIT",
+          "copy": 0,
+          "xyz": [
+            9.2084716796875,
+            15.4918994140625,
+            3.0
+          ]
+        },
+        "in_deletion_log": false,
+        "chain_scale": 0.65,
+        "search": "exhaustive",
+        "other_homolog_near": null,
+        "coord_match": true
+      },
+      {
+        "row_id": "fov016/cell002|chr22|37041563|818",
+        "fit_xyz": [
+          9.2084716796875,
+          15.4918994140625,
+          3.0
+        ],
+        "qc_xyz": [
+          9.2084716796875,
+          15.4918994140625,
+          3.0
+        ],
+        "pos": 37041563,
+        "amp": 818,
+        "qc_copy": 0,
+        "official_copy": 0,
+        "official_source": "FULL_DATA_QC_CLEAN_LABELS",
+        "official_version": "full_data_qc_clean_v1",
+        "official_role": "FIT",
+        "fitonly_copy": 0,
+        "mle": 0,
+        "cluster": 0,
+        "outlier": 0,
+        "stored_score": 4.946005846422489,
+        "recomputed_S": 4.946005846422489,
+        "terms": [
+          [
+            "prev",
+            0.015169,
+            0.7159427553214615,
+            2.3172114883505435
+          ],
+          [
+            "next",
+            11.642737,
+            3.0333789062500003,
+            1.466001803556071
+          ],
+          [
+            "skip",
+            11.657906,
+            3.320910350950272,
+            1.603940311654678
+          ]
+        ],
+        "prev": {
+          "row_id": "fov016/cell002|chr22|37026394|353",
+          "pos": 37026394,
+          "role": "FIT",
+          "copy": 0,
+          "xyz": [
+            9.5334765625,
+            15.7085693359375,
+            2.4
+          ]
+        },
+        "next": {
+          "row_id": "fov016/cell002|chr22|48684300|116",
+          "pos": 48684300,
+          "role": "FIT",
+          "copy": 0,
+          "xyz": [
+            9.2084716796875,
+            12.4585205078125,
+            3.0
+          ]
+        },
+        "in_deletion_log": false,
+        "chain_scale": 0.65,
+        "search": "exhaustive",
+        "other_homolog_near": null,
+        "coord_match": true
+      }
+    ]
+  },
+  {
+    "rho": 33.755532186804324,
+    "dg": 13103,
+    "d": 0.44229873824369703,
+    "cell": "fov019/cell006",
+    "chrom": "chr10",
+    "copy": 0,
+    "edge_g_Mb": 0.013103,
+    "edge_d": 0.44229873824369703,
+    "edge_z": 1.4371481825831955,
+    "edge_z2": 2.065394898702182,
+    "points": [
+      {
+        "row_id": "fov019/cell006|chr10|84104359|632",
+        "fit_xyz": [
+          18.0919384765625,
+          7.583447265625,
+          1.2
+        ],
+        "qc_xyz": [
+          18.0919384765625,
+          7.583447265625,
+          1.2
+        ],
+        "pos": 84104359,
+        "amp": 632,
+        "qc_copy": 0,
+        "official_copy": 0,
+        "official_source": "FULL_DATA_QC_CLEAN_LABELS",
+        "official_version": "full_data_qc_clean_v1",
+        "official_role": "FIT",
+        "fitonly_copy": 0,
+        "mle": 2,
+        "cluster": 2,
+        "outlier": 0,
+        "stored_score": 1.6709474458780589,
+        "recomputed_S": 1.6709474458780589,
+        "terms": [
+          [
+            "prev",
+            5.843218,
+            0.8226926449570849,
+            0.5554730666795545
+          ],
+          [
+            "next",
+            0.013103,
+            0.44229873824369703,
+            1.4371481825831955
+          ],
+          [
+            "skip",
+            5.856321,
+            1.2431342807172103,
+            0.8384496291552117
+          ]
+        ],
+        "prev": {
+          "row_id": "fov019/cell006|chr10|78261141|1334",
+          "pos": 78261141,
+          "role": "HELDOUT",
+          "copy": 0,
+          "xyz": [
+            17.983603515625,
+            8.3417919921875,
+            1.5
+          ]
+        },
+        "next": {
+          "row_id": "fov019/cell006|chr10|84117462|983",
+          "pos": 84117462,
+          "role": "FIT",
+          "copy": 0,
+          "xyz": [
+            18.0919384765625,
+            7.2584423828125,
+            0.9
+          ]
+        },
+        "in_deletion_log": false,
+        "chain_scale": 0.5,
+        "search": "exhaustive",
+        "other_homolog_near": null,
+        "coord_match": true
+      },
+      {
+        "row_id": "fov019/cell006|chr10|84117462|983",
+        "fit_xyz": [
+          18.0919384765625,
+          7.2584423828125,
+          0.9
+        ],
+        "qc_xyz": [
+          18.0919384765625,
+          7.2584423828125,
+          0.9
+        ],
+        "pos": 84117462,
+        "amp": 983,
+        "qc_copy": 0,
+        "official_copy": 0,
+        "official_source": "FULL_DATA_QC_CLEAN_LABELS",
+        "official_version": "full_data_qc_clean_v1",
+        "official_role": "FIT",
+        "fitonly_copy": 0,
+        "mle": 2,
+        "cluster": 2,
+        "outlier": 0,
+        "stored_score": 1.9821945352249206,
+        "recomputed_S": 1.9821945352249206,
+        "terms": [
+          [
+            "prev",
+            0.013103,
+            0.44229873824369703,
+            1.4371481825831955
+          ],
+          [
+            "next",
+            6.82879,
+            1.8827097642466846,
+            1.179376881208033
+          ],
+          [
+            "skip",
+            6.841893,
+            1.9399934254490645,
+            1.2141376328099085
+          ]
+        ],
+        "prev": {
+          "row_id": "fov019/cell006|chr10|84104359|632",
+          "pos": 84104359,
+          "role": "FIT",
+          "copy": 0,
+          "xyz": [
+            18.0919384765625,
+            7.583447265625,
+            1.2
+          ]
+        },
+        "next": {
+          "row_id": "fov019/cell006|chr10|90946252|11",
+          "pos": 90946252,
+          "role": "HELDOUT",
+          "copy": 0,
+          "xyz": [
+            16.683583984375,
+            6.3917626953125,
+            1.8
+          ]
+        },
+        "in_deletion_log": false,
+        "chain_scale": 0.5,
+        "search": "exhaustive",
+        "other_homolog_near": null,
+        "coord_match": true
+      }
+    ]
+  },
+  {
+    "rho": 21.169217870184852,
+    "dg": 46346,
+    "d": 0.9811085714115871,
+    "cell": "fov007/cell005",
+    "chrom": "chr5",
+    "copy": 0,
+    "edge_g_Mb": 0.046346,
+    "edge_d": 0.981108571411587,
+    "edge_z": 3.0037672973694964,
+    "edge_z2": 9.02261797674645,
+    "points": [
+      {
+        "row_id": "fov007/cell005|chr5|5294686|135",
+        "fit_xyz": [
+          14.516884765625,
+          13.1085302734375,
+          0.9
+        ],
+        "qc_xyz": [
+          14.516884765625,
+          13.1085302734375,
+          0.9
+        ],
+        "pos": 5294686,
+        "amp": 135,
+        "qc_copy": 0,
+        "official_copy": 0,
+        "official_source": "FULL_DATA_QC_CLEAN_LABELS",
+        "official_version": "full_data_qc_clean_v1",
+        "official_role": "FIT",
+        "fitonly_copy": 0,
+        "mle": 0,
+        "cluster": 0,
+        "outlier": 0,
+        "stored_score": 9.02261797674645,
+        "recomputed_S": 9.02261797674645,
+        "terms": [
+          [
+            "next",
+            0.046346,
+            0.981108571411587,
+            3.0037672973694964
+          ]
+        ],
+        "prev": null,
+        "next": {
+          "row_id": "fov007/cell005|chr5|5341032|766",
+          "pos": 5341032,
+          "role": "FIT",
+          "copy": 0,
+          "xyz": [
+            14.1918798828125,
+            13.3252001953125,
+            1.8
+          ]
+        },
+        "in_deletion_log": false,
+        "chain_scale": 0.4,
+        "search": "exhaustive",
+        "other_homolog_near": null,
+        "coord_match": true
+      },
+      {
+        "row_id": "fov007/cell005|chr5|5341032|766",
+        "fit_xyz": [
+          14.1918798828125,
+          13.3252001953125,
+          1.8
+        ],
+        "qc_xyz": [
+          14.1918798828125,
+          13.3252001953125,
+          1.8
+        ],
+        "pos": 5341032,
+        "amp": 766,
+        "qc_copy": 0,
+        "official_copy": 0,
+        "official_source": "FULL_DATA_QC_CLEAN_LABELS",
+        "official_version": "full_data_qc_clean_v1",
+        "official_role": "FIT",
+        "fitonly_copy": 0,
+        "mle": 0,
+        "cluster": 0,
+        "outlier": 0,
+        "stored_score": 8.976810448866635,
+        "recomputed_S": 8.976810448866635,
+        "terms": [
+          [
+            "prev",
+            0.046346,
+            0.981108571411587,
+            3.0037672973694964
+          ],
+          [
+            "next",
+            17.573773,
+            2.0112653448931326,
+            0.793995971503206
+          ],
+          [
+            "skip",
+            17.620119,
+            2.085760695490277,
+            0.8223363853333584
+          ]
+        ],
+        "prev": {
+          "row_id": "fov007/cell005|chr5|5294686|135",
+          "pos": 5294686,
+          "role": "FIT",
+          "copy": 0,
+          "xyz": [
+            14.516884765625,
+            13.1085302734375,
+            0.9
+          ]
+        },
+        "next": {
+          "row_id": "fov007/cell005|chr5|22914805|192",
+          "pos": 22914805,
+          "role": "HELDOUT",
+          "copy": 0,
+          "xyz": [
+            13.216865234375,
+            11.5918408203125,
+            1.5
+          ]
+        },
+        "in_deletion_log": false,
+        "chain_scale": 0.4,
+        "search": "exhaustive",
+        "other_homolog_near": null,
+        "coord_match": true
+      }
+    ]
+  },
+  {
+    "rho": 20.271996212219907,
+    "dg": 25999,
+    "d": 0.5270516295215054,
+    "cell": "fov024/cell004",
+    "chrom": "chr10",
+    "copy": 0,
+    "edge_g_Mb": 0.025999,
+    "edge_d": 0.5270516295215054,
+    "edge_z": 1.6720457479262023,
+    "edge_z2": 2.7957369831580934,
+    "points": [
+      {
+        "row_id": "fov024/cell004|chr10|129383150|1684",
+        "fit_xyz": [
+          15.816904296875,
+          17.983603515625,
+          1.8
+        ],
+        "qc_xyz": [
+          15.816904296875,
+          17.983603515625,
+          1.8
+        ],
+        "pos": 129383150,
+        "amp": 1684,
+        "qc_copy": 0,
+        "official_copy": 0,
+        "official_source": "FULL_DATA_QC_CLEAN_LABELS",
+        "official_version": "full_data_qc_clean_v1",
+        "official_role": "FIT",
+        "fitonly_copy": 0,
+        "mle": 0,
+        "cluster": 0,
+        "outlier": 0,
+        "stored_score": 2.213934488536156,
+        "recomputed_S": 2.213934488536156,
+        "terms": [
+          [
+            "prev",
+            5.457503,
+            1.8638651435534648,
+            1.3002898186064051
+          ],
+          [
+            "next",
+            0.025999,
+            0.5270516295215054,
+            1.6720457479262023
+          ],
+          [
+            "skip",
+            5.483502,
+            2.1658009591006335,
+            1.5074999525682962
+          ]
+        ],
+        "prev": {
+          "row_id": "fov024/cell004|chr10|123925647|285",
+          "pos": 123925647,
+          "role": "FIT",
+          "copy": 0,
+          "xyz": [
+            14.7335546875,
+            16.4669140625,
+            1.8
+          ]
+        },
+        "next": {
+          "row_id": "fov024/cell004|chr10|129409149|685",
+          "pos": 129409149,
+          "role": "FIT",
+          "copy": 0,
+          "xyz": [
+            16.250244140625,
+            17.983603515625,
+            1.5
+          ]
+        },
+        "in_deletion_log": false,
+        "chain_scale": 0.5,
+        "search": "exhaustive",
+        "other_homolog_near": null,
+        "coord_match": true
+      },
+      {
+        "row_id": "fov024/cell004|chr10|129409149|685",
+        "fit_xyz": [
+          16.250244140625,
+          17.983603515625,
+          1.5
+        ],
+        "qc_xyz": [
+          16.250244140625,
+          17.983603515625,
+          1.5
+        ],
+        "pos": 129409149,
+        "amp": 685,
+        "qc_copy": 0,
+        "official_copy": 0,
+        "official_source": "FULL_DATA_QC_CLEAN_LABELS",
+        "official_version": "full_data_qc_clean_v1",
+        "official_role": "FIT",
+        "fitonly_copy": 0,
+        "mle": 0,
+        "cluster": 0,
+        "outlier": 0,
+        "stored_score": 2.7957369831580934,
+        "recomputed_S": 2.7957369831580934,
+        "terms": [
+          [
+            "prev",
+            0.025999,
+            0.5270516295215054,
+            1.6720457479262023
+          ]
+        ],
+        "prev": {
+          "row_id": "fov024/cell004|chr10|129383150|1684",
+          "pos": 129383150,
+          "role": "FIT",
+          "copy": 0,
+          "xyz": [
+            15.816904296875,
+            17.983603515625,
+            1.8
+          ]
+        },
+        "next": null,
+        "in_deletion_log": false,
+        "chain_scale": 0.5,
+        "search": "exhaustive",
+        "other_homolog_near": null,
+        "coord_match": true
+      }
+    ]
+  },
+  {
+    "rho": 18.390875391232044,
+    "dg": 18628,
+    "d": 0.3425852267878705,
+    "cell": "fov016/cell005",
+    "chrom": "chr11",
+    "copy": 0,
+    "edge_g_Mb": 0.018628,
+    "edge_d": 0.3425852267878705,
+    "edge_z": 1.1016451868888888,
+    "edge_z2": 1.2136221177954547,
+    "points": [
+      {
+        "row_id": "fov016/cell005|chr11|106562020|1147",
+        "fit_xyz": [
+          3.683388671875,
+          8.9918017578125,
+          3.0
+        ],
+        "qc_xyz": [
+          3.683388671875,
+          8.9918017578125,
+          3.0
+        ],
+        "pos": 106562020,
+        "amp": 1147,
+        "qc_copy": 0,
+        "official_copy": 0,
+        "official_source": "FULL_DATA_QC_CLEAN_LABELS",
+        "official_version": "full_data_qc_clean_v1",
+        "official_role": "FIT",
+        "fitonly_copy": 0,
+        "mle": 2,
+        "cluster": 1,
+        "outlier": 0,
+        "stored_score": 1.4810802386154558,
+        "recomputed_S": 1.4810802386154558,
+        "terms": [
+          [
+            "prev",
+            8.601232,
+            2.0689147470860245,
+            1.1590161371580983
+          ],
+          [
+            "next",
+            0.018628,
+            0.3425852267878705,
+            1.1016451868888888
+          ],
+          [
+            "skip",
+            8.61986,
+            1.8534785782129486,
+            1.0372368511448475
+          ]
+        ],
+        "prev": {
+          "row_id": "fov016/cell005|chr11|97960788|1350",
+          "pos": 97960788,
+          "role": "FIT",
+          "copy": 0,
+          "xyz": [
+            3.46671875,
+            7.583447265625,
+            1.5
+          ]
+        },
+        "next": {
+          "row_id": "fov016/cell005|chr11|106580648|1944",
+          "pos": 106580648,
+          "role": "FIT",
+          "copy": 0,
+          "xyz": [
+            3.5750537109375,
+            8.666796875,
+            3.0
+          ]
+        },
+        "in_deletion_log": false,
+        "chain_scale": 0.5,
+        "search": "exhaustive",
+        "other_homolog_near": null,
+        "coord_match": true
+      },
+      {
+        "row_id": "fov016/cell005|chr11|106580648|1944",
+        "fit_xyz": [
+          3.5750537109375,
+          8.666796875,
+          3.0
+        ],
+        "qc_xyz": [
+          3.5750537109375,
+          8.666796875,
+          3.0
+        ],
+        "pos": 106580648,
+        "amp": 1944,
+        "qc_copy": 0,
+        "official_copy": 0,
+        "official_source": "FULL_DATA_QC_CLEAN_LABELS",
+        "official_version": "full_data_qc_clean_v1",
+        "official_role": "FIT",
+        "fitonly_copy": 0,
+        "mle": 2,
+        "cluster": 1,
+        "outlier": 0,
+        "stored_score": 1.066685226178306,
+        "recomputed_S": 1.066685226178306,
+        "terms": [
+          [
+            "prev",
+            0.018628,
+            0.3425852267878705,
+            1.1016451868888888
+          ],
+          [
+            "next",
+            11.170072,
+            1.7888999124468519,
+            0.882267682758462
+          ],
+          [
+            "skip",
+            11.1887,
+            1.9520397056262704,
+            0.9619423868699907
+          ]
+        ],
+        "prev": {
+          "row_id": "fov016/cell005|chr11|106562020|1147",
+          "pos": 106562020,
+          "role": "FIT",
+          "copy": 0,
+          "xyz": [
+            3.683388671875,
+            8.9918017578125,
+            3.0
+          ]
+        },
+        "next": {
+          "row_id": "fov016/cell005|chr11|117750720|128",
+          "pos": 117750720,
+          "role": "FIT",
+          "copy": 0,
+          "xyz": [
+            4.8750732421875,
+            7.4751123046875,
+            2.7
+          ]
+        },
+        "in_deletion_log": false,
+        "chain_scale": 0.5,
+        "search": "exhaustive",
+        "other_homolog_near": null,
+        "coord_match": true
+      }
+    ]
+  },
+  {
+    "rho": 13.43617779605771,
+    "dg": 71672,
+    "d": 0.9629977349990482,
+    "cell": "fov019/cell006",
+    "chrom": "chr8",
+    "copy": 0,
+    "edge_g_Mb": 0.071672,
+    "edge_d": 0.9629977349990482,
+    "edge_z": 2.8298758675093105,
+    "edge_z2": 8.008197425511574,
+    "points": [
+      {
+        "row_id": "fov019/cell006|chr8|138562881|215",
+        "fit_xyz": [
+          10.616826171875,
+          2.4917041015625,
+          1.8
+        ],
+        "qc_xyz": [
+          10.616826171875,
+          2.4917041015625,
+          1.8
+        ],
+        "pos": 138562881,
+        "amp": 215,
+        "qc_copy": 0,
+        "official_copy": 0,
+        "official_source": "FULL_DATA_QC_CLEAN_LABELS",
+        "official_version": "full_data_qc_clean_v1",
+        "official_role": "FIT",
+        "fitonly_copy": 1,
+        "mle": 2,
+        "cluster": 0,
+        "outlier": 0,
+        "stored_score": 7.809994217304898,
+        "recomputed_S": 7.809994217304898,
+        "terms": [
+          [
+            "prev",
+            11.964667,
+            0.7862193518731478,
+            0.37493127012430866
+          ],
+          [
+            "next",
+            0.071672,
+            0.9629977349990482,
+            2.8298758675093105
+          ],
+          [
+            "skip",
+            12.036339,
+            1.2241066068153437,
+            0.582045243536705
+          ]
+        ],
+        "prev": {
+          "row_id": "fov019/cell006|chr8|126598214|871",
+          "pos": 126598214,
+          "role": "FIT",
+          "copy": 0,
+          "xyz": [
+            9.96681640625,
+            2.816708984375,
+            2.1
+          ]
+        },
+        "next": {
+          "row_id": "fov019/cell006|chr8|138634553|916",
+          "pos": 138634553,
+          "role": "FIT",
+          "copy": 0,
+          "xyz": [
+            10.9418310546875,
+            2.383369140625,
+            2.7
+          ]
+        },
+        "in_deletion_log": false,
+        "chain_scale": 0.35,
+        "search": "dp",
+        "other_homolog_near": null,
+        "coord_match": true
+      },
+      {
+        "row_id": "fov019/cell006|chr8|138634553|916",
+        "fit_xyz": [
+          10.9418310546875,
+          2.383369140625,
+          2.7
+        ],
+        "qc_xyz": [
+          10.9418310546875,
+          2.383369140625,
+          2.7
+        ],
+        "pos": 138634553,
+        "amp": 916,
+        "qc_copy": 0,
+        "official_copy": 0,
+        "official_source": "FULL_DATA_QC_CLEAN_LABELS",
+        "official_version": "full_data_qc_clean_v1",
+        "official_role": "FIT",
+        "fitonly_copy": 1,
+        "mle": 2,
+        "cluster": 0,
+        "outlier": 0,
+        "stored_score": 8.008197425511574,
+        "recomputed_S": 8.008197425511574,
+        "terms": [
+          [
+            "prev",
+            0.071672,
+            0.9629977349990482,
+            2.8298758675093105
+          ]
+        ],
+        "prev": {
+          "row_id": "fov019/cell006|chr8|138562881|215",
+          "pos": 138562881,
+          "role": "FIT",
+          "copy": 0,
+          "xyz": [
+            10.616826171875,
+            2.4917041015625,
+            1.8
+          ]
+        },
+        "next": null,
+        "in_deletion_log": false,
+        "chain_scale": 0.35,
+        "search": "dp",
+        "other_homolog_near": null,
+        "coord_match": true
+      }
+    ]
+  },
+  {
+    "rho": 13.170954738318141,
+    "dg": 72184,
+    "d": 0.9507321968307566,
+    "cell": "fov016/cell002",
+    "chrom": "chr5",
+    "copy": 1,
+    "edge_g_Mb": 0.072184,
+    "edge_d": 0.9507321968307566,
+    "edge_z": 2.7916114229597273,
+    "edge_z2": 7.793094336799234,
+    "points": [
+      {
+        "row_id": "fov016/cell002|chr5|44535866|542",
+        "fit_xyz": [
+          8.5584619140625,
+          5.200078125,
+          3.0
+        ],
+        "qc_xyz": [
+          8.5584619140625,
+          5.200078125,
+          3.0
+        ],
+        "pos": 44535866,
+        "amp": 542,
+        "qc_copy": 1,
+        "official_copy": 1,
+        "official_source": "FULL_DATA_QC_CLEAN_LABELS",
+        "official_version": "full_data_qc_clean_v1",
+        "official_role": "FIT",
+        "fitonly_copy": 1,
+        "mle": 1,
+        "cluster": 1,
+        "outlier": 0,
+        "stored_score": 7.002078851671811,
+        "recomputed_S": 7.002078851671811,
+        "terms": [
+          [
+            "prev",
+            1.749213,
+            0.4925180493111759,
+            0.5805523224495783
+          ],
+          [
+            "next",
+            0.072184,
+            0.9507321968307566,
+            2.7916114229597273
+          ],
+          [
+            "skip",
+            1.821397,
+            0.9171668409916027,
+            1.0621000349444596
+          ]
+        ],
+        "prev": {
+          "row_id": "fov016/cell002|chr5|42786653|1218",
+          "pos": 42786653,
+          "role": "FIT",
+          "copy": 1,
+          "xyz": [
+            8.7751318359375,
+            4.8750732421875,
+            2.7
+          ]
+        },
+        "next": {
+          "row_id": "fov016/cell002|chr5|44608050|955",
+          "pos": 44608050,
+          "role": "FIT",
+          "copy": 1,
+          "xyz": [
+            8.3417919921875,
+            5.416748046875,
+            2.1
+          ]
+        },
+        "in_deletion_log": false,
+        "chain_scale": 0.5,
+        "search": "dp",
+        "other_homolog_near": null,
+        "coord_match": true
+      },
+      {
+        "row_id": "fov016/cell002|chr5|44608050|955",
+        "fit_xyz": [
+          8.3417919921875,
+          5.416748046875,
+          2.1
+        ],
+        "qc_xyz": [
+          8.3417919921875,
+          5.416748046875,
+          2.1
+        ],
+        "pos": 44608050,
+        "amp": 955,
+        "qc_copy": 1,
+        "official_copy": 1,
+        "official_source": "FULL_DATA_QC_CLEAN_LABELS",
+        "official_version": "full_data_qc_clean_v1",
+        "official_role": "FIT",
+        "fitonly_copy": 1,
+        "mle": 1,
+        "cluster": 1,
+        "outlier": 0,
+        "stored_score": 7.7502279056488605,
+        "recomputed_S": 7.7502279056488605,
+        "terms": [
+          [
+            "prev",
+            0.072184,
+            0.9507321968307566,
+            2.7916114229597273
+          ],
+          [
+            "next",
+            38.849402,
+            3.0984556406002746,
+            0.8258648359579587
+          ],
+          [
+            "skip",
+            38.921586,
+            3.197286965004295,
+            0.8514218451638645
+          ]
+        ],
+        "prev": {
+          "row_id": "fov016/cell002|chr5|44535866|542",
+          "pos": 44535866,
+          "role": "FIT",
+          "copy": 1,
+          "xyz": [
+            8.5584619140625,
+            5.200078125,
+            3.0
+          ]
+        },
+        "next": {
+          "row_id": "fov016/cell002|chr5|83457452|480",
+          "pos": 83457452,
+          "role": "HELDOUT",
+          "copy": 1,
+          "xyz": [
+            6.50009765625,
+            2.9250439453125,
+            2.1
+          ]
+        },
+        "in_deletion_log": false,
+        "chain_scale": 0.5,
+        "search": "dp",
+        "other_homolog_near": null,
+        "coord_match": true
+      }
+    ]
+  },
+  {
+    "rho": 12.2409507777464,
+    "dg": 52860,
+    "d": 0.6470566581116747,
+    "cell": "fov019/cell006",
+    "chrom": "chr1",
+    "copy": 0,
+    "edge_g_Mb": 0.05286,
+    "edge_d": 0.6470566581116747,
+    "edge_z": 1.9596120484267705,
+    "edge_z2": 3.8400793803393634,
+    "points": [
+      {
+        "row_id": "fov019/cell006|chr1|47765754|1341",
+        "fit_xyz": [
+          8.23345703125,
+          8.1251220703125,
+          2.7
+        ],
+        "qc_xyz": [
+          8.23345703125,
+          8.1251220703125,
+          2.7
+        ],
+        "pos": 47765754,
+        "amp": 1341,
+        "qc_copy": 0,
+        "official_copy": 0,
+        "official_source": "FULL_DATA_QC_CLEAN_LABELS",
+        "official_version": "full_data_qc_clean_v1",
+        "official_role": "FIT",
+        "fitonly_copy": 0,
+        "mle": 2,
+        "cluster": 2,
+        "outlier": 0,
+        "stored_score": 3.55808001730969,
+        "recomputed_S": 3.55808001730969,
+        "terms": [
+          [
+            "prev",
+            1.833051,
+            0.49251804931117577,
+            0.5687493964659894
+          ],
+          [
+            "next",
+            0.05286,
+            0.6470566581116747,
+            1.9596120484267705
+          ],
+          [
+            "skip",
+            1.885911,
+            0.682324585781979,
+            0.7781228945417946
+          ]
+        ],
+        "prev": {
+          "row_id": "fov019/cell006|chr1|45932703|222",
+          "pos": 45932703,
+          "role": "FIT",
+          "copy": 0,
+          "xyz": [
+            8.5584619140625,
+            7.9084521484375,
+            2.4
+          ]
+        },
+        "next": {
+          "row_id": "fov019/cell006|chr1|47818614|640",
+          "pos": 47818614,
+          "role": "FIT",
+          "copy": 0,
+          "xyz": [
+            8.1251220703125,
+            8.3417919921875,
+            2.1
+          ]
+        },
+        "in_deletion_log": false,
+        "chain_scale": 0.5,
+        "search": "dp",
+        "other_homolog_near": null,
+        "coord_match": true
+      },
+      {
+        "row_id": "fov019/cell006|chr1|47818614|640",
+        "fit_xyz": [
+          8.1251220703125,
+          8.3417919921875,
+          2.1
+        ],
+        "qc_xyz": [
+          8.1251220703125,
+          8.3417919921875,
+          2.1
+        ],
+        "pos": 47818614,
+        "amp": 640,
+        "qc_copy": 0,
+        "official_copy": 0,
+        "official_source": "FULL_DATA_QC_CLEAN_LABELS",
+        "official_version": "full_data_qc_clean_v1",
+        "official_role": "FIT",
+        "fitonly_copy": 0,
+        "mle": 2,
+        "cluster": 2,
+        "outlier": 0,
+        "stored_score": 3.971604943460931,
+        "recomputed_S": 3.971604943460931,
+        "terms": [
+          [
+            "prev",
+            0.05286,
+            0.6470566581116747,
+            1.9596120484267705
+          ],
+          [
+            "next",
+            9.281649,
+            1.8785057577951656,
+            1.0140917732958337
+          ],
+          [
+            "skip",
+            9.334509,
+            1.7591289671028654,
+            0.9470251113591025
+          ]
+        ],
+        "prev": {
+          "row_id": "fov019/cell006|chr1|47765754|1341",
+          "pos": 47765754,
+          "role": "FIT",
+          "copy": 0,
+          "xyz": [
+            8.23345703125,
+            8.1251220703125,
+            2.7
+          ]
+        },
+        "next": {
+          "row_id": "fov019/cell006|chr1|57100263|1335",
+          "pos": 57100263,
+          "role": "FIT",
+          "copy": 0,
+          "xyz": [
+            9.96681640625,
+            8.1251220703125,
+            2.4
+          ]
+        },
+        "in_deletion_log": false,
+        "chain_scale": 0.5,
+        "search": "dp",
+        "other_homolog_near": null,
+        "coord_match": true
+      }
+    ]
+  },
+  {
+    "rho": 12.167369559582154,
+    "dg": 73782,
+    "d": 0.8977328608450905,
+    "cell": "fov007/cell005",
+    "chrom": "chrX",
+    "copy": 0,
+    "edge_g_Mb": 0.073782,
+    "edge_d": 0.8977328608450905,
+    "edge_z": 2.6294778781201753,
+    "edge_z2": 6.914153911523379,
+    "points": [
+      {
+        "row_id": "fov007/cell005|chrX|147078388|283",
+        "fit_xyz": [
+          10.40015625,
+          16.03357421875,
+          1.5
+        ],
+        "qc_xyz": [
+          10.40015625,
+          16.03357421875,
+          1.5
+        ],
+        "pos": 147078388,
+        "amp": 283,
+        "qc_copy": 0,
+        "official_copy": 0,
+        "official_source": "FULL_DATA_QC_CLEAN_LABELS",
+        "official_version": "full_data_qc_clean_v1",
+        "official_role": "FIT",
+        "fitonly_copy": 0,
+        "mle": 1,
+        "cluster": 1,
+        "outlier": 0,
+        "stored_score": 6.154865494716573,
+        "recomputed_S": 6.154865494716573,
+        "terms": [
+          [
+            "prev",
+            4.700946,
+            0.8779036952633928,
+            0.6575844456021256
+          ],
+          [
+            "next",
+            0.073782,
+            0.8977328608450905,
+            2.6294778781201753
+          ],
+          [
+            "skip",
+            4.774728,
+            1.4682230605338686,
+            1.0916527469413804
+          ]
+        ],
+        "prev": {
+          "row_id": "fov007/cell005|chrX|142377442|446",
+          "pos": 142377442,
+          "role": "HELDOUT",
+          "copy": 0,
+          "xyz": [
+            11.1585009765625,
+            16.3585791015625,
+            1.2
+          ]
+        },
+        "next": {
+          "row_id": "fov007/cell005|chrX|147152170|981",
+          "pos": 147152170,
+          "role": "FIT",
+          "copy": 0,
+          "xyz": [
+            9.8584814453125,
+            16.683583984375,
+            1.8
+          ]
+        },
+        "in_deletion_log": false,
+        "chain_scale": 0.5,
+        "search": "single_copy",
+        "other_homolog_near": null,
+        "coord_match": true
+      },
+      {
+        "row_id": "fov007/cell005|chrX|147152170|981",
+        "fit_xyz": [
+          9.8584814453125,
+          16.683583984375,
+          1.8
+        ],
+        "qc_xyz": [
+          9.8584814453125,
+          16.683583984375,
+          1.8
+        ],
+        "pos": 147152170,
+        "amp": 981,
+        "qc_copy": 0,
+        "official_copy": 0,
+        "official_source": "FULL_DATA_QC_CLEAN_LABELS",
+        "official_version": "full_data_qc_clean_v1",
+        "official_role": "FIT",
+        "fitonly_copy": 0,
+        "mle": 1,
+        "cluster": 1,
+        "outlier": 0,
+        "stored_score": 3.5413631210197654,
+        "recomputed_S": 3.5413631210197654,
+        "terms": [
+          [
+            "prev",
+            0.073782,
+            0.8977328608450905,
+            2.6294778781201753
+          ],
+          [
+            "next",
+            3.916106,
+            3.2590642374772743,
+            2.661193858070275
+          ],
+          [
+            "skip",
+            3.989888,
+            3.9947088761657823,
+            3.2333795850061544
+          ]
+        ],
+        "prev": {
+          "row_id": "fov007/cell005|chrX|147078388|283",
+          "pos": 147078388,
+          "role": "FIT",
+          "copy": 0,
+          "xyz": [
+            10.40015625,
+            16.03357421875,
+            1.5
+          ]
+        },
+        "next": {
+          "row_id": "fov007/cell005|chrX|151068276|309",
+          "pos": 151068276,
+          "role": "FIT",
+          "copy": 0,
+          "xyz": [
+            6.716767578125,
+            17.550263671875,
+            1.8
+          ]
+        },
+        "in_deletion_log": false,
+        "chain_scale": 0.5,
+        "search": "single_copy",
+        "other_homolog_near": null,
+        "coord_match": true
+      }
+    ]
+  },
+  {
+    "rho": 11.803353543676483,
+    "dg": 85124,
+    "d": 1.004748667051917,
+    "cell": "fov018/cell001",
+    "chrom": "chr7",
+    "copy": 1,
+    "edge_g_Mb": 0.085124,
+    "edge_d": 1.004748667051917,
+    "edge_z": 2.8927001811624793,
+    "edge_z2": 8.367714338097441,
+    "points": [
+      {
+        "row_id": "fov018/cell001|chr7|70083395|563",
+        "fit_xyz": [
+          15.816904296875,
+          12.6751904296875,
+          1.5
+        ],
+        "qc_xyz": [
+          15.816904296875,
+          12.6751904296875,
+          1.5
+        ],
+        "pos": 70083395,
+        "amp": 563,
+        "qc_copy": 1,
+        "official_copy": 1,
+        "official_source": "FULL_DATA_QC_CLEAN_LABELS",
+        "official_version": "full_data_qc_clean_v1",
+        "official_role": "FIT",
+        "fitonly_copy": 1,
+        "mle": 2,
+        "cluster": 2,
+        "outlier": 0,
+        "stored_score": 8.916327741330232,
+        "recomputed_S": 8.916327741330232,
+        "terms": [
+          [
+            "prev",
+            8.347038,
+            1.5650942092866498,
+            0.8896410438836364
+          ],
+          [
+            "next",
+            0.085124,
+            1.004748667051917,
+            2.8927001811624793
+          ],
+          [
+            "skip",
+            8.432162,
+            0.8712288837528325,
+            0.4927958844486979
+          ]
+        ],
+        "prev": {
+          "row_id": "fov018/cell001|chr7|61736357|1001",
+          "pos": 61736357,
+          "role": "FIT",
+          "copy": 1,
+          "xyz": [
+            15.7085693359375,
+            12.2418505859375,
+            3.0
+          ]
+        },
+        "next": {
+          "row_id": "fov018/cell001|chr7|70168519|473",
+          "pos": 70168519,
+          "role": "FIT",
+          "copy": 1,
+          "xyz": [
+            16.250244140625,
+            12.56685546875,
+            2.4
+          ]
+        },
+        "in_deletion_log": false,
+        "chain_scale": 0.5,
+        "search": "dp",
+        "other_homolog_near": null,
+        "coord_match": true
+      },
+      {
+        "row_id": "fov018/cell001|chr7|70168519|473",
+        "fit_xyz": [
+          16.250244140625,
+          12.56685546875,
+          2.4
+        ],
+        "qc_xyz": [
+          16.250244140625,
+          12.56685546875,
+          2.4
+        ],
+        "pos": 70168519,
+        "amp": 473,
+        "qc_copy": 1,
+        "official_copy": 1,
+        "official_source": "FULL_DATA_QC_CLEAN_LABELS",
+        "official_version": "full_data_qc_clean_v1",
+        "official_role": "FIT",
+        "fitonly_copy": 1,
+        "mle": 2,
+        "cluster": 2,
+        "outlier": 0,
+        "stored_score": 3.9129980863253673,
+        "recomputed_S": 3.9129980863253673,
+        "terms": [
+          [
+            "prev",
+            0.085124,
+            1.004748667051917,
+            2.8927001811624793
+          ],
+          [
+            "next",
+            1.019568,
+            0.715942755321461,
+            1.059007570499196
+          ],
+          [
+            "skip",
+            1.104692,
+            1.649078091071852,
+            2.361400704274199
+          ]
+        ],
+        "prev": {
+          "row_id": "fov018/cell001|chr7|70083395|563",
+          "pos": 70083395,
+          "role": "FIT",
+          "copy": 1,
+          "xyz": [
+            15.816904296875,
+            12.6751904296875,
+            1.5
+          ]
+        },
+        "next": {
+          "row_id": "fov018/cell001|chr7|71188087|298",
+          "pos": 71188087,
+          "role": "FIT",
+          "copy": 1,
+          "xyz": [
+            16.4669140625,
+            12.8918603515625,
+            3.0
+          ]
+        },
+        "in_deletion_log": false,
+        "chain_scale": 0.5,
+        "search": "dp",
+        "other_homolog_near": null,
+        "coord_match": true
+      }
+    ]
+  },
+  {
+    "rho": 9.93716390914512,
+    "dg": 65412,
+    "d": 0.6500097656250006,
+    "cell": "fov018/cell001",
+    "chrom": "chr16",
+    "copy": 0,
+    "edge_g_Mb": 0.065412,
+    "edge_d": 0.6500097656250006,
+    "edge_z": 1.928987995487947,
+    "edge_z2": 3.7209946867366077,
+    "points": [
+      {
+        "row_id": "fov018/cell001|chr16|8158237|32",
+        "fit_xyz": [
+          5.0917431640625,
+          12.6751904296875,
+          1.2
+        ],
+        "qc_xyz": [
+          5.0917431640625,
+          12.6751904296875,
+          1.2
+        ],
+        "pos": 8158237,
+        "amp": 32,
+        "qc_copy": 0,
+        "official_copy": 0,
+        "official_source": "FULL_DATA_QC_CLEAN_LABELS",
+        "official_version": "full_data_qc_clean_v1",
+        "official_role": "FIT",
+        "fitonly_copy": 0,
+        "mle": 0,
+        "cluster": 0,
+        "outlier": 0,
+        "stored_score": 3.7209946867366077,
+        "recomputed_S": 3.7209946867366077,
+        "terms": [
+          [
+            "next",
+            0.065412,
+            0.6500097656250006,
+            1.928987995487947
+          ]
+        ],
+        "prev": null,
+        "next": {
+          "row_id": "fov018/cell001|chr16|8223649|416",
+          "pos": 8223649,
+          "role": "FIT",
+          "copy": 0,
+          "xyz": [
+            5.0917431640625,
+            12.0251806640625,
+            1.2
+          ]
+        },
+        "in_deletion_log": false,
+        "chain_scale": 0.5,
+        "search": "exhaustive",
+        "other_homolog_near": null,
+        "coord_match": true
+      },
+      {
+        "row_id": "fov018/cell001|chr16|8223649|416",
+        "fit_xyz": [
+          5.0917431640625,
+          12.0251806640625,
+          1.2
+        ],
+        "qc_xyz": [
+          5.0917431640625,
+          12.0251806640625,
+          1.2
+        ],
+        "pos": 8223649,
+        "amp": 416,
+        "qc_copy": 0,
+        "official_copy": 0,
+        "official_source": "FULL_DATA_QC_CLEAN_LABELS",
+        "official_version": "full_data_qc_clean_v1",
+        "official_role": "FIT",
+        "fitonly_copy": 0,
+        "mle": 0,
+        "cluster": 0,
+        "outlier": 0,
+        "stored_score": 2.4024264216029607,
+        "recomputed_S": 2.4024264216029607,
+        "terms": [
+          [
+            "prev",
+            0.065412,
+            0.6500097656250006,
+            1.928987995487947
+          ],
+          [
+            "next",
+            9.017292,
+            3.2966876472391964,
+            1.8048874567445998
+          ],
+          [
+            "skip",
+            9.082704,
+            3.9210906043867566,
+            2.139202420681044
+          ]
+        ],
+        "prev": {
+          "row_id": "fov018/cell001|chr16|8158237|32",
+          "pos": 8158237,
+          "role": "FIT",
+          "copy": 0,
+          "xyz": [
+            5.0917431640625,
+            12.6751904296875,
+            1.2
+          ]
+        },
+        "next": {
+          "row_id": "fov018/cell001|chr16|17240941|168",
+          "pos": 17240941,
+          "role": "FIT",
+          "copy": 0,
+          "xyz": [
+            4.6584033203125,
+            8.883466796875,
+            2.1
+          ]
+        },
+        "in_deletion_log": false,
+        "chain_scale": 0.5,
+        "search": "exhaustive",
+        "other_homolog_near": null,
+        "coord_match": true
+      }
+    ]
+  },
+  {
+    "rho": 8.219150499941893,
+    "dg": 143795,
+    "d": 1.1818727461391445,
+    "cell": "fov024/cell002",
+    "chrom": "chr8",
+    "copy": 0,
+    "edge_g_Mb": 0.143795,
+    "edge_d": 1.1818727461391445,
+    "edge_z": 3.1389497894053737,
+    "edge_z2": 9.85300578040804,
+    "points": [
+      {
+        "row_id": "fov024/cell002|chr8|14536638|744",
+        "fit_xyz": [
+          11.8085107421875,
+          11.483505859375,
+          1.5
+        ],
+        "qc_xyz": [
+          11.8085107421875,
+          11.483505859375,
+          1.5
+        ],
+        "pos": 14536638,
+        "amp": 744,
+        "qc_copy": 0,
+        "official_copy": 0,
+        "official_source": "FULL_DATA_QC_CLEAN_LABELS",
+        "official_version": "full_data_qc_clean_v1",
+        "official_role": "FIT",
+        "fitonly_copy": 0,
+        "mle": 0,
+        "cluster": 0,
+        "outlier": 0,
+        "stored_score": 8.627307996499828,
+        "recomputed_S": 8.627307996499828,
+        "terms": [
+          [
+            "prev",
+            4.384416,
+            1.8795902725403955,
+            1.4551723396424747
+          ],
+          [
+            "next",
+            0.143795,
+            1.1818727461391445,
+            3.1389497894053737
+          ],
+          [
+            "skip",
+            4.528211,
+            2.3980965875150924,
+            1.8284486106994546
+          ]
+        ],
+        "prev": {
+          "row_id": "fov024/cell002|chr8|10152222|930",
+          "pos": 10152222,
+          "role": "FIT",
+          "copy": 0,
+          "xyz": [
+            12.4585205078125,
+            9.96681640625,
+            2.4
+          ]
+        },
+        "next": {
+          "row_id": "fov024/cell002|chr8|14680433|863",
+          "pos": 14680433,
+          "role": "FIT",
+          "copy": 0,
+          "xyz": [
+            11.70017578125,
+            12.2418505859375,
+            2.4
+          ]
+        },
+        "in_deletion_log": false,
+        "chain_scale": 0.5,
+        "search": "exhaustive",
+        "other_homolog_near": null,
+        "coord_match": true
+      },
+      {
+        "row_id": "fov024/cell002|chr8|14680433|863",
+        "fit_xyz": [
+          11.70017578125,
+          12.2418505859375,
+          2.4
+        ],
+        "qc_xyz": [
+          11.70017578125,
+          12.2418505859375,
+          2.4
+        ],
+        "pos": 14680433,
+        "amp": 863,
+        "qc_copy": 0,
+        "official_copy": 0,
+        "official_source": "FULL_DATA_QC_CLEAN_LABELS",
+        "official_version": "full_data_qc_clean_v1",
+        "official_role": "FIT",
+        "fitonly_copy": 0,
+        "mle": 0,
+        "cluster": 0,
+        "outlier": 0,
+        "stored_score": 9.928689913439406,
+        "recomputed_S": 9.928689913439406,
+        "terms": [
+          [
+            "prev",
+            0.143795,
+            1.1818727461391445,
+            3.1389497894053737
+          ],
+          [
+            "next",
+            16.787543,
+            1.1136307505678469,
+            0.44966230431400156
+          ],
+          [
+            "skip",
+            16.931338,
+            0.8845974764873942,
+            0.3556853312825974
+          ]
+        ],
+        "prev": {
+          "row_id": "fov024/cell002|chr8|14536638|744",
+          "pos": 14536638,
+          "role": "FIT",
+          "copy": 0,
+          "xyz": [
+            11.8085107421875,
+            11.483505859375,
+            1.5
+          ]
+        },
+        "next": {
+          "row_id": "fov024/cell002|chr8|31467976|447",
+          "pos": 31467976,
+          "role": "FIT",
+          "copy": 0,
+          "xyz": [
+            12.4585205078125,
+            11.483505859375,
+            2.1
+          ]
+        },
+        "in_deletion_log": false,
+        "chain_scale": 0.5,
+        "search": "exhaustive",
+        "other_homolog_near": null,
+        "coord_match": true
+      }
+    ]
+  },
+  {
+    "rho": 6.826401603780721,
+    "dg": 72149,
+    "d": 0.49251804931117527,
+    "cell": "fov018/cell001",
+    "chrom": "chrX",
+    "copy": 0,
+    "edge_g_Mb": 0.072149,
+    "edge_d": 0.4925180493111752,
+    "edge_z": 1.4462471180886194,
+    "edge_z2": 2.091630726579637,
+    "points": [
+      {
+        "row_id": "fov018/cell001|chrX|82369553|1385",
+        "fit_xyz": [
+          11.050166015625,
+          21.3419873046875,
+          1.5
+        ],
+        "qc_xyz": [
+          11.050166015625,
+          21.3419873046875,
+          1.5
+        ],
+        "pos": 82369553,
+        "amp": 1385,
+        "qc_copy": 0,
+        "official_copy": 0,
+        "official_source": "FULL_DATA_QC_CLEAN_LABELS",
+        "official_version": "full_data_qc_clean_v1",
+        "official_role": "FIT",
+        "fitonly_copy": 0,
+        "mle": 1,
+        "cluster": 1,
+        "outlier": 0,
+        "stored_score": 3.6704099517215116,
+        "recomputed_S": 3.6704099517215116,
+        "terms": [
+          [
+            "prev",
+            1.789395,
+            1.4399735098793076,
+            1.6805544078459216
+          ],
+          [
+            "next",
+            0.072149,
+            0.4925180493111752,
+            1.4462471180886194
+          ],
+          [
+            "skip",
+            1.861544,
+            0.9730168829866556,
+            1.1160124966094607
+          ]
+        ],
+        "prev": {
+          "row_id": "fov018/cell001|chrX|80580158|541",
+          "pos": 80580158,
+          "role": "FIT",
+          "copy": 0,
+          "xyz": [
+            9.8584814453125,
+            20.8003125,
+            2.1
+          ]
+        },
+        "next": {
+          "row_id": "fov018/cell001|chrX|82441702|1006",
+          "pos": 82441702,
+          "role": "FIT",
+          "copy": 0,
+          "xyz": [
+            10.7251611328125,
+            21.1253173828125,
+            1.8
+          ]
+        },
+        "in_deletion_log": false,
+        "chain_scale": 0.5,
+        "search": "single_copy",
+        "other_homolog_near": null,
+        "coord_match": true
+      },
+      {
+        "row_id": "fov018/cell001|chrX|82441702|1006",
+        "fit_xyz": [
+          10.7251611328125,
+          21.1253173828125,
+          1.8
+        ],
+        "qc_xyz": [
+          10.7251611328125,
+          21.1253173828125,
+          1.8
+        ],
+        "pos": 82441702,
+        "amp": 1006,
+        "qc_copy": 0,
+        "official_copy": 0,
+        "official_source": "FULL_DATA_QC_CLEAN_LABELS",
+        "official_version": "full_data_qc_clean_v1",
+        "official_role": "FIT",
+        "fitonly_copy": 0,
+        "mle": 1,
+        "cluster": 1,
+        "outlier": 0,
+        "stored_score": 0.7419557999531623,
+        "recomputed_S": 0.7419557999531623,
+        "terms": [
+          [
+            "prev",
+            0.072149,
+            0.4925180493111752,
+            1.4462471180886194
+          ],
+          [
+            "next",
+            3.884042,
+            2.097941350697602,
+            1.7197077576677757
+          ],
+          [
+            "skip",
+            3.956191,
+            2.5537988974576176,
+            2.0753480909016693
+          ]
+        ],
+        "prev": {
+          "row_id": "fov018/cell001|chrX|82369553|1385",
+          "pos": 82369553,
+          "role": "FIT",
+          "copy": 0,
+          "xyz": [
+            11.050166015625,
+            21.3419873046875,
+            1.5
+          ]
+        },
+        "next": {
+          "row_id": "fov018/cell001|chrX|86325744|349",
+          "pos": 86325744,
+          "role": "HELDOUT",
+          "copy": 0,
+          "xyz": [
+            9.750146484375,
+            19.50029296875,
+            2.7
+          ]
+        },
+        "in_deletion_log": false,
+        "chain_scale": 0.5,
+        "search": "single_copy",
+        "other_homolog_near": null,
+        "coord_match": true
+      }
+    ]
+  },
+  {
+    "rho": 6.544021126048045,
+    "dg": 82774,
+    "d": 0.5416748046875008,
+    "cell": "fov015/cell011",
+    "chrom": "chr17",
+    "copy": 0,
+    "edge_g_Mb": 0.082774,
+    "edge_d": 0.5416748046875008,
+    "edge_z": 1.5649940527868302,
+    "edge_z2": 2.449206385258148,
+    "points": [
+      {
+        "row_id": "fov015/cell011|chr17|60110780|561",
+        "fit_xyz": [
+          19.3919580078125,
+          5.5250830078125,
+          2.1
+        ],
+        "qc_xyz": [
+          19.3919580078125,
+          5.5250830078125,
+          2.1
+        ],
+        "pos": 60110780,
+        "amp": 561,
+        "qc_copy": 0,
+        "official_copy": 0,
+        "official_source": "FULL_DATA_QC_CLEAN_LABELS",
+        "official_version": "full_data_qc_clean_v1",
+        "official_role": "FIT",
+        "fitonly_copy": 0,
+        "mle": 0,
+        "cluster": 2,
+        "outlier": 0,
+        "stored_score": 2.5762628130256697,
+        "recomputed_S": 2.5762628130256697,
+        "terms": [
+          [
+            "prev",
+            47.947322,
+            4.647902689171395,
+            1.11582046499619
+          ],
+          [
+            "next",
+            0.082774,
+            0.5416748046875008,
+            1.5649940527868302
+          ],
+          [
+            "skip",
+            48.030096,
+            4.408146278444113,
+            1.0573546625124381
+          ]
+        ],
+        "prev": {
+          "row_id": "fov015/cell011|chr17|12163458|1288",
+          "pos": 12163458,
+          "role": "FIT",
+          "copy": 0,
+          "xyz": [
+            15.16689453125,
+            3.683388671875,
+            2.7
+          ]
+        },
+        "next": {
+          "row_id": "fov015/cell011|chr17|60193554|547",
+          "pos": 60193554,
+          "role": "FIT",
+          "copy": 0,
+          "xyz": [
+            18.9586181640625,
+            5.850087890625,
+            2.1
+          ]
+        },
+        "in_deletion_log": false,
+        "chain_scale": 0.5,
+        "search": "exhaustive",
+        "other_homolog_near": null,
+        "coord_match": true
+      },
+      {
+        "row_id": "fov015/cell011|chr17|60193554|547",
+        "fit_xyz": [
+          18.9586181640625,
+          5.850087890625,
+          2.1
+        ],
+        "qc_xyz": [
+          18.9586181640625,
+          5.850087890625,
+          2.1
+        ],
+        "pos": 60193554,
+        "amp": 547,
+        "qc_copy": 0,
+        "official_copy": 0,
+        "official_source": "FULL_DATA_QC_CLEAN_LABELS",
+        "official_version": "full_data_qc_clean_v1",
+        "official_role": "FIT",
+        "fitonly_copy": 0,
+        "mle": 0,
+        "cluster": 2,
+        "outlier": 0,
+        "stored_score": 2.449206385258148,
+        "recomputed_S": 2.449206385258148,
+        "terms": [
+          [
+            "prev",
+            0.082774,
+            0.5416748046875008,
+            1.5649940527868302
+          ]
+        ],
+        "prev": {
+          "row_id": "fov015/cell011|chr17|60110780|561",
+          "pos": 60110780,
+          "role": "FIT",
+          "copy": 0,
+          "xyz": [
+            19.3919580078125,
+            5.5250830078125,
+            2.1
+          ]
+        },
+        "next": null,
+        "in_deletion_log": false,
+        "chain_scale": 0.5,
+        "search": "exhaustive",
+        "other_homolog_near": null,
+        "coord_match": true
+      }
+    ]
+  },
+  {
+    "rho": 6.060473537854909,
+    "dg": 75840,
+    "d": 0.45962631311091634,
+    "cell": "fov007/cell005",
+    "chrom": "chr13",
+    "copy": 0,
+    "edge_g_Mb": 0.07584,
+    "edge_d": 0.45962631311091634,
+    "edge_z": 1.3419966592168324,
+    "edge_z2": 1.800955033349139,
+    "points": [
+      {
+        "row_id": "fov007/cell005|chr13|39333789|412",
+        "fit_xyz": [
+          10.5084912109375,
+          15.0585595703125,
+          2.4
+        ],
+        "qc_xyz": [
+          10.5084912109375,
+          15.0585595703125,
+          2.4
+        ],
+        "pos": 39333789,
+        "amp": 412,
+        "qc_copy": 0,
+        "official_copy": 0,
+        "official_source": "FULL_DATA_QC_CLEAN_LABELS",
+        "official_version": "full_data_qc_clean_v1",
+        "official_role": "FIT",
+        "fitonly_copy": 0,
+        "mle": 0,
+        "cluster": 0,
+        "outlier": 0,
+        "stored_score": 1.800955033349139,
+        "recomputed_S": 1.800955033349139,
+        "terms": [
+          [
+            "next",
+            0.07584,
+            0.45962631311091634,
+            1.3419966592168324
+          ]
+        ],
+        "prev": null,
+        "next": {
+          "row_id": "fov007/cell005|chr13|39409629|671",
+          "pos": 39409629,
+          "role": "FIT",
+          "copy": 0,
+          "xyz": [
+            10.183486328125,
+            14.7335546875,
+            2.4
+          ]
+        },
+        "in_deletion_log": false,
+        "chain_scale": 0.5,
+        "search": "exhaustive",
+        "other_homolog_near": null,
+        "coord_match": true
+      },
+      {
+        "row_id": "fov007/cell005|chr13|39409629|671",
+        "fit_xyz": [
+          10.183486328125,
+          14.7335546875,
+          2.4
+        ],
+        "qc_xyz": [
+          10.183486328125,
+          14.7335546875,
+          2.4
+        ],
+        "pos": 39409629,
+        "amp": 671,
+        "qc_copy": 0,
+        "official_copy": 0,
+        "official_source": "FULL_DATA_QC_CLEAN_LABELS",
+        "official_version": "full_data_qc_clean_v1",
+        "official_role": "FIT",
+        "fitonly_copy": 0,
+        "mle": 0,
+        "cluster": 0,
+        "outlier": 0,
+        "stored_score": 1.832072888148527,
+        "recomputed_S": 1.832072888148527,
+        "terms": [
+          [
+            "prev",
+            0.07584,
+            0.45962631311091634,
+            1.3419966592168324
+          ],
+          [
+            "next",
+            38.857273,
+            2.9109982542331183,
+            0.7758217093831747
+          ],
+          [
+            "skip",
+            38.933113,
+            2.8374985710552165,
+            0.7555008073793457
+          ]
+        ],
+        "prev": {
+          "row_id": "fov007/cell005|chr13|39333789|412",
+          "pos": 39333789,
+          "role": "FIT",
+          "copy": 0,
+          "xyz": [
+            10.5084912109375,
+            15.0585595703125,
+            2.4
+          ]
+        },
+        "next": {
+          "row_id": "fov007/cell005|chr13|78266902|289",
+          "pos": 78266902,
+          "role": "FIT",
+          "copy": 0,
+          "xyz": [
+            12.56685546875,
+            13.3252001953125,
+            3.3
+          ]
+        },
+        "in_deletion_log": false,
+        "chain_scale": 0.5,
+        "search": "exhaustive",
+        "other_homolog_near": null,
+        "coord_match": true
+      }
+    ]
+  },
+  {
+    "rho": 5.6429417169154314,
+    "dg": 148298,
+    "d": 0.8368369707351248,
+    "cell": "fov019/cell006",
+    "chrom": "chr8",
+    "copy": 1,
+    "edge_g_Mb": 0.148298,
+    "edge_d": 0.8368369707351248,
+    "edge_z": 2.2099657623963274,
+    "edge_z2": 4.8839486709639806,
+    "points": [
+      {
+        "row_id": "fov019/cell006|chr8|15242827|608",
+        "fit_xyz": [
+          14.516884765625,
+          7.150107421875,
+          2.4
+        ],
+        "qc_xyz": [
+          14.516884765625,
+          7.150107421875,
+          2.4
+        ],
+        "pos": 15242827,
+        "amp": 608,
+        "qc_copy": 1,
+        "official_copy": 1,
+        "official_source": "FULL_DATA_QC_CLEAN_LABELS",
+        "official_version": "full_data_qc_clean_v1",
+        "official_role": "FIT",
+        "fitonly_copy": 0,
+        "mle": 1,
+        "cluster": 0,
+        "outlier": 0,
+        "stored_score": 3.8228183920667442,
+        "recomputed_S": 3.8228183920667442,
+        "terms": [
+          [
+            "prev",
+            6.221255,
+            1.5798655230976395,
+            1.0350816621968826
+          ],
+          [
+            "next",
+            0.148298,
+            0.8368369707351248,
+            2.2099657623963274
+          ],
+          [
+            "skip",
+            6.369553,
+            2.254304506639628,
+            1.4603165157983724
+          ]
+        ],
+        "prev": {
+          "row_id": "fov019/cell006|chr8|9021572|887",
+          "pos": 9021572,
+          "role": "HELDOUT",
+          "copy": 1,
+          "xyz": [
+            13.866875,
+            5.7417529296875,
+            2.1
+          ]
+        },
+        "next": {
+          "row_id": "fov019/cell006|chr8|15391125|519",
+          "pos": 15391125,
+          "role": "FIT",
+          "copy": 1,
+          "xyz": [
+            15.16689453125,
+            7.583447265625,
+            2.1
+          ]
+        },
+        "in_deletion_log": false,
+        "chain_scale": 0.35,
+        "search": "dp",
+        "other_homolog_near": null,
+        "coord_match": true
+      },
+      {
+        "row_id": "fov019/cell006|chr8|15391125|519",
+        "fit_xyz": [
+          15.16689453125,
+          7.583447265625,
+          2.1
+        ],
+        "qc_xyz": [
+          15.16689453125,
+          7.583447265625,
+          2.1
+        ],
+        "pos": 15391125,
+        "amp": 519,
+        "qc_copy": 1,
+        "official_copy": 1,
+        "official_source": "FULL_DATA_QC_CLEAN_LABELS",
+        "official_version": "full_data_qc_clean_v1",
+        "official_role": "FIT",
+        "fitonly_copy": 0,
+        "mle": 1,
+        "cluster": 0,
+        "outlier": 0,
+        "stored_score": 5.621365065598229,
+        "recomputed_S": 5.621365065598229,
+        "terms": [
+          [
+            "prev",
+            0.148298,
+            0.8368369707351248,
+            2.2099657623963274
+          ],
+          [
+            "next",
+            9.516185,
+            2.4751634457978886,
+            1.320049323180593
+          ],
+          [
+            "skip",
+            9.664483,
+            1.8940607701117294,
+            1.002553649933655
+          ]
+        ],
+        "prev": {
+          "row_id": "fov019/cell006|chr8|15242827|608",
+          "pos": 15242827,
+          "role": "FIT",
+          "copy": 1,
+          "xyz": [
+            14.516884765625,
+            7.150107421875,
+            2.4
+          ]
+        },
+        "next": {
+          "row_id": "fov019/cell006|chr8|24907310|1349",
+          "pos": 24907310,
+          "role": "FIT",
+          "copy": 1,
+          "xyz": [
+            14.1918798828125,
+            5.3084130859375,
+            2.1
+          ]
+        },
+        "in_deletion_log": false,
+        "chain_scale": 0.35,
+        "search": "dp",
+        "other_homolog_near": null,
+        "coord_match": true
+      }
+    ]
+  },
+  {
+    "rho": 5.219327311614912,
+    "dg": 221634,
+    "d": 1.1567803893824595,
+    "cell": "fov019/cell006",
+    "chrom": "chr18",
+    "copy": 1,
+    "edge_g_Mb": 0.221634,
+    "edge_d": 1.1567803893824595,
+    "edge_z": 2.807353578388933,
+    "edge_z2": 7.881234114093148,
+    "points": [
+      {
+        "row_id": "fov019/cell006|chr18|71366682|240",
+        "fit_xyz": [
+          3.03337890625,
+          8.9918017578125,
+          2.1
+        ],
+        "qc_xyz": [
+          3.03337890625,
+          8.9918017578125,
+          2.1
+        ],
+        "pos": 71366682,
+        "amp": 240,
+        "qc_copy": 1,
+        "official_copy": 1,
+        "official_source": "FULL_DATA_QC_CLEAN_LABELS",
+        "official_version": "full_data_qc_clean_v1",
+        "official_role": "FIT",
+        "fitonly_copy": 1,
+        "mle": 0,
+        "cluster": 0,
+        "outlier": 0,
+        "stored_score": 7.725296134831324,
+        "recomputed_S": 7.725296134831324,
+        "terms": [
+          [
+            "prev",
+            13.850771,
+            1.0541032590430108,
+            0.467854138950712
+          ],
+          [
+            "next",
+            0.221634,
+            1.1567803893824595,
+            2.807353578388933
+          ],
+          [
+            "skip",
+            14.072405,
+            1.3901887679479916,
+            0.6122299197157364
+          ]
+        ],
+        "prev": {
+          "row_id": "fov019/cell006|chr18|57515911|931",
+          "pos": 57515911,
+          "role": "FIT",
+          "copy": 1,
+          "xyz": [
+            3.03337890625,
+            9.8584814453125,
+            1.5
+          ]
+        },
+        "next": {
+          "row_id": "fov019/cell006|chr18|71588316|1133",
+          "pos": 71588316,
+          "role": "FIT",
+          "copy": 1,
+          "xyz": [
+            3.683388671875,
+            8.666796875,
+            1.2
+          ]
+        },
+        "in_deletion_log": false,
+        "chain_scale": 0.4,
+        "search": "exhaustive",
+        "other_homolog_near": null,
+        "coord_match": true
+      },
+      {
+        "row_id": "fov019/cell006|chr18|71588316|1133",
+        "fit_xyz": [
+          3.683388671875,
+          8.666796875,
+          1.2
+        ],
+        "qc_xyz": [
+          3.683388671875,
+          8.666796875,
+          1.2
+        ],
+        "pos": 71588316,
+        "amp": 1133,
+        "qc_copy": 1,
+        "official_copy": 1,
+        "official_source": "FULL_DATA_QC_CLEAN_LABELS",
+        "official_version": "full_data_qc_clean_v1",
+        "official_role": "FIT",
+        "fitonly_copy": 1,
+        "mle": 0,
+        "cluster": 0,
+        "outlier": 0,
+        "stored_score": 7.881234114093148,
+        "recomputed_S": 7.881234114093148,
+        "terms": [
+          [
+            "prev",
+            0.221634,
+            1.1567803893824595,
+            2.807353578388933
+          ]
+        ],
+        "prev": {
+          "row_id": "fov019/cell006|chr18|71366682|240",
+          "pos": 71366682,
+          "role": "FIT",
+          "copy": 1,
+          "xyz": [
+            3.03337890625,
+            8.9918017578125,
+            2.1
+          ]
+        },
+        "next": null,
+        "in_deletion_log": false,
+        "chain_scale": 0.4,
+        "search": "exhaustive",
+        "other_homolog_near": null,
+        "coord_match": true
+      }
+    ]
+  },
+  {
+    "rho": 5.003866447107479,
+    "dg": 221504,
+    "d": 1.1083764335000952,
+    "cell": "fov024/cell004",
+    "chrom": "chr22",
+    "copy": 0,
+    "edge_g_Mb": 0.221504,
+    "edge_d": 1.1083764335000952,
+    "edge_z": 2.6902543485518713,
+    "edge_z2": 7.237468459902253,
+    "points": [
+      {
+        "row_id": "fov024/cell004|chr22|49914824|1438",
+        "fit_xyz": [
+          16.1419091796875,
+          13.1085302734375,
+          1.8
+        ],
+        "qc_xyz": [
+          16.1419091796875,
+          13.1085302734375,
+          1.8
+        ],
+        "pos": 49914824,
+        "amp": 1438,
+        "qc_copy": 0,
+        "official_copy": 0,
+        "official_source": "FULL_DATA_QC_CLEAN_LABELS",
+        "official_version": "full_data_qc_clean_v1",
+        "official_role": "FIT",
+        "fitonly_copy": 0,
+        "mle": 0,
+        "cluster": 0,
+        "outlier": 0,
+        "stored_score": 6.850246193720322,
+        "recomputed_S": 6.850246193720322,
+        "terms": [
+          [
+            "prev",
+            32.371351,
+            4.663439433480813,
+            1.360830764078704
+          ],
+          [
+            "next",
+            0.221504,
+            1.1083764335000952,
+            2.6902543485518713
+          ],
+          [
+            "skip",
+            32.592855,
+            5.145253333797906,
+            1.4963564530702438
+          ]
+        ],
+        "prev": {
+          "row_id": "fov024/cell004|chr22|17543473|513",
+          "pos": 17543473,
+          "role": "FIT",
+          "copy": 0,
+          "xyz": [
+            20.150302734375,
+            15.4918994140625,
+            1.8
+          ]
+        },
+        "next": {
+          "row_id": "fov024/cell004|chr22|50136328|967",
+          "pos": 50136328,
+          "role": "FIT",
+          "copy": 0,
+          "xyz": [
+            15.383564453125,
+            13.650205078125,
+            1.2
+          ]
+        },
+        "in_deletion_log": false,
+        "chain_scale": 0.5,
+        "search": "exhaustive",
+        "other_homolog_near": null,
+        "coord_match": true
+      },
+      {
+        "row_id": "fov024/cell004|chr22|50136328|967",
+        "fit_xyz": [
+          15.383564453125,
+          13.650205078125,
+          1.2
+        ],
+        "qc_xyz": [
+          15.383564453125,
+          13.650205078125,
+          1.2
+        ],
+        "pos": 50136328,
+        "amp": 967,
+        "qc_copy": 0,
+        "official_copy": 0,
+        "official_source": "FULL_DATA_QC_CLEAN_LABELS",
+        "official_version": "full_data_qc_clean_v1",
+        "official_role": "FIT",
+        "fitonly_copy": 0,
+        "mle": 0,
+        "cluster": 0,
+        "outlier": 0,
+        "stored_score": 7.237468459902253,
+        "recomputed_S": 7.237468459902253,
+        "terms": [
+          [
+            "prev",
+            0.221504,
+            1.1083764335000952,
+            2.6902543485518713
+          ]
+        ],
+        "prev": {
+          "row_id": "fov024/cell004|chr22|49914824|1438",
+          "pos": 49914824,
+          "role": "FIT",
+          "copy": 0,
+          "xyz": [
+            16.1419091796875,
+            13.1085302734375,
+            1.8
+          ]
+        },
+        "next": null,
+        "in_deletion_log": false,
+        "chain_scale": 0.5,
+        "search": "exhaustive",
+        "other_homolog_near": null,
+        "coord_match": true
+      }
+    ]
+  }
+]

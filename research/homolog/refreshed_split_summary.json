@@ -1,0 +1,7 @@
+{
+  "valid": 8464,
+  "outliers": 739,
+  "clean": 7725,
+  "fit": 6545,
+  "heldout": 1180
+}

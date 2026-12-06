@@ -1,0 +1,69 @@
+{
+  "EM_AUTHORIZATION": "NO",
+  "P0_UNTESTED": true,
+  "cache_directories_removed": [],
+  "cells": 28,
+  "copies": 1288,
+  "counts": {
+    "delete": 329,
+    "keep": 137,
+    "replace": 7
+  },
+  "evaluation_byte_identical": {
+    "heldout_rows.csv": "222f4a3e2260710458d1c5a5286c4a36be56b1dcf03fd960f9cade0517421395",
+    "pre_eval_lock.json": "0858d902ab550889e77007de2b8393e0cec5d9e6113722b1bb309b691b4274cb",
+    "summary.json": "9abbeb25123072f2a0177bf6d0ea5f98fb1b437a770214fb38c18d6f6ae7e0e6"
+  },
+  "git_head_after": "12ab6f300a731640d6b069ad1f873d8736662682",
+  "git_head_before": "12ab6f300a731640d6b069ad1f873d8736662682",
+  "history_cleanup_marker": "POST_CCMP_CLEANUP_PASS 28 1288 648244 45",
+  "inventory_archive": "REMOVED",
+  "plan_sha256": "6325ccf4f70e23b7558ee9dcc6a7e8d124499508dc2335cedbb872a6de62a117",
+  "prior_cleanup_reported": {
+    "deletion_ledger_sha256": "be24f6719a5cc4ff32bd61ca8a68055d4e95240c3d195a3922fe89bd0eafdc99",
+    "df_used_bytes_decreased": 33374322688,
+    "logical_deleted_bytes": 31540738982,
+    "provenance_files": 45,
+    "unlinked": 648244
+  },
+  "production_tests": 28,
+  "release": {
+    "configs/ccmp_dependency_lock.json": "7a410a9c4d94d14c75b64f13667d95eb292a777e05a92009e83d8b0fe564f343",
+    "configs/ccmp_production.json": "eddda7d849311f0a47ca7cb4346c614db7257db26df0adfa41f1fc06d7723d6a",
+    "reports/production_integration/step0_fixed_qc_evaluation/heldout_rows.csv": "222f4a3e2260710458d1c5a5286c4a36be56b1dcf03fd960f9cade0517421395",
+    "reports/production_integration/step0_fixed_qc_evaluation/pre_eval_lock.json": "0858d902ab550889e77007de2b8393e0cec5d9e6113722b1bb309b691b4274cb",
+    "reports/production_integration/step0_fixed_qc_evaluation/summary.json": "9abbeb25123072f2a0177bf6d0ea5f98fb1b437a770214fb38c18d6f6ae7e0e6",
+    "states/step0/registry.csv": "b64f33a4f034458d6fa0fec68c9781b6a86fed9c38a24d04502f48edfb40bd92"
+  },
+  "snapshot_sha256": "3ff94fdb6227188cbf085b17d6117bb96294acd658a50ff5f767014d758422ce",
+  "source_new_hashes": {
+    ".cursor/rules/active_manifest.mdc": "1faadcbeddbc47f26b8de0f561d19b336e95d52b6fe7e7e3db911f104460d0cc",
+    ".cursor/rules/handoff.mdc": "c26816d0dfc1ce3e4d16185c76ae73a85e74f4e1ab0a16a46a71e366cd990a5a",
+    "ACTIVE_MANIFEST.md": "622cdd45d6575ca0d60355cc1a49ef4779d45706c448f0169cb47f25cfc10625",
+    "AGENTS.md": "fe068df092de7192911c69f29c34ae449b65bfad884b32788d2b701225bb6fb2",
+    "README.md": "8f6481066deb1ed5c6d55a9494bcb418a08a383a863113b135c2da6a75a2619f",
+    "docs/contracts/README.md": "b5d516a1ba475c92384d09fcc065bd426a13f32648afb439cf718b701272f72d",
+    "docs/contracts/registry.json": "3efe5a75102cfacc6547a8b57d5fb1327821efe41cb88025eef011c5e3364fdf"
+  },
+  "source_old_hashes": {
+    ".cursor/rules/active_manifest.mdc": "5cd7868a2af4c6abb05a80c38ade1ab0ef4781299ddcd9d036edef49d2c7eba0",
+    ".cursor/rules/handoff.mdc": "a0f10d12fcc90398cf2361af629185e9323494902b7d11763537d24b271be788",
+    "ACTIVE_MANIFEST.md": "e6aff80461dc5ab5f4055c86924769b92cce7dd8b6218d21134161acbadfc374",
+    "AGENTS.md": "9be628f3e3d46d11032596fec737d7438ec37080f8f4bd10a182c59d401ebd13",
+    "README.md": "eac7bc40021fe10a72edabcaba888837a9cf62628335ac308798019b526c8b71",
+    "docs/contracts/README.md": "47de841d9f5a674ddbf3ad3943e9619129c5d9a05e890505f2a0e99e499f90f9",
+    "docs/contracts/registry.json": "ca9a19852934ac609e69fb80a35364c84444d27d6e4c70180ccd7d1e8a4e85ca"
+  },
+  "status": "POST_CCMP_SOURCE_FINALIZATION_PASS",
+  "supplemental_tests": {
+    "tests/test_hierarchical_multiscale.py": "8 passed in 230.98s (0:03:50)",
+    "tests/test_r4_v12_js_depth.py": "9 passed in 3.99s",
+    "tests/test_reference_physics.py": "5 passed in 3.72s"
+  },
+  "temporary_roots": {
+    "/data/projects/VirtualGenome/chromocon_cleanup_execution_20261206": "REMOVED",
+    "/data/projects/VirtualGenome/chromocon_cleanup_inventory_20261206": "REMOVED",
+    "/data/projects/VirtualGenome/chromocon_cleanup_regression_20261206": "REMOVED"
+  },
+  "vlocal": 21
+}

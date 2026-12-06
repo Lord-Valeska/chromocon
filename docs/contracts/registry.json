@@ -1,0 +1,59 @@
+{
+  "kind": "OFFICIAL_CONTRACT_REGISTRY",
+  "canonical_directory": "docs/contracts",
+  "written": "2026-12-06",
+  "note": "Maintenance index only; canonical bytes unchanged. Legacy locked references confer no execution authorization.",
+  "contracts": [
+    {
+      "id": "dataset",
+      "version": "v1.0",
+      "canonical_path": "docs/contracts/Chromocon_Official_Dataset_Contract_v1.0.md",
+      "sha256": "0b93c8f3217dbec2a3c83b98821002c2d71b7f288d585620ca2e6d45dde59c6d",
+      "bytes": 20011,
+      "status": "ACTIVE",
+      "compatibility_paths": []
+    },
+    {
+      "id": "initialization",
+      "version": "v1.0",
+      "canonical_path": "docs/contracts/Chromocon_Official_Initialization_Contract_v1.0.md",
+      "sha256": "405939498e98203f529b323ce4afa6dff8785337f5372a7a0b0721cdc5c4eb6f",
+      "bytes": 41852,
+      "status": "ACTIVE_CCMP_ACCEPTED_CLOSED",
+      "compatibility_paths": [
+        "docs/Chromocon_Official_Initialization_Contract_v1.0.md"
+      ]
+    },
+    {
+      "id": "evaluation",
+      "version": "v1.0",
+      "canonical_path": "docs/contracts/Chromocon_Official_Evaluation_Contract_v1.0.md",
+      "sha256": "9754993b2b02513d774c513226e4dcd505b03ad0568a913dbd51a202cc5a0354",
+      "bytes": 5839,
+      "status": "ACTIVE_FIXED_QC_HOMOLOG_V1",
+      "compatibility_paths": [
+        "docs/Chromocon_Official_Evaluation_Contract_v1.0.md"
+      ]
+    },
+    {
+      "id": "preem",
+      "version": "v1.0",
+      "canonical_path": "docs/contracts/Chromocon_Official_PreEM_Contract_v1.0.md",
+      "sha256": "3e58e332853f013a802e52c9f29ec6c3638acea069b667a4901f823eb8d37d1d",
+      "bytes": 12344,
+      "status": "LEGACY_LOCKED_REFERENCE_NOT_ACTIVE",
+      "compatibility_paths": [
+        "docs/Chromocon_Official_PreEM_Contract_v1.0.md"
+      ]
+    },
+    {
+      "id": "model_implementation_verification",
+      "version": "v1.0",
+      "canonical_path": "docs/contracts/Chromocon_Official_Model_Implementation_Verification_Contract_v1.0.md",
+      "sha256": "c1e7dca13d557aacaa58af2053641105783d95a89b6f20283e26a09ed57b8963",
+      "bytes": 6262,
+      "status": "LEGACY_LOCKED_REFERENCE_NOT_ACTIVE",
+      "compatibility_paths": []
+    }
+  ]
+}

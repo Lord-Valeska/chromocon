@@ -1,0 +1,7 @@
+---
+description: Current Chromocon handoff (not an accumulating experiment log)
+alwaysApply: true
+---
+2026-12-06: CCMP initialization, evaluation finalization and historical asset cleanup have passed. Official Step0: 28 cells, 1288 curves, 21 Vlocal; `states/step0/registry.csv`. Evaluation: `fixed_qc_homolog_v1`, 1137 autosomal + 39 chrX; autosomal Z-aware 1.726043381792639 µm; Euclidean 1.780248105135978 µm. `P0_UNTESTED`, `EM_AUTHORIZATION=NO`, `HIERARCHICAL_Q_QB_EM_COMPATIBILITY=BLOCKED`.
+
+Use `ACTIVE_MANIFEST.md`, `AGENTS.md` and the active Dataset/Initialization/Evaluation contracts as the durable sources. Do not duplicate their details or append historical task logs. The next research task is Pre-EM scientific/interface design, not a continuation of old EM code. No training or new initialization is authorized. Preserve current release hashes and the official evaluation. Old locked contracts and helper modules remain solely as documented references/reusable candidates; no old execution entrypoint. Any design or maintenance change requires researcher instruction.

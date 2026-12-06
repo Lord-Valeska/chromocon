@@ -1,0 +1,4 @@
+package	upload_path	zip_sha256	archive_manifest	archive_path_base	research_files	agent_manifest	agent_path_base	agent_files
+v3	/home/nvidia/.cursor/projects/data-projects-VirtualGenome-chromocon/uploads/CCMP_v3_only_aa0a.zip	21ad71108932826c828752fcfb6423e6cc25aa01bbb8b8ee153f944e84d22e63	SHA256_v3_archive.txt	CCMP_Polymer_Calibration/	64			
+v4	/home/nvidia/.cursor/projects/data-projects-VirtualGenome-chromocon/uploads/CCMP_v4_only_8331.zip	f7c898259d43748b33fcc98e49376a82ceccdfd3f20ed20ae65be3fdb46d8507	SHA256_v4_archive.txt	CCMP_Polymer_Calibration/	66	v4/SHA256_v4.txt	CCMP_Polymer_Calibration/	65
+addendum_ab	/home/nvidia/.cursor/projects/data-projects-VirtualGenome-chromocon/uploads/CCMP_addendum_ab_only_2526.zip	409bfe38415a4a462d95a1b86aecf941932c7cb9341fd3cef41ac667797b2120	SHA256_addendum_ab_archive.txt	CCMP_Polymer_Calibration/	48	v4/addendum_ab/SHA256_addendum.txt	CCMP_Polymer_Calibration/	47

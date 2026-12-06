@@ -1,0 +1,1 @@
+contracts/Chromocon_Official_Initialization_Contract_v1.0.md

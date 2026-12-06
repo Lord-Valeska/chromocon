@@ -1,0 +1,4 @@
+MAP fit_method2_step0 28df43d346d9e32b70acfbc10f38fdb624dc0f7c8f799e1158821493a7409c72
+MAP allvalid_original_step0 a6959f368a6130acc73547009d46d867b6285f2721ac8e21680233990a1fe151
+SCORE fit_method2_step0 {"n_rows": 758, "n_cells": 26, "cell_balanced": 1.8976011075466335, "bootstrap_lower": 1.7338069316497247, "bootstrap_upper": 2.062981240436498}
+SCORE allvalid_original_step0 {"n_rows": 759, "n_cells": 26, "cell_balanced": 1.746359017080846, "bootstrap_lower": 1.44902529616223, "bootstrap_upper": 2.040911139013564}

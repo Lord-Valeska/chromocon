@@ -1,0 +1,249 @@
+{
+ "name": "CCMP-v4 bounded multiscale polymer covariance (targeted repair of CCMP-v2 long-range diffusion) - research configuration",
+ "status": "RESEARCH_CANDIDATE_NOT_FROZEN",
+ "does_not_modify": [
+  "Initialization Contract",
+  "v2/code/ccmp_params_v2.json (CCMP-v2 stays the frozen candidate)",
+  "v3 Position-Contrast / lifting rules"
+ ],
+ "not_used": [
+  "Chromocon repository",
+  "Chromocon FIT data",
+  "Chromocon held-out XYZ",
+  "Chromocon reconstruction / EM"
+ ],
+ "candidate_parameters": "v4/code/ccmp_params_v4_candidate.json",
+ "model": {
+  "covariance": "K_eta^(a)(g,g') = lam_S,a k_S(tau_S(g)-tau_S(g')) + lam_M,a k_M(tau_M(g)-tau_M(g')) + lam_T,a k_T(g-g')",
+  "warps": {
+   "tau_S": "int exp(kappa_S zeta)",
+   "tau_M": "int w_lab exp(kappa_M zeta)",
+   "T": "unwarped genomic coordinate"
+  },
+  "kappa_S": 3.0,
+  "kappa_M": 2.6,
+  "kappa_rule": "exact V2-spline unit contour response log L(zeta) - log L(0) ~ zeta on zeta in [-0.5, 0.5] with folding coupling ~ 0 (scripts/v4_02_mapping_refine.py)",
+  "eta": "v2 AR(1) + global copy effect sigma_a, constant per 500-kb unit; mean 0 (level absorbed in gamma2)",
+  "translation_tau0_sq_um2": 25.0,
+  "coarse_knot_spacing_Mb": 0.5,
+  "implementation": "v4/code/ccmp_v4_bounded.py BoundedModel.cov_X(eta, a) - single object used for prior / Matheron sampling, eta marginal likelihood and conditional covariance"
+ },
+ "recalibration": {
+  "training_data": "su2020_IMR90_chr2_250kb only",
+  "fixed_from_v2": [
+   "l_S",
+   "alpha_S",
+   "l_M",
+   "alpha_M",
+   "l_T",
+   "alpha_T",
+   "w_B",
+   "pA_unresolved",
+   "phi",
+   "sigma_a"
+  ],
+  "fitted": {
+   "gamma2 (common S/M amplitude)": "stage 1: 500-kb density median/sdlog, 1/2-Mb log(R/L), MSD 0.5-4 Mb, C1",
+   "sigma_e": "stage 1",
+   "c_T": "stage 2: xy MSD 20/40/80 Mb (v2 territory-check lags)",
+   "lambda_M_z, lambda_T_z": "stage 3: z MSD 5-80 Mb (z only)"
+  },
+  "script": "v4/scripts/v4_03_calibrate.py"
+ },
+ "comparison_models": {
+  "A_legacy_N": "CCMP-v2-N (v2 parameters)",
+  "B_legacy_AB": "CCMP-v2-AB (v2 parameters)",
+  "C_legacy_N_fixed / C_legacy_AB_fixed": "legacy with eta fixed at its mean (sigma_e = sigma_a = 0)",
+  "D_bounded_N": "v4 candidate, neutral (recommended)",
+  "D_bounded_N_fixed": "v4 candidate with eta fixed",
+  "E_bounded_AB": "v4 with A/B meso coordinate, no density compensation",
+  "E_comp_bounded_AB": "v4 with A/B meso coordinate, B offset compensated through the warp (delta_B' = 0.318)",
+  "D_bounded_N_isoz": "attribution only (held-out Bintu): D with lambda_M_z = lambda_T_z = zf"
+ },
+ "forward_measurement_model": "v2: localisation nugget, data-set z factor zf, empirical detection masks, V2 reference spline extraction (Dataset.extract)",
+ "prior_statistics": {
+  "n_chains": 200,
+  "same_seeds_across_models": true,
+  "datasets": [
+   "su2020_IMR90_chr2_250kb (training)",
+   "su2020_IMR90_chr2p_rep",
+   "su2020_IMR90_chr21_50kb",
+   "su2020_IMR90_chr21_50kb_cellcycle (G1)"
+  ]
+ },
+ "long_chain": {
+  "lengths_Mb": [
+   20,
+   50,
+   100,
+   150,
+   200,
+   242,
+   250
+  ],
+  "chr2_exact_expectation": "v4/scripts/v4_06_chr2_exact.py (40 eta draws, exact covariances at real loci)"
+ },
+ "conditional_generation": {
+  "chain_Mb": 120,
+  "n_truth": 12,
+  "configs": [
+   "no_fit",
+   "single",
+   "sparse",
+   "long_gap",
+   "telomere",
+   "clusters",
+   "anomalous"
+  ],
+  "ess_budget": "4 chains x (150 burn + 100 kept, thin 2)"
+ },
+ "ess_audit": {
+  "chains": 4,
+  "overdispersed_start": "eta_mean + 2 x prior sd",
+  "burn": 300,
+  "kept_per_chain": {
+   "chr21": 2000,
+   "chr2_whole": 800
+  },
+  "diagnostics": [
+   "rank-normalised split R-hat (Vehtari et al. 2021)",
+   "bulk ESS",
+   "tail ESS",
+   "MCSE of conditional density quantiles",
+   "short-budget error vs long run"
+  ],
+  "strict_criterion": "max R-hat < 1.01 and min bulk/tail ESS > 400 over all eta units"
+ },
+ "heldout": {
+  "role": "external development validation (all data sets were used in earlier research decisions; parameters fitted on chr2 only); not a blind test",
+  "protocol": "v3/scripts/v3_C_heldout.py (anchor picking, clusters, nugget, centring) reused; sparse configs = hard FIT, dense configs = Position-Contrast + H1 lifting for every model",
+  "formal_budget": {
+   "n_chains": 4,
+   "burn": 200,
+   "keep": 200,
+   "thin": 2
+  },
+  "budget_check": {
+   "n_chains": 4,
+   "burn": 600,
+   "keep": 600,
+   "thin": 2,
+   "traces": 16,
+   "configs": [
+    "orig_r0.2",
+    "orig_r1",
+    "dense_k2_50kb"
+   ],
+   "traces_rule": "first 16 traces of the nested chr21 selection; same held-out loci as the formal run"
+  },
+  "trace_selection": "np.random.default_rng(11).choice(n, max(nt, 100))[:nt] (nested: smaller runs are paired subsets)",
+  "datasets": {
+   "su2020_IMR90_chr21_50kb": {
+    "traces": 100,
+    "models": [
+     "A_legacy_N",
+     "D_bounded_N"
+    ],
+    "configs": [
+     "orig_r0.2",
+     "orig_r1",
+     "dense_k2_50kb",
+     "dense_k2_100kb",
+     "dense_k2_200kb",
+     "dense_k3_50kb"
+    ]
+   },
+   "su2020_IMR90_chr21_50kb (AB)": {
+    "traces": 50,
+    "models": [
+     "B_legacy_AB",
+     "E_bounded_AB"
+    ],
+    "configs": [
+     "orig_r0.2",
+     "orig_r1",
+     "dense_k2_50kb",
+     "dense_k2_100kb",
+     "dense_k2_200kb",
+     "dense_k3_50kb"
+    ]
+   },
+   "su2020_IMR90_chr21_50kb_cellcycle (G1)": {
+    "traces": 60,
+    "models": [
+     "A_legacy_N",
+     "D_bounded_N"
+    ],
+    "configs": [
+     "orig_r0.2",
+     "orig_r1",
+     "dense_k2_50kb",
+     "dense_k2_100kb",
+     "dense_k2_200kb",
+     "dense_k3_50kb"
+    ]
+   },
+   "su2020_IMR90_chr2p_rep": {
+    "traces": 40,
+    "models": [
+     "A_legacy_N",
+     "D_bounded_N"
+    ],
+    "configs": [
+     "orig_r0.2",
+     "orig_r1"
+    ]
+   },
+   "bintu2018_IMR90_chr21_28-30Mb": {
+    "traces": 150,
+    "models": [
+     "A_legacy_N",
+     "D_bounded_N"
+    ],
+    "configs": [
+     "pair_30kb",
+     "pair_60kb",
+     "pair_90kb",
+     "triple_30kb"
+    ]
+   },
+   "bintu2018_IMR90_chr21_28-30Mb (isoz attribution)": {
+    "traces": 150,
+    "models": [
+     "A_legacy_N",
+     "D_bounded_N_isoz"
+    ],
+    "configs": [
+     "pair_30kb",
+     "pair_60kb",
+     "pair_90kb",
+     "triple_30kb"
+    ],
+    "purpose": "attribution of the Bintu z result: D with all z amplitude factors = zf (no nuclear-scale z flattening); not a candidate"
+   },
+   "su2020_IMR90_chr2p_rep (isoz attribution)": {
+    "traces": 40,
+    "models": [
+     "A_legacy_N",
+     "D_bounded_N_isoz"
+    ],
+    "configs": [
+     "orig_r0.2",
+     "orig_r1"
+    ],
+    "purpose": "attribution of the chr2p orig_r1 LPD_3D loss: replicate imaging is nearly isotropic at 0.25-1 Mb (z/xy 0.89-0.80); not a candidate"
+   }
+  },
+  "metrics": [
+   "3D RMSE",
+   "LPD_xy",
+   "LPD_3D",
+   "90 % / 50 % predictive coverage (chi2 on eta-integrated Gaussian)",
+   "trace-level bootstrap 95 % CI of paired differences (1000 resamples)"
+  ],
+  "anchor_rule": "v4/scripts/v4_09_heldout.py anchors(): anchor RNG seeded per (data set, trace) and consumed over the canonical config list ANCHOR_SEQ (su: the six configs below; chr2p, bintu: full v3 list); V4_CFGS restricts scored configs only, so held-out loci are identical across runs",
+  "runner": "v4/scripts/run_v4_09.sh",
+  "cross_run_contrasts": "T12c: E - D and B - A on the 50 shared chr21 traces (identical held-out loci, asserted)"
+ },
+ "threads": "OMP_NUM_THREADS=1, 4 worker processes"
+}

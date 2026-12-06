@@ -1,0 +1,8 @@
+# Python 3.11 (tested 3.11.18). hic-straw has wheels for 3.11; on 3.13 it needs libcurl headers and may fail to build.
+numpy==2.4.6
+scipy==1.17.1
+pandas==3.1.1
+matplotlib==3.11.2
+scikit-learn==1.9.1
+hic-straw==1.3.1   # only scripts/01_imr90_compartments.py (remote Hi-C); results/compartments/*.tsv are already included
+pypdf==7.1.1       # only used once to read the Vutara format note (not required for any result)

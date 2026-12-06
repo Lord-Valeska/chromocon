@@ -1,0 +1,9 @@
+sha256	path	bytes	regenerated_by
+cac83dd7335a14b32a9225120ae6de18e9d0574b9637a9734ee6f3fe88971ade	v4/results/v4_09_bintu2018_IMR90_chr21_28-30Mb_A_D_ckpt.jsonl	6250054	python -I v4/scripts/v4_09_heldout.py (see config_v4.json heldout; tag bintu2018_IMR90_chr21_28-30Mb_A_D)
+6ed111cb2843c39d316b71541a003be025c47af0f93b034f9007097b26de857d	v4/results/v4_09_bintu2018_IMR90_chr21_28-30Mb_A_D_isoz_ckpt.jsonl	6252721	python -I v4/scripts/v4_09_heldout.py (see config_v4.json heldout; tag bintu2018_IMR90_chr21_28-30Mb_A_D_isoz)
+94f4b783b49fd6d1407f614e14a3dce7b4df61da7f55afa9e609c33702db2dfb	v4/results/v4_09_su2020_IMR90_chr21_50kb_A_D_ckpt.jsonl	60954904	python -I v4/scripts/v4_09_heldout.py (see config_v4.json heldout; tag su2020_IMR90_chr21_50kb_A_D)
+4434a69d5d45eb166b961196754f9a2d95cd2310545bd865542c7b51c4136ef5	v4/results/v4_09_su2020_IMR90_chr21_50kb_A_D_long_ckpt.jsonl	5089604	python -I v4/scripts/v4_09_heldout.py (see config_v4.json heldout; tag su2020_IMR90_chr21_50kb_A_D_long)
+04847f7cd7ec6cec0d345c20337c42a899ca1ea9d6a9b864429b75df2ffe8e3b	v4/results/v4_09_su2020_IMR90_chr21_50kb_B_E_ckpt.jsonl	30690955	python -I v4/scripts/v4_09_heldout.py (see config_v4.json heldout; tag su2020_IMR90_chr21_50kb_B_E)
+06e7d4a9b9d1cc799366b0daed460d07cad77307a34ab762ebabf4c69a21fdf3	v4/results/v4_09_su2020_IMR90_chr21_50kb_cellcycle_A_D_ckpt.jsonl	38455730	python -I v4/scripts/v4_09_heldout.py (see config_v4.json heldout; tag su2020_IMR90_chr21_50kb_cellcycle_A_D)
+6012d8992ce32314a901e906ba0ab7eaf6c9d06d24b7387311b350a653deecad	v4/results/v4_09_su2020_IMR90_chr2p_rep_A_D_ckpt.jsonl	4212409	python -I v4/scripts/v4_09_heldout.py (see config_v4.json heldout; tag su2020_IMR90_chr2p_rep_A_D)
+79c35e3adbf11bb13770e5c886550464c5e434d9a18dbae372414a07d8267d6b	v4/results/v4_09_su2020_IMR90_chr2p_rep_A_D_isoz_ckpt.jsonl	4212420	python -I v4/scripts/v4_09_heldout.py (see config_v4.json heldout; tag su2020_IMR90_chr2p_rep_A_D_isoz)

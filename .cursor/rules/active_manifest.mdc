@@ -1,0 +1,5 @@
+---
+description: Chromocon current production entry and restrictions
+alwaysApply: true
+---
+Read `ACTIVE_MANIFEST.md` and `AGENTS.md`. Use only active contracts and explicitly authorized entrypoints. CCMP release is closed; no new initialization or EM. Historical reports and old locked contracts are reference only. Never alter frozen assets or use held-out for training.

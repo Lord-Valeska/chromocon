@@ -1,0 +1,2 @@
+groups 646 workers 64
+{"fit_rows": 7107, "fit_rows_used": 6804, "fit_outliers_excluded": 303, "chrX_chrY_copies": [0], "heldout_opened": false}

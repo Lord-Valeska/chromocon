@@ -1,0 +1,8 @@
+{
+  "compiler": "g++ -O3 -std=c++17 -fPIC -shared -fno-fast-math -ffp-contract=off",
+  "mask_inventory_path": "reports/round5/r5u_raw_nd2_image_registration/evidence/processed_tiff_inventory.json",
+  "mask_inventory_sha256": "4003bede553d70675e45b2e81b4bab4d8bfdbb90b8226c1a388d5b338b8af834",
+  "note": "Current expected binary/source and inventory hashes from the validated release locks. No compilation or data resigning performed; prior toolchain metadata is archived unchanged.",
+  "steric_so": "1f5eb2f63f57ea83c281e6f1e3d746835f0689d9d9134b7e83063ce4b5284eb7",
+  "steric_source_sha256": "06d6a9b005e36f1bcb0d80135e936c2e0bbd17e0de3632a4853672f0365eca80"
+}

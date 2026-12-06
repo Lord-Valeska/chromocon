@@ -1,0 +1,98 @@
+{
+ "name": "CCMP-v4 bounded multiscale time-change covariance (candidate)",
+ "version": "v4-candidate",
+ "date": "2026-11-26",
+ "status": "RESEARCH_CANDIDATE_NOT_FROZEN (does not overwrite ccmp_params_v2.json)",
+ "recommended_variant": "CCMP-v4-N (all units U; A/B labels not used)",
+ "model": {
+  "kernel_family": "k_c(d) = c exp(-(|d|/l)^alpha)",
+  "S": [
+   0.021350608727210615,
+   0.163,
+   1.51
+  ],
+  "M": [
+   0.38038886892383983,
+   3.652,
+   1.255
+  ],
+  "T": [
+   1.2129207399257618,
+   100.0,
+   1.569
+  ],
+  "warp": {
+   "tau_S": "int a_S(eta) dg",
+   "tau_M": "int w_lab a_M(eta) dg",
+   "T": "genomic coordinate (not warped)",
+   "a_S": "exp(kappa_S (eta - eta0))",
+   "a_M": "exp(kappa_M (eta - eta0))",
+   "kappa_S": 3.0,
+   "kappa_M": 2.6,
+   "eta0": 0.0
+  },
+  "wM": {
+   "A": 1.0,
+   "B": 0.4348833720016286,
+   "U": 0.6891858546008958
+  },
+  "pA_unresolved": 0.45,
+  "eta": {
+   "mean": 0.0,
+   "delta": {
+    "A": 0.0,
+    "B": 0.0,
+    "U": 0.0
+   },
+   "sigma_e": 0.19742444000244141,
+   "phi": 0.48686050428406413,
+   "sigma_a": 0.07,
+   "note": "AR(1) + global copy effect, piecewise constant on 500-kb units (v2 structure); level absorbed in the S/M amplitudes"
+  },
+  "anisotropy": {
+   "x": [
+    1,
+    1,
+    1
+   ],
+   "y": [
+    1,
+    1,
+    1
+   ],
+   "z": [
+    "zf",
+    0.25246226659473403,
+    0.17375851844641588
+   ],
+   "frame": "chr2 measurement frame (zf=0.6); other data sets: z factors x zf_ds/0.6",
+   "order": "(S, M, T) amplitude factors",
+   "transfer_note": "(lambda_M_z, lambda_T_z) are measurement-frame parameters, fitted on the chr2 z MSD at 5-80 Mb only. Implied vs data z/xy MSD ratio at 0.25-5 Mb: Su 2020 chr21 within 0.10 (legacy 0.10-0.26 too high); chr21 G1 within 0.05 at <= 0.5 Mb but 0.12-0.20 too low at 1-5 Mb (legacy 0.12-0.18 too high); training chr2 0.09 too low at 1-2 Mb. They do NOT transfer to the Su 2020 chr2p replicate (data z/xy 0.89-0.73 at 0.25-2 Mb vs 0.79-0.47 rescaled) or to Bintu 2018 (data z/xy ~ 1.0 at 0.3-1.5 Mb); the proportional zf_ds/0.6 rescaling does not carry the flattening between imaging sessions. For any imaging data set, set them from that data set's own z/xy MSD ratio at short AND long range. The isotropic fallback lambda_M_z = lambda_T_z = None (-> zf) is appropriate only for near-isotropic data (Bintu 2018: held-out dLPD_3D +0.064 to +0.067 vs legacy). On the chr2p replicate at 1 anchor / Mb, neither setting matches legacy in 3D (chr2 factors -0.039, isotropic -0.025 nats / locus), because eta is shared across axes and a z-frame mismatch also moves the xy prediction. See MATH_derivations.md section 6 and final_report.md section 5.2."
+  },
+  "translation_tau0_sq_um2": 25.0,
+  "variogram_bound_per_axis_xy": 3.2293204351536247
+ },
+ "provenance": {
+  "fixed_from_v2": [
+   "l_S, alpha_S, l_M, alpha_M, l_T, alpha_T",
+   "w_B, pA",
+   "phi, sigma_a"
+  ],
+  "derived": {
+   "kappa": "exact V2-spline contour response grid (v4_02): kappa_S=3.0, kappa_M=2.6, density slope 1.005, folding coupling 0.013"
+  },
+  "fitted_on": "Su 2020 IMR90 chr2 (cleaned, v2 forward measurement model) ONLY",
+  "fitted": {
+   "gamma2": 1.2270464785753228,
+   "sigma_e": 0.19742444000244141,
+   "c_T": 1.2129207399257618,
+   "lambda_M_z": 0.25246226659473403,
+   "lambda_T_z": 0.17375851844641588
+  },
+  "calibration_file": "v4/results/v4_03_calibration_chr2.json"
+ },
+ "AB_variant": {
+  "status": "NOT RECOMMENDED",
+  "reason": "in the time-change family A/B density sharing and the A/B folding difference cannot coexist (v4_02, MATH_derivations §4)"
+ }
+}

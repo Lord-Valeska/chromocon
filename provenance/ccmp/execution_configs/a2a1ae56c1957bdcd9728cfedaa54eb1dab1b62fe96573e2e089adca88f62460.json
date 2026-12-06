@@ -1,0 +1,48 @@
+{
+  "active_stages": [
+    "1",
+    "2a",
+    "2b",
+    "3a"
+  ],
+  "architecture": "CCMP_V4_N_PROTECTED_MULTILEVEL_SLP",
+  "asset_locks": {
+    "fov016/cell005": "configs/ccmp_assets/fov016_cell005.json"
+  },
+  "authorized_cells": [
+    "fov016/cell005"
+  ],
+  "block_seconds": 90,
+  "bulk": false,
+  "cell_seconds": 7200,
+  "em": false,
+  "fixed_hashes": {
+    "configs/ccmp_assets/fov016_cell005.json": "838462a945a1fecc95f464b340cf3c989e5c9574aca28f29744307b45a3ff5db",
+    "configs/ccmp_generation_plan.json": "dfcffd63c1030ab9ac8e6fcd659084afabb9a606cfce43d06ea4ea35ca46e19e",
+    "configs/ccmp_toolchain_lock.json": "3358e12e77522b9749dcce20c8c20e083adc799bb978dfbc99837b7ec48f433e",
+    "data/PGP1_Fibroblast/idr0101/official_clean_qc_homolog_labels.parquet": "bc5b3e4c0f736f998de75230464cf2ffec17331af08cc6c174e4fa289a87608f",
+    "data/PGP1_Fibroblast/idr0101/official_paired_manifest_28cells.csv": "732117bcdeef44059155684c8585ca61799015fc5c32496481b9e423b79cd6bc",
+    "docs/Chromocon_Scientific_Design_v2.0_CN.md": "76d7fbf3b0488c59e2602f90039cf1c95e4302af8cde762c986b9c3a2af7bce7",
+    "docs/contracts/Chromocon_Official_Dataset_Contract_v1.0.md": "0b93c8f3217dbec2a3c83b98821002c2d71b7f288d585620ca2e6d45dde59c6d",
+    "docs/contracts/Chromocon_Official_Evaluation_Contract_v1.0.md": "eb5ee4838eaec1e5a96e2743e8b3ee68fdaced7b31599643dab1813001daf8e6",
+    "docs/contracts/Chromocon_Official_Initialization_Contract_v1.0.md": "87f5820122c537d8a5890ddd92bf7f95446cd64529cf2867f3b3dffaa315e780",
+    "docs/contracts/Chromocon_Official_Model_Implementation_Verification_Contract_v1.0.md": "c1e7dca13d557aacaa58af2053641105783d95a89b6f20283e26a09ed57b8963",
+    "docs/contracts/Chromocon_Official_PreEM_Contract_v1.0.md": "3e58e332853f013a802e52c9f29ec6c3638acea069b667a4901f823eb8d37d1d",
+    "reports/round5/r5u_raw_nd2_image_registration/evidence/processed_tiff_inventory.json": "4003bede553d70675e45b2e81b4bab4d8bfdbb90b8226c1a388d5b338b8af834",
+    "reports/task1/r5i_new_homolog_filter_step0/data/fit_xyz.parquet": "6c2cae6872325f70a73c3c817e7807ed51901f36777e3da798afaee890a18259",
+    "research/polymer/v4/code/ccmp_params_v4_candidate.json": "54323d278441e5449d3c2697163eb7700be2878dcd87b7f29093cf6ba881c0f8",
+    "states/ccmp_generation/fov016/cell005/valid_assets.csv": "79787b86a4defb9bd6c2da1c7c042b7e4adb1dc467b8c46fcc19d760875275be",
+    "states/r6h/asset_hashes.csv": "5a5ff00114b3e5fd89d4114ce31e9b325454b0061ef64fc479caf252c5fca2ca",
+    "states/r6h/valid_assets.csv": "f43c8d0b7edb6a2873f8547d12154736975cf22ef0218db4b49e1cd7f28c337d"
+  },
+  "generation_registries": {
+    "fov016/cell005": "states/ccmp_generation/fov016/cell005/valid_assets.csv"
+  },
+  "level1_sweeps": 2,
+  "min_radius_um": 0.0001,
+  "new_ess": false,
+  "other_sweeps": 1,
+  "outer_radius_um": 0.05,
+  "physical_block_seconds": 75,
+  "worker_rss_gib": 2
+}

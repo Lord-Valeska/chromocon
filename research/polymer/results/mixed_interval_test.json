@@ -1,0 +1,22 @@
+{
+ "neutral": {
+  "rms_log": 0.21337330584208708,
+  "mean_log": -0.007286460510048454,
+  "AA_1.5-4_mixedinterior": -0.12326813476895873,
+  "AA_4-8_mixedinterior": -0.009191492594083438,
+  "BB_1.5-4_mixedinterior": -0.0837733686371826,
+  "BB_4-8_mixedinterior": -0.05872446055165593,
+  "AB_1.5-4_mixedinterior": 0.022325047174970393,
+  "AB_4-8_mixedinterior": 0.05819376204578073
+ },
+ "state": {
+  "rms_log": 0.23403176325949515,
+  "mean_log": -0.05119601608850302,
+  "AA_1.5-4_mixedinterior": -0.15696315208841513,
+  "AA_4-8_mixedinterior": -0.18268185177079738,
+  "BB_1.5-4_mixedinterior": -0.07164941611465496,
+  "BB_4-8_mixedinterior": -0.21281691306700398,
+  "AB_1.5-4_mixedinterior": 0.026923054043728516,
+  "AB_4-8_mixedinterior": -0.08866467480140007
+ }
+}
