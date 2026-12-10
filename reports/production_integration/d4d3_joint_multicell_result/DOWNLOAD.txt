@@ -1,0 +1,17 @@
+Chromocon_D4D3_Joint_Multicell_Result — temporary download (split)
+
+GitHub rejects single files over 100 MB. Original zip is 104.08 MB, so this
+branch ships two binary parts. Reassemble, then verify SHA256:
+
+  cat Chromocon_D4D3_Joint_Multicell_Result_part1of2.zip \
+      Chromocon_D4D3_Joint_Multicell_Result_part2of2.zip \
+    > Chromocon_D4D3_Joint_Multicell_Result.zip
+
+Expected SHA256 of reassembled zip:
+  78d7b42a46296f68de9ad22940c7b0c4bcdcd60237eb0ade28ccff79c8e5733b
+
+Part SHA256:
+  part1of2: 220342982dae9a3340e4ae6f5190ff5bf5d730100005bca1ef1869102b5e0090
+  part2of2: d0861bcc6c778ab6da66bd67eeb6c0d677e7c0868d576d1a971231dfc0a5af29
+
+Do not treat either part alone as a zip archive.
