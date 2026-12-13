@@ -1,0 +1,19 @@
+{
+  "archived_paths": [],
+  "cells": 2,
+  "changed_paths": [
+    "model/dapi/verify.py",
+    "model/dapi/SHA256SUMS.txt"
+  ],
+  "committed": false,
+  "deleted_historical_paths": [],
+  "em": false,
+  "evidence": "research/dapi/contract_v1_evidence/install_recovery_v1",
+  "head": "ed2e6cde56d2db9234a409fbe3e6a2b6f09074e6",
+  "new_gpu_runs": 0,
+  "parity_checks": 26,
+  "prior_result_sha256": "63e7693feabeee425df6b5f009c74f084cdc9e6b1a4260cf4a9c266f72b6d971",
+  "reused_gpu_parity": true,
+  "states": 3,
+  "status": "DAPI_PRODUCTION_INSTALL_PASS"
+}

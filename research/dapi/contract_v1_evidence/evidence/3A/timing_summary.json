@@ -1,0 +1,270 @@
+{
+  "sequential_median_speed": {
+    "nuclear": 37.995874924534476,
+    "history": 0.9946459923342519,
+    "hard": 1.5733652555542914
+  },
+  "rows": [
+    {
+      "block": [
+        "chr1",
+        0
+      ],
+      "field_stats": {
+        "calls": 1067,
+        "cpu_points": 643168,
+        "gpu_points": 10714105,
+        "seconds": 2.4306340804323554
+      },
+      "hard_cap_decision": true,
+      "hard_first_seconds": 3.1979932729154825,
+      "hard_reference_seconds": 10.851146622095257,
+      "hard_warm_seconds": 3.076461990829557,
+      "history_cache_hits": 2,
+      "history_first_seconds": 1.529556200839579,
+      "history_reference_seconds": 1.5293386671692133,
+      "history_status": "PASS",
+      "history_warm_seconds": 1.1653227731585503,
+      "nuclear_first_seconds": 7.801120517775416,
+      "nuclear_hits": 91,
+      "nuclear_misses": 47,
+      "nuclear_recenter_seconds": 0.31102676782757044,
+      "nuclear_reference_seconds": 14.141579606104642,
+      "nuclear_warm_seconds": 0.0012408271431922913,
+      "pass_": true,
+      "transition": 1
+    },
+    {
+      "block": [
+        "chr2",
+        1
+      ],
+      "field_stats": {
+        "calls": 1137,
+        "cpu_points": 667154,
+        "gpu_points": 12404755,
+        "seconds": 2.821363394148648
+      },
+      "hard_cap_decision": true,
+      "hard_first_seconds": 6.964326837100089,
+      "hard_reference_seconds": 10.78698972472921,
+      "hard_warm_seconds": 3.122769047971815,
+      "history_cache_hits": 4,
+      "history_first_seconds": 1.9323717188090086,
+      "history_reference_seconds": 1.9361106930300593,
+      "history_status": "PASS",
+      "history_warm_seconds": 1.435192074161023,
+      "nuclear_first_seconds": 0.5926653333008289,
+      "nuclear_hits": 227,
+      "nuclear_misses": 49,
+      "nuclear_recenter_seconds": 0.26358190504834056,
+      "nuclear_reference_seconds": 14.91344580706209,
+      "nuclear_warm_seconds": 0.0011243261396884918,
+      "pass_": true,
+      "transition": 2
+    },
+    {
+      "block": [
+        "chr6",
+        1
+      ],
+      "field_stats": {
+        "calls": 1216,
+        "cpu_points": 686379,
+        "gpu_points": 13860636,
+        "seconds": 3.1876421966589987
+      },
+      "hard_cap_decision": true,
+      "hard_first_seconds": 6.876100802794099,
+      "hard_reference_seconds": 10.701220070011914,
+      "hard_warm_seconds": 3.1050615878775716,
+      "history_cache_hits": 6,
+      "history_first_seconds": 1.1192737491801381,
+      "history_reference_seconds": 1.0037322170101106,
+      "history_status": "PASS",
+      "history_warm_seconds": 0.7836389802396297,
+      "nuclear_first_seconds": 0.5303632579743862,
+      "nuclear_hits": 363,
+      "nuclear_misses": 51,
+      "nuclear_recenter_seconds": 0.210442875046283,
+      "nuclear_reference_seconds": 15.416625005658716,
+      "nuclear_warm_seconds": 0.0011163363233208656,
+      "pass_": true,
+      "transition": 3
+    },
+    {
+      "block": [
+        "chr2",
+        1
+      ],
+      "field_stats": {
+        "calls": 779,
+        "cpu_points": 550149,
+        "gpu_points": 6767476,
+        "seconds": 1.4860941362567246
+      },
+      "hard_cap_decision": true,
+      "hard_first_seconds": 3.330413667950779,
+      "hard_reference_seconds": 11.09820530982688,
+      "hard_warm_seconds": 2.935302346944809,
+      "history_cache_hits": 2,
+      "history_first_seconds": 0.8749594939872622,
+      "history_reference_seconds": 0.874032526742667,
+      "history_status": "PASS",
+      "history_warm_seconds": 0.5556167177855968,
+      "nuclear_first_seconds": 5.180212561041117,
+      "nuclear_hits": 91,
+      "nuclear_misses": 47,
+      "nuclear_recenter_seconds": 0.13264195434749126,
+      "nuclear_reference_seconds": 9.678668543696404,
+      "nuclear_warm_seconds": 0.0011953716166317463,
+      "pass_": true,
+      "transition": 1
+    },
+    {
+      "block": [
+        "chr6",
+        0
+      ],
+      "field_stats": {
+        "calls": 831,
+        "cpu_points": 562401,
+        "gpu_points": 7829232,
+        "seconds": 1.6634892565198243
+      },
+      "hard_cap_decision": true,
+      "hard_first_seconds": 6.894657038152218,
+      "hard_reference_seconds": 11.113432041369379,
+      "hard_warm_seconds": 3.1283494429662824,
+      "history_cache_hits": 4,
+      "history_first_seconds": 1.789017187897116,
+      "history_reference_seconds": 1.9151177848689258,
+      "history_status": "PASS",
+      "history_warm_seconds": 1.4107926106080413,
+      "nuclear_first_seconds": 0.28430861001834273,
+      "nuclear_hits": 227,
+      "nuclear_misses": 49,
+      "nuclear_recenter_seconds": 0.11582549568265676,
+      "nuclear_reference_seconds": 9.864284318871796,
+      "nuclear_warm_seconds": 0.0010402337647974491,
+      "pass_": true,
+      "transition": 2
+    },
+    {
+      "block": [
+        "chr8",
+        1
+      ],
+      "field_stats": {
+        "calls": 883,
+        "cpu_points": 601241,
+        "gpu_points": 8593388,
+        "seconds": 1.8120678532868624
+      },
+      "hard_cap_decision": true,
+      "hard_first_seconds": 6.895258509088308,
+      "hard_reference_seconds": 10.966485279146582,
+      "hard_warm_seconds": 3.111419281922281,
+      "history_cache_hits": 6,
+      "history_first_seconds": 0.62751475116238,
+      "history_reference_seconds": 0.6195811261422932,
+      "history_status": "PASS",
+      "history_warm_seconds": 0.3519445499405265,
+      "nuclear_first_seconds": 0.19351865304633975,
+      "nuclear_hits": 363,
+      "nuclear_misses": 51,
+      "nuclear_recenter_seconds": 0.08297874499112368,
+      "nuclear_reference_seconds": 10.241962774656713,
+      "nuclear_warm_seconds": 0.001056494191288948,
+      "pass_": true,
+      "transition": 3
+    },
+    {
+      "block": [
+        "chr2",
+        0
+      ],
+      "field_stats": {
+        "calls": 710,
+        "cpu_points": 504582,
+        "gpu_points": 7530765,
+        "seconds": 1.7030496103689075
+      },
+      "hard_cap_decision": true,
+      "hard_first_seconds": 3.355614221189171,
+      "hard_reference_seconds": 11.179877199232578,
+      "hard_warm_seconds": 3.4267878653481603,
+      "history_cache_hits": 2,
+      "history_first_seconds": 0.5931671438738704,
+      "history_reference_seconds": 0.5769998049363494,
+      "history_status": "PASS",
+      "history_warm_seconds": 0.33128766994923353,
+      "nuclear_first_seconds": 5.812636232934892,
+      "nuclear_hits": 91,
+      "nuclear_misses": 47,
+      "nuclear_recenter_seconds": 0.0897194379940629,
+      "nuclear_reference_seconds": 11.239643251057714,
+      "nuclear_warm_seconds": 0.0014201258309185505,
+      "pass_": true,
+      "transition": 1
+    },
+    {
+      "block": [
+        "chr4",
+        0
+      ],
+      "field_stats": {
+        "calls": 753,
+        "cpu_points": 504582,
+        "gpu_points": 8560989,
+        "seconds": 1.8720782231539488
+      },
+      "hard_cap_decision": true,
+      "hard_first_seconds": 7.128365489654243,
+      "hard_reference_seconds": 11.338247080799192,
+      "hard_warm_seconds": 3.3278938671573997,
+      "history_cache_hits": 4,
+      "history_first_seconds": 1.4713011202402413,
+      "history_reference_seconds": 1.433318616822362,
+      "history_status": "PASS",
+      "history_warm_seconds": 1.236400336958468,
+      "nuclear_first_seconds": 0.2713467041030526,
+      "nuclear_hits": 227,
+      "nuclear_misses": 49,
+      "nuclear_recenter_seconds": 0.10845485515892506,
+      "nuclear_reference_seconds": 11.205548853147775,
+      "nuclear_warm_seconds": 0.001145100686699152,
+      "pass_": true,
+      "transition": 2
+    },
+    {
+      "block": [
+        "chr4",
+        1
+      ],
+      "field_stats": {
+        "calls": 781,
+        "cpu_points": 504582,
+        "gpu_points": 9322545,
+        "seconds": 1.9963626898825169
+      },
+      "hard_cap_decision": true,
+      "hard_first_seconds": 7.080760440323502,
+      "hard_reference_seconds": 10.971313586924225,
+      "hard_warm_seconds": 3.260713643860072,
+      "history_cache_hits": 6,
+      "history_first_seconds": 0.6058659572154284,
+      "history_reference_seconds": 0.6209747660905123,
+      "history_status": "PASS",
+      "history_warm_seconds": 0.38074787985533476,
+      "nuclear_first_seconds": 0.13838963396847248,
+      "nuclear_hits": 363,
+      "nuclear_misses": 51,
+      "nuclear_recenter_seconds": 0.07051918003708124,
+      "nuclear_reference_seconds": 11.728225723840296,
+      "nuclear_warm_seconds": 0.001394087914377451,
+      "pass_": true,
+      "transition": 3
+    }
+  ]
+}

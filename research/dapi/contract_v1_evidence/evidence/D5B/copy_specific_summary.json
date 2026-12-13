@@ -1,0 +1,248 @@
+[
+  {
+    "arm": "dapi",
+    "chromosome": "chr13",
+    "copy": 0,
+    "cosine_mean": 0.38362311410039646,
+    "delta_euclidean_um": -0.012517844638407624,
+    "delta_z_um": -0.010095221511723781,
+    "effects": {
+      "dapi": {
+        "descent_certified": true,
+        "drop": 0.00031577797016402176,
+        "error_budget": 1.3322676295501878e-15,
+        "rho": 1.006014088646063,
+        "slope": -0.00031389020663618076
+      },
+      "full": {
+        "descent_certified": true,
+        "drop": 0.0003605947508491525,
+        "error_budget": 1.8196798230064851e-07,
+        "rho": 1.00688657870865,
+        "slope": -0.0003581284709461732
+      },
+      "physics": {
+        "descent_certified": true,
+        "drop": 4.4816780684797664e-05,
+        "error_budget": 1.8196798096838088e-07,
+        "rho": 1.0130772846500302,
+        "slope": -4.423826430999261e-05
+      }
+    },
+    "genomic_rms_move_um": 0.03486944058622029,
+    "id": "probe_24_dapi",
+    "mean_movement_um": 0.0327894631071719,
+    "n": 3,
+    "n_cosine": 3,
+    "own_descent": true,
+    "status": "CERTIFIED_PROBE"
+  },
+  {
+    "arm": "physics",
+    "chromosome": "chr13",
+    "copy": 0,
+    "cosine_mean": -0.4981169229289301,
+    "delta_euclidean_um": 0.013873236504325814,
+    "delta_z_um": 0.013339361588221355,
+    "effects": {
+      "dapi": {
+        "descent_certified": false,
+        "drop": -1.7572079735739266e-05,
+        "error_budget": 1.1102230246251565e-15,
+        "rho": null,
+        "slope": 1.7426946607423295e-05
+      },
+      "full": {
+        "descent_certified": true,
+        "drop": 0.0008901570267756398,
+        "error_budget": 1.8148999527165718e-07,
+        "rho": 0.9777512965119408,
+        "slope": -0.0009104125250983686
+      },
+      "physics": {
+        "descent_certified": true,
+        "drop": 0.0009077291065113791,
+        "error_budget": 1.8148999416143415e-07,
+        "rho": 0.9783255985462217,
+        "slope": -0.000927839471705792
+      }
+    },
+    "genomic_rms_move_um": 0.030990779097390564,
+    "id": "probe_24_physics",
+    "mean_movement_um": 0.02815062453592784,
+    "n": 3,
+    "n_cosine": 3,
+    "own_descent": true,
+    "status": "CERTIFIED_PROBE"
+  },
+  {
+    "arm": "full",
+    "chromosome": "chr13",
+    "copy": 0,
+    "cosine_mean": 0.03549604446303628,
+    "delta_euclidean_um": -0.005849398012399402,
+    "delta_z_um": -0.004052518787709476,
+    "effects": {
+      "dapi": {
+        "descent_certified": true,
+        "drop": 0.0001025923742364876,
+        "error_budget": 1.5543122344752192e-15,
+        "rho": 0.9962129010778108,
+        "slope": -0.00010298237869183593
+      },
+      "full": {
+        "descent_certified": true,
+        "drop": 0.0009636355591915446,
+        "error_budget": 1.8035753954275905e-07,
+        "rho": 0.9810119354268555,
+        "slope": -0.000982287293754739
+      },
+      "physics": {
+        "descent_certified": true,
+        "drop": 0.000861043184954724,
+        "error_budget": 1.803575379884468e-07,
+        "rho": 0.9792316296709515,
+        "slope": -0.000879304915062903
+      }
+    },
+    "genomic_rms_move_um": 0.03164063796329046,
+    "id": "probe_24_full",
+    "mean_movement_um": 0.02974426191826555,
+    "n": 3,
+    "n_cosine": 3,
+    "own_descent": true,
+    "status": "CERTIFIED_PROBE"
+  },
+  {
+    "arm": "dapi",
+    "chromosome": "chr12",
+    "copy": 0,
+    "cosine_mean": -0.016021156310531415,
+    "delta_euclidean_um": -0.0014361098219307644,
+    "delta_z_um": -0.0012102264240828053,
+    "effects": {
+      "dapi": {
+        "descent_certified": true,
+        "drop": 0.0003323595131188295,
+        "error_budget": 1.1102230246251565e-15,
+        "rho": 1.0124339048024842,
+        "slope": -0.0003282777389637791
+      },
+      "full": {
+        "descent_certified": true,
+        "drop": 0.0006931602612780807,
+        "error_budget": 1.8052916222331899e-07,
+        "rho": 0.9886618623706929,
+        "slope": -0.0007011095377098549
+      },
+      "physics": {
+        "descent_certified": true,
+        "drop": 0.0003608007481590292,
+        "error_budget": 1.8052916111309596e-07,
+        "rho": 0.9677306210803102,
+        "slope": -0.00037283179874607585
+      }
+    },
+    "genomic_rms_move_um": 0.03354527209046307,
+    "id": "probe_22_dapi",
+    "mean_movement_um": 0.033156484551977214,
+    "n": 2,
+    "n_cosine": 2,
+    "own_descent": true,
+    "status": "CERTIFIED_PROBE"
+  },
+  {
+    "arm": "physics",
+    "chromosome": "chr12",
+    "copy": 0,
+    "cosine_mean": -0.1945580777582499,
+    "delta_euclidean_um": 0.0069316271512833705,
+    "delta_z_um": 0.007023284955619102,
+    "effects": {
+      "dapi": {
+        "descent_certified": true,
+        "drop": 8.363723317983407e-05,
+        "error_budget": 1.3322676295501878e-15,
+        "rho": 1.0145658574668204,
+        "slope": -8.243647523154432e-05
+      },
+      "full": {
+        "descent_certified": true,
+        "drop": 0.0014464086591932102,
+        "error_budget": 1.7999750468275172e-07,
+        "rho": 0.9772432645919639,
+        "slope": -0.0014800906914381657
+      },
+      "physics": {
+        "descent_certified": true,
+        "drop": 0.0013627714260135981,
+        "error_budget": 1.799975033504841e-07,
+        "rho": 0.9750419025045416,
+        "slope": -0.0013976542162066215
+      }
+    },
+    "genomic_rms_move_um": 0.03217890907334515,
+    "id": "probe_22_physics",
+    "mean_movement_um": 0.03449451525512641,
+    "n": 2,
+    "n_cosine": 2,
+    "own_descent": true,
+    "status": "CERTIFIED_PROBE"
+  },
+  {
+    "arm": "full",
+    "chromosome": "chr12",
+    "copy": 0,
+    "id": "probe_22_full",
+    "own_descent": false,
+    "status": "EXCHANGE_LIMIT"
+  },
+  {
+    "arm": "dapi",
+    "chromosome": "chr2",
+    "copy": 0,
+    "id": "probe_02_dapi",
+    "own_descent": false,
+    "status": "EXCHANGE_LIMIT"
+  },
+  {
+    "arm": "physics",
+    "chromosome": "chr2",
+    "copy": 0,
+    "id": "probe_02_physics",
+    "own_descent": false,
+    "status": "EXCHANGE_LIMIT"
+  },
+  {
+    "arm": "full",
+    "chromosome": "chr2",
+    "copy": 0,
+    "id": "probe_02_full",
+    "own_descent": false,
+    "status": "EXCHANGE_LIMIT"
+  },
+  {
+    "arm": "dapi",
+    "chromosome": "chr4",
+    "copy": 0,
+    "id": "probe_06_dapi",
+    "own_descent": false,
+    "status": "EXCHANGE_LIMIT"
+  },
+  {
+    "arm": "physics",
+    "chromosome": "chr4",
+    "copy": 0,
+    "id": "probe_06_physics",
+    "own_descent": false,
+    "status": "EXCHANGE_LIMIT"
+  },
+  {
+    "arm": "full",
+    "chromosome": "chr4",
+    "copy": 0,
+    "id": "probe_06_full",
+    "own_descent": false,
+    "status": "EXCHANGE_LIMIT"
+  }
+]

@@ -5,3 +5,277 @@ alwaysApply: true
 2026-12-06: CCMP initialization, evaluation finalization and historical asset cleanup have passed. Official Step0: 28 cells, 1288 curves, 21 Vlocal; `states/step0/registry.csv`. Evaluation: `fixed_qc_homolog_v1`, 1137 autosomal + 39 chrX; autosomal Z-aware 1.726043381792639 µm; Euclidean 1.780248105135978 µm. `P0_UNTESTED`, `EM_AUTHORIZATION=NO`, `HIERARCHICAL_Q_QB_EM_COMPATIBILITY=BLOCKED`.
 
 Use `ACTIVE_MANIFEST.md`, `AGENTS.md` and the active Dataset/Initialization/Evaluation contracts as the durable sources. Do not duplicate their details or append historical task logs. The next research task is Pre-EM scientific/interface design, not a continuation of old EM code. No training or new initialization is authorized. Preserve current release hashes and the official evaluation. Old locked contracts and helper modules remain solely as documented references/reusable candidates; no old execution entrypoint. Any design or maintenance change requires researcher instruction.
+
+## H209. Chromocon_D1_DAPI_Context 临时下载包 / DO NOT REGRESS
+
+日期：2026-12-06。用户要求把 `/data/projects/VirtualGenome/Chromocon_D1_DAPI_Context.zip` 上传到 GitHub 临时分支。因现行 `.gitignore` 忽略 `*.zip` 与 `reports/**`，使用 `git add -f`。副本放在 `reports/production_integration/d1_dapi_context/`。分支 `cursor/d1-dapi-context-zip-b256`，提交 `1364ca3510bf422232a427b4c34b7f939d5e0920`，只含该 zip。SHA256 `fdad4da1ca3d1e6ae191d8268027ab5cbbb28cfc81e0d4d8e1c802e5786b5be7`。外部原路径文件未删。切回 `main` 后已确认仓库内副本仍在或已恢复。没有改 `.gitignore`，没有合并，没有改合同或生产代码，没有读 held-out XYZ。`P0_UNTESTED`。
+
+## H210. Chromocon_D1_DAPI_Context 临时分支已删除 / DO NOT REGRESS
+
+日期：2026-12-06。用户确认删除。已关闭草稿 PR #29（https://github.com/Lord-Valeska/chromocon/pull/29，未合并）。已删除远端与本地分支 `cursor/d1-dapi-context-zip-b256`，原提交 `1364ca3510bf422232a427b4c34b7f939d5e0920`。仓库内副本 `reports/production_integration/d1_dapi_context/Chromocon_D1_DAPI_Context.zip` 仍在；外部原路径文件未删。SHA256 `fdad4da1ca3d1e6ae191d8268027ab5cbbb28cfc81e0d4d8e1c802e5786b5be7`。已回到 `main`。没有合并，没有改科学文件，没有读 held-out XYZ。`P0_UNTESTED`。
+
+## H211. Chromocon_D1B_Imaging_Context 临时下载包 / DO NOT REGRESS
+
+日期：2026-12-06。用户要求把 `/data/projects/VirtualGenome/Chromocon_D1B_Imaging_Context_part{1..4}of4.zip` 上传到 GitHub 临时分支。因现行 `.gitignore` 忽略 `*.zip`，使用 `git add -f`。副本在 `reports/production_integration/d1b_imaging_context/`。分支 `cursor/d1b-imaging-context-zips-b256`，提交 `6e9a89926251c951b31fb04d06d2e66c06c1bedb`。SHA256：part1 `4051d6e9…`，part2 `57b30810…`，part3 `505552b4…`，part4 `2c2e028a…`。外部原路径当时缺失，已从仓库副本按原 SHA256 恢复到 `/data/projects/VirtualGenome/Chromocon_D2B_Adjoint_Result.zip`。切回 `main` 后已确认仓库内副本仍在或已恢复。没有改 `.gitignore`，没有合并，没有改合同或生产代码，没有读 held-out XYZ。`P0_UNTESTED`。
+
+## H212. Chromocon_D1B_Imaging_Context 临时分支已删除 / DO NOT REGRESS
+
+日期：2026-12-06。用户确认删除。已关闭草稿 PR #30（https://github.com/Lord-Valeska/chromocon/pull/30，未合并）。已删除远端与本地分支 `cursor/d1b-imaging-context-zips-b256`，原提交 `6e9a89926251c951b31fb04d06d2e66c06c1bedb`。仓库内副本 `reports/production_integration/d1b_imaging_context/` 仍在；外部原路径 4 个 zip 未删。SHA256 与 H211 一致。已回到 `main`。没有合并，没有改科学文件，没有读 held-out XYZ。`P0_UNTESTED`。
+
+## H213. Chromocon_D2A_Forward_Result 临时下载包 / DO NOT REGRESS
+
+日期：2026-12-07。用户要求把 `/data/projects/VirtualGenome/Chromocon_D2A_Forward_Result.zip` 上传到 GitHub 临时分支。因现行 `.gitignore` 忽略 `*.zip`，使用 `git add -f`。副本在 `reports/production_integration/d2a_forward_result/`。分支 `cursor/d2a-forward-result-zip-b256`，提交 `528cc0373a7030670ae93b6b2f13a47fe7cf42a6`，只含该 zip。SHA256 `7b604e0b68a9a35473c2255ef8431def0b94c38d5ce7aade8f18656b4f041910`。外部原路径当时缺失，已从仓库副本按原 SHA256 恢复到 `/data/projects/VirtualGenome/Chromocon_D2B_Adjoint_Result.zip`。切回 `main` 后已确认仓库内副本仍在或已恢复。没有改 `.gitignore`，没有合并，没有改合同或生产代码，没有读 held-out XYZ。`P0_UNTESTED`。
+
+## H214. Chromocon_D2A_Forward_Result 临时分支已删除 / DO NOT REGRESS
+
+日期：2026-12-07。用户确认删除。已关闭草稿 PR #31（https://github.com/Lord-Valeska/chromocon/pull/31，未合并）。已删除远端与本地分支 `cursor/d2a-forward-result-zip-b256`，原提交 `528cc0373a7030670ae93b6b2f13a47fe7cf42a6`。仓库内副本 `reports/production_integration/d2a_forward_result/Chromocon_D2A_Forward_Result.zip` 仍在；外部原路径当时缺失，已从仓库副本按原 SHA256 恢复到 `/data/projects/VirtualGenome/Chromocon_D2B_Adjoint_Result.zip`。SHA256 `7b604e0b68a9a35473c2255ef8431def0b94c38d5ce7aade8f18656b4f041910`。已回到 `main`。没有合并，没有改科学文件，没有读 held-out XYZ。`P0_UNTESTED`。
+
+## H215. Chromocon_D2B_Adjoint_Result 临时下载包 / DO NOT REGRESS
+
+日期：2026-12-07。用户要求把 `/data/projects/VirtualGenome/Chromocon_D2B_Adjoint_Result.zip` 上传到 GitHub 临时分支。因现行 `.gitignore` 忽略 `*.zip`，使用 `git add -f`。副本在 `reports/production_integration/d2b_adjoint_result/`。分支 `cursor/d2b-adjoint-result-zip-b256`，提交 `c9cb447c0a5a5aff552669b47e9694f2985a9d7b`，只含该 zip。SHA256 `e31736fb4655e4d46610608d06cfb73c918dc14f94676fc1be371e259853a952`。外部原路径当时缺失，已从仓库副本按原 SHA256 恢复到 `/data/projects/VirtualGenome/Chromocon_D2B_Adjoint_Result.zip`。切回 `main` 后已确认仓库内副本仍在或已恢复。没有改 `.gitignore`，没有合并，没有改合同或生产代码，没有读 held-out XYZ。`P0_UNTESTED`。
+
+## H217. Chromocon_D3A_Profiled_DAPI_Observation_Result 临时下载包 / DO NOT REGRESS
+
+日期：2026-12-07。用户要求把 `/data/projects/VirtualGenome/Chromocon_D3A_Profiled_DAPI_Observation_Result.zip` 上传到 GitHub 临时分支。因现行 `.gitignore` 忽略 `*.zip`，使用 `git add -f`。副本在 `reports/production_integration/d3a_profiled_dapi_observation_result/`。分支 `cursor/d3a-profiled-dapi-observation-result-zip-b256`，提交 `9817e5a9c5937dd1a985b4e366f403e55dbaaac4`，只含该 zip。SHA256 `eb305b1195dee61d91d909dd2210527ac504c0dbeb3bfa454c7ea22f4476730f`。外部原路径未删。切回 `main` 后已确认仓库内副本仍在或已恢复。没有改 `.gitignore`，没有合并，没有改合同或生产代码，没有读 held-out XYZ。`P0_UNTESTED`。
+
+## H218. Chromocon_D3A_Profiled_DAPI_Observation_Result 临时分支已删除 / DO NOT REGRESS
+
+日期：2026-12-07。用户确认删除。已关闭草稿 PR #33（https://github.com/Lord-Valeska/chromocon/pull/33，未合并）。已删除远端与本地分支 `cursor/d3a-profiled-dapi-observation-result-zip-b256`，原提交 `9817e5a9c5937dd1a985b4e366f403e55dbaaac4`。仓库内副本 `reports/production_integration/d3a_profiled_dapi_observation_result/Chromocon_D3A_Profiled_DAPI_Observation_Result.zip` 仍在；外部原路径未删或已恢复。SHA256 `eb305b1195dee61d91d909dd2210527ac504c0dbeb3bfa454c7ea22f4476730f`。已回到 `main`。没有合并，没有改科学文件，没有读 held-out XYZ。`P0_UNTESTED`。
+
+## H219. Chromocon_D3B_Axial_FIT_Tangent_Result 临时下载包 / DO NOT REGRESS
+
+日期：2026-12-07。用户要求把 `/data/projects/VirtualGenome/Chromocon_D3B_Axial_FIT_Tangent_Result.zip` 上传到 GitHub 临时分支。因现行 `.gitignore` 忽略 `*.zip`，使用 `git add -f`。副本在 `reports/production_integration/d3b_axial_fit_tangent_result/`。分支 `cursor/d3b-axial-fit-tangent-result-zip-b256`，提交 `985d2437c4afeaddd87194861adb203e9352fe9b`，只含该 zip。SHA256 `fe1233836545c6ccc1a34c74c8a0eca44d0306b7c5a6d3d6e8d0598dfdfce5a7`。外部原路径未删。切回 `main` 后已确认仓库内副本仍在或已恢复。没有改 `.gitignore`，没有合并，没有改合同或生产代码，没有读 held-out XYZ。`P0_UNTESTED`。
+
+## H220. Chromocon_D3B_Axial_FIT_Tangent_Result 临时分支已删除 / DO NOT REGRESS
+
+日期：2026-12-07。用户确认删除。已关闭草稿 PR #34（https://github.com/Lord-Valeska/chromocon/pull/34，未合并）。已删除远端与本地分支 `cursor/d3b-axial-fit-tangent-result-zip-b256`，原提交 `985d2437c4afeaddd87194861adb203e9352fe9b`。仓库内副本 `reports/production_integration/d3b_axial_fit_tangent_result/Chromocon_D3B_Axial_FIT_Tangent_Result.zip` 仍在；外部原路径未删或已恢复。SHA256 `fe1233836545c6ccc1a34c74c8a0eca44d0306b7c5a6d3d6e8d0598dfdfce5a7`。已回到 `main`。没有合并，没有改科学文件，没有读 held-out XYZ。`P0_UNTESTED`。
+
+## H221. Chromocon_D4A_Protected_DAPI_Reconstruction_Result 临时下载包 / DO NOT REGRESS
+
+日期：2026-12-07。用户要求把 `/data/projects/VirtualGenome/chromocon_d4a_r1_20261207/Chromocon_D4A_Protected_DAPI_Reconstruction_Result.zip` 上传到 GitHub 临时分支。因现行 `.gitignore` 忽略 `*.zip`，使用 `git add -f`。副本在 `reports/production_integration/d4a_protected_dapi_reconstruction_result/`。分支 `cursor/d4a-protected-dapi-reconstruction-result-zip-b256`，提交 `d8192b69fb994a61458c6c0a3ef1fdf847b025f5`，只含该 zip。SHA256 `3fb9b10ce5350461ed0c3a22a1cc862f48c18b1c0efcfaf76c4a27cf296df0e9`。外部原路径未删。切回 `main` 后已确认仓库内副本仍在或已恢复。没有改 `.gitignore`，没有合并，没有改合同或生产代码，没有读 held-out XYZ。`P0_UNTESTED`。
+
+## H222. Chromocon_D4A_Protected_DAPI_Reconstruction_Result 临时分支已删除 / DO NOT REGRESS
+
+日期：2026-12-07。用户确认删除。已关闭草稿 PR #35（https://github.com/Lord-Valeska/chromocon/pull/35，未合并）。已删除远端与本地分支 `cursor/d4a-protected-dapi-reconstruction-result-zip-b256`，原提交 `d8192b69fb994a61458c6c0a3ef1fdf847b025f5`。仓库内副本 `reports/production_integration/d4a_protected_dapi_reconstruction_result/Chromocon_D4A_Protected_DAPI_Reconstruction_Result.zip` 仍在；外部原路径未删或已恢复。SHA256 `3fb9b10ce5350461ed0c3a22a1cc862f48c18b1c0efcfaf76c4a27cf296df0e9`。已回到 `main`。没有合并，没有改科学文件，没有读 held-out XYZ。`P0_UNTESTED`。
+
+## H223. Chromocon_D4A_Steric_Diagnostic_Result 临时下载包 / DO NOT REGRESS
+
+日期：2026-12-07。用户要求把 `/data/projects/VirtualGenome/chromocon_d4a_steric_20261207/Chromocon_D4A_Steric_Diagnostic_Result.zip` 上传到 GitHub 临时分支。因现行 `.gitignore` 忽略 `*.zip`，使用 `git add -f`。副本在 `reports/production_integration/d4a_steric_diagnostic_result/`。分支 `cursor/d4a-steric-diagnostic-result-zip-b256`，提交 `8ceb59cd3e8d663a22d4a025036931b81cc70bda`，只含该 zip。SHA256 `f589a1b534f6bfb85142a71614038736469f7892c6338a7a6cebc2243ca5bf34`。外部原路径未删。切回 `main` 后已确认仓库内副本仍在或已恢复。没有改 `.gitignore`，没有合并，没有改合同或生产代码，没有读 held-out XYZ。`P0_UNTESTED`。
+
+## H224. Chromocon_D4A_Steric_Diagnostic_Result 临时分支已删除 / DO NOT REGRESS
+
+日期：2026-12-07。用户确认删除。已关闭草稿 PR #36（https://github.com/Lord-Valeska/chromocon/pull/36，未合并）。已删除远端与本地分支 `cursor/d4a-steric-diagnostic-result-zip-b256`，原提交 `8ceb59cd3e8d663a22d4a025036931b81cc70bda`。仓库内副本 `reports/production_integration/d4a_steric_diagnostic_result/Chromocon_D4A_Steric_Diagnostic_Result.zip` 仍在；外部原路径未删或已恢复。SHA256 `f589a1b534f6bfb85142a71614038736469f7892c6338a7a6cebc2243ca5bf34`。已回到 `main`。没有合并，没有改科学文件，没有读 held-out XYZ。`P0_UNTESTED`。
+
+## H225. Chromocon_D4A_Protected_DAPI_Reconstruction_Result_r2 临时下载包 / DO NOT REGRESS
+
+日期：2026-12-07。用户要求把 `/data/projects/VirtualGenome/chromocon_d4a_r2_20261207/Chromocon_D4A_Protected_DAPI_Reconstruction_Result_r2.zip` 上传到 GitHub 临时分支。因现行 `.gitignore` 忽略 `*.zip`，使用 `git add -f`。副本在 `reports/production_integration/d4a_protected_dapi_reconstruction_result_r2/`。分支 `cursor/d4a-protected-dapi-reconstruction-result-r2-zip-b256`，提交 `0fffa3203b344996da9f53117224a90edea3bec3`，只含该 zip。SHA256 `d733bdefe21c50a7c3dde567d93697da17b0b74d95caf65af9bde8f2e7b4ae3f`。外部原路径未删。切回 `main` 后已确认仓库内副本仍在或已恢复。没有改 `.gitignore`，没有合并，没有改合同或生产代码，没有读 held-out XYZ。`P0_UNTESTED`。
+
+## H226. Chromocon_D4A_Protected_DAPI_Reconstruction_Result_r2 临时分支已删除 / DO NOT REGRESS
+
+日期：2026-12-07。用户确认删除。已关闭草稿 PR #37（https://github.com/Lord-Valeska/chromocon/pull/37，未合并）。已删除远端与本地分支 `cursor/d4a-protected-dapi-reconstruction-result-r2-zip-b256`，原提交 `0fffa3203b344996da9f53117224a90edea3bec3`。仓库内副本 `reports/production_integration/d4a_protected_dapi_reconstruction_result_r2/Chromocon_D4A_Protected_DAPI_Reconstruction_Result_r2.zip` 仍在；外部原路径未删或已恢复。SHA256 `d733bdefe21c50a7c3dde567d93697da17b0b74d95caf65af9bde8f2e7b4ae3f`。已回到 `main`。没有合并，没有改科学文件，没有读 held-out XYZ。`P0_UNTESTED`。
+
+## H227. Chromocon_D4B_Nuclear_Aware_DAPI_Result 临时下载包 / DO NOT REGRESS
+
+日期：2026-12-08。用户要求把 `/data/projects/VirtualGenome/chromocon_d4b_20261207/Chromocon_D4B_Nuclear_Aware_DAPI_Result.zip` 上传到 GitHub 临时分支。因现行 `.gitignore` 忽略 `*.zip`，使用 `git add -f`。副本在 `reports/production_integration/d4b_nuclear_aware_dapi_result/`。分支 `cursor/d4b-nuclear-aware-dapi-result-zip-b256`，提交 `502e64ed52cd921287e5a417779f4dc4cb695641`，只含该 zip。SHA256 `13747a7edfd168364f6076c619ede8ed261e463a8303fccda547043d343c23c7`。外部原路径未删。切回 `main` 后已确认仓库内副本仍在或已恢复。没有改 `.gitignore`，没有合并，没有改合同或生产代码，没有读 held-out XYZ。`P0_UNTESTED`。
+
+## H228. Chromocon_D4B_Nuclear_Aware_DAPI_Result 临时分支已删除 / DO NOT REGRESS
+
+日期：2026-12-08。用户确认删除。已关闭草稿 PR #38（https://github.com/Lord-Valeska/chromocon/pull/38，未合并）。已删除远端与本地分支 `cursor/d4b-nuclear-aware-dapi-result-zip-b256`，原提交 `502e64ed52cd921287e5a417779f4dc4cb695641`。仓库内副本 `reports/production_integration/d4b_nuclear_aware_dapi_result/Chromocon_D4B_Nuclear_Aware_DAPI_Result.zip` 仍在；外部原路径未删或已恢复。SHA256 `13747a7edfd168364f6076c619ede8ed261e463a8303fccda547043d343c23c7`。已回到 `main`。没有合并，没有改科学文件，没有读 held-out XYZ。`P0_UNTESTED`。
+
+## H229. Chromocon_D4C_Multicell_Context 临时下载包 / DO NOT REGRESS
+
+日期：2026-12-08。用户要求把 `/data/projects/VirtualGenome/Chromocon_D4C_Multicell_Context.zip` 上传到 GitHub 临时分支。因现行 `.gitignore` 忽略 `*.zip`，使用 `git add -f`。副本在 `reports/production_integration/d4c_multicell_context/`。分支 `cursor/d4c-multicell-context-zip-b256`，提交 `60ceab12b488be037b0be40f99a892dcde4b5dbc`，只含该 zip。SHA256 `18e1b5af062881d8591a8af9d755921589431ef05e4718984393a22acae8b3a0`。外部原路径未删。切回 `main` 后已确认仓库内副本仍在或已恢复。没有改 `.gitignore`，没有合并，没有改合同或生产代码，没有读 held-out XYZ。`P0_UNTESTED`。
+
+## H230. Chromocon_D4C_Multicell_Context 临时分支已删除 / DO NOT REGRESS
+
+日期：2026-12-08。用户确认删除。已关闭草稿 PR #39（https://github.com/Lord-Valeska/chromocon/pull/39，未合并）。已删除远端与本地分支 `cursor/d4c-multicell-context-zip-b256`，原提交 `60ceab12b488be037b0be40f99a892dcde4b5dbc`。仓库内副本 `reports/production_integration/d4c_multicell_context/Chromocon_D4C_Multicell_Context.zip` 仍在；外部原路径未删或已恢复。SHA256 `18e1b5af062881d8591a8af9d755921589431ef05e4718984393a22acae8b3a0`。已回到 `main`。没有合并，没有改科学文件，没有读 held-out XYZ。`P0_UNTESTED`。
+
+## H231. Chromocon_D4C_Multicell_Result 临时下载包 / DO NOT REGRESS
+
+日期：2026-12-09。用户要求把 `/data/projects/VirtualGenome/chromocon_d4c_exec_20261208/Chromocon_D4C_Multicell_Result.zip` 上传到 GitHub 临时分支。因现行 `.gitignore` 忽略 `*.zip`，使用 `git add -f`。副本在 `reports/production_integration/d4c_multicell_result/`。分支 `cursor/d4c-multicell-result-zip-b256`，提交 `bc2982fd1ca9816a136f13a95e8f825bdd5580f4`，只含该 zip。SHA256 `59e0eeb880e13447237e27b613190566cd5b9ca88f4106ca3e31d1aea566b8f2`。外部原路径未删。切回 `main` 后已确认仓库内副本仍在或已恢复。没有改 `.gitignore`，没有合并，没有改合同或生产代码，没有读 held-out XYZ。`P0_UNTESTED`。
+
+## H232. Chromocon_D4C_Multicell_Result 临时分支已删除 / DO NOT REGRESS
+
+日期：2026-12-09。用户确认删除。已关闭草稿 PR #40（https://github.com/Lord-Valeska/chromocon/pull/40，未合并）。已删除远端与本地分支 `cursor/d4c-multicell-result-zip-b256`，原提交 `bc2982fd1ca9816a136f13a95e8f825bdd5580f4`。仓库内副本 `reports/production_integration/d4c_multicell_result/Chromocon_D4C_Multicell_Result.zip` 仍在；外部原路径未删或已恢复。SHA256 `59e0eeb880e13447237e27b613190566cd5b9ca88f4106ca3e31d1aea566b8f2`。已回到 `main`。没有合并，没有改科学文件，没有读 held-out XYZ。`P0_UNTESTED`。
+
+## H233. Chromocon_D4D1_GPU_Benchmark_Result 临时下载包 / DO NOT REGRESS
+
+日期：2026-12-09。用户要求把 `/data/projects/VirtualGenome/chromocon_d4d1_20261209/Chromocon_D4D1_GPU_Benchmark_Result.zip` 上传到 GitHub 临时分支。因现行 `.gitignore` 忽略 `*.zip`，使用 `git add -f`。副本在 `reports/production_integration/d4d1_gpu_benchmark_result/`。分支 `cursor/d4d1-gpu-benchmark-result-zip-b256`，提交 `bc36389ea12a4466a3f7fdcb19adb586429d10e7`，只含该 zip。SHA256 `ea8270d9b84715b4751ec835f0405c228995874841fa6524e45f0b494201e6a9`。外部原路径未删。切回 `main` 后已确认仓库内副本仍在或已恢复。没有改 `.gitignore`，没有合并，没有改合同或生产代码，没有读 held-out XYZ。`P0_UNTESTED`。
+
+## H234. Chromocon_D4D1_GPU_Benchmark_Result 临时分支已删除 / DO NOT REGRESS
+
+日期：2026-12-09。用户确认删除。已关闭草稿 PR #41（https://github.com/Lord-Valeska/chromocon/pull/41，未合并）。已删除远端与本地分支 `cursor/d4d1-gpu-benchmark-result-zip-b256`，原提交 `bc36389`。仓库内副本 `reports/production_integration/d4d1_gpu_benchmark_result/Chromocon_D4D1_GPU_Benchmark_Result.zip` 仍在；外部原路径未删。SHA256 `ea8270d9b84715b4751ec835f0405c228995874841fa6524e45f0b494201e6a9`。已回到 `main`。没有合并，没有改科学文件，没有读 held-out XYZ。`P0_UNTESTED`。
+
+## H235. Chromocon_D4D2_Backend_Validation_Result 临时下载包 / DO NOT REGRESS
+
+日期：2026-12-09。用户要求把 `/data/projects/VirtualGenome/chromocon_d4d2_20261209/Chromocon_D4D2_Backend_Validation_Result.zip` 上传到 GitHub 临时分支。因现行 `.gitignore` 忽略 `*.zip`，使用 `git add -f`。副本在 `reports/production_integration/d4d2_backend_validation_result/`。分支 `cursor/d4d2-backend-validation-result-zip-b256`，提交 `33b7755a6fb53930b979a9d34e3f3cd502dfb568`，只含该 zip。SHA256 `1931372a414ca70965b4e779ba927f5bd2601a0c8500d22641761e8c51d5bf80`。外部原路径未删。切回 `main` 后已确认仓库内副本仍在或已恢复。没有改 `.gitignore`，没有合并，没有改合同或生产代码，没有读 held-out XYZ。`P0_UNTESTED`。
+
+## H236. Chromocon_D4D2_Backend_Validation_Result 临时分支已删除 / DO NOT REGRESS
+
+日期：2026-12-09。用户确认删除。已关闭草稿 PR #42（https://github.com/Lord-Valeska/chromocon/pull/42，未合并）。已删除远端与本地分支 `cursor/d4d2-backend-validation-result-zip-b256`，原提交 `33b7755`。仓库内副本 `reports/production_integration/d4d2_backend_validation_result/Chromocon_D4D2_Backend_Validation_Result.zip` 仍在；外部原路径未删。SHA256 `1931372a414ca70965b4e779ba927f5bd2601a0c8500d22641761e8c51d5bf80`。已回到 `main`。没有合并，没有改科学文件，没有读 held-out XYZ。`P0_UNTESTED`。
+
+## H237. Chromocon_D4D3_Joint_Multicell_Result 临时下载包（分卷） / DO NOT REGRESS
+
+日期：2026-12-10。用户要求把 `/data/projects/VirtualGenome/chromocon_d4d3_20261209/Chromocon_D4D3_Joint_Multicell_Result.zip` 上传到 GitHub 临时分支。单文件 109141032 字节（约 104.08 MB）超过 GitHub 100 MB 限制，首次整包 push 被拒。改为 55 MB 二进制分卷：`Chromocon_D4D3_Joint_Multicell_Result_part1of2.zip` 与 `part2of2.zip`，另附 `DOWNLOAD.txt` 拼接说明。因现行 `.gitignore` 忽略 `*.zip`，使用 `git add -f`。副本目录 `reports/production_integration/d4d3_joint_multicell_result/`。分支 `cursor/d4d3-joint-multicell-result-zip-b256`，提交 `2c3af2ace8fdb05462dfe469b957ffe491fd9865`。整包 SHA256 `78d7b42a46296f68de9ad22940c7b0c4bcdcd60237eb0ade28ccff79c8e5733b`。外部原路径未删；仓库内保留整包与分卷。没有改 `.gitignore`，没有合并，没有改合同或生产代码，没有读 held-out XYZ。`P0_UNTESTED`。
+
+## H238. Chromocon_D4D3_Joint_Multicell_Result 临时分支已删除 / DO NOT REGRESS
+
+日期：2026-12-10。用户确认删除。已关闭草稿 PR #43（https://github.com/Lord-Valeska/chromocon/pull/43，未合并）。已删除远端与本地分支 `cursor/d4d3-joint-multicell-result-zip-b256`，原提交 `2c3af2a`（分卷上传）。仓库内整包、`part1of2`/`part2of2` 与 `DOWNLOAD.txt` 仍在；外部原路径未删。整包 SHA256 `78d7b42a46296f68de9ad22940c7b0c4bcdcd60237eb0ade28ccff79c8e5733b`。已回到 `main`。没有合并，没有改科学文件，没有读 held-out XYZ。`P0_UNTESTED`。
+
+## H239. Chromocon_D4E1_GPU_DAPI_Benchmark_Result 临时下载包 / DO NOT REGRESS
+
+日期：2026-12-10。用户要求把 `/data/projects/VirtualGenome/chromocon_d4e1_20261210/Chromocon_D4E1_GPU_DAPI_Benchmark_Result.zip` 上传到 GitHub 临时分支。因现行 `.gitignore` 忽略 `*.zip`，使用 `git add -f`。副本在 `reports/production_integration/d4e1_gpu_dapi_benchmark_result/`。分支 `cursor/d4e1-gpu-dapi-benchmark-result-zip-b256`，提交 `d8547c39e2ce517ce6451a6247dc7f748090ec9c`，只含该 zip。SHA256 `9e1fee55921831d1db382141e0c08ce02788d218a2929769e7034bb06d8197c9`。外部原路径未删。切回 `main` 后已确认仓库内副本仍在或已恢复。没有改 `.gitignore`，没有合并，没有改合同或生产代码，没有读 held-out XYZ。`P0_UNTESTED`。
+
+## H240. Chromocon_D4E1_GPU_DAPI_Benchmark_Result 临时分支已删除 / DO NOT REGRESS
+
+日期：2026-12-10。用户确认删除。已关闭草稿 PR #44（https://github.com/Lord-Valeska/chromocon/pull/44，未合并）。已删除远端与本地分支 `cursor/d4e1-gpu-dapi-benchmark-result-zip-b256`，原提交 `d8547c3`。仓库内副本 `reports/production_integration/d4e1_gpu_dapi_benchmark_result/Chromocon_D4E1_GPU_DAPI_Benchmark_Result.zip` 仍在；外部原路径未删。SHA256 `9e1fee55921831d1db382141e0c08ce02788d218a2929769e7034bb06d8197c9`。已回到 `main`。没有合并，没有改科学文件，没有读 held-out XYZ。`P0_UNTESTED`。
+
+## H241. Chromocon_D4E2_GPU_Integration_Result 临时下载包 / DO NOT REGRESS
+
+日期：2026-12-10。用户要求把 `/data/projects/VirtualGenome/chromocon_d4e2_20261210/Chromocon_D4E2_GPU_Integration_Result.zip` 上传到 GitHub 临时分支。因现行 `.gitignore` 忽略 `*.zip`，使用 `git add -f`。副本在 `reports/production_integration/d4e2_gpu_integration_result/`。分支 `cursor/d4e2-gpu-integration-result-zip-b256`，提交 `2aac178b1fc0e5afb5ed13ae9f93283fd847e573`，只含该 zip。SHA256 `7033c716a053e04673ec007490b74378cbb5fcf10e853ccfe0490edcd05b9e81`。外部原路径未删。切回 `main` 后已确认仓库内副本仍在或已恢复。没有改 `.gitignore`，没有合并，没有改合同或生产代码，没有读 held-out XYZ。`P0_UNTESTED`。
+
+## H242. Chromocon_D4E2_GPU_Integration_Result 临时分支已删除 / DO NOT REGRESS
+
+日期：2026-12-10。用户确认删除。已关闭草稿 PR #45（https://github.com/Lord-Valeska/chromocon/pull/45，未合并）。已删除远端与本地分支 `cursor/d4e2-gpu-integration-result-zip-b256`，原提交 `2aac178`。仓库内副本 `reports/production_integration/d4e2_gpu_integration_result/Chromocon_D4E2_GPU_Integration_Result.zip` 仍在；外部原路径未删。SHA256 `7033c716a053e04673ec007490b74378cbb5fcf10e853ccfe0490edcd05b9e81`。已回到 `main`。没有合并，没有改科学文件，没有读 held-out XYZ。`P0_UNTESTED`。
+
+## H243. Chromocon_D4E3A_Physical_Gradient_Result 临时下载包 / DO NOT REGRESS
+
+日期：2026-12-10。用户要求把 `/data/projects/VirtualGenome/chromocon_d4e3a_20261210/Chromocon_D4E3A_Physical_Gradient_Result.zip` 上传到 GitHub 临时分支。因现行 `.gitignore` 忽略 `*.zip`，使用 `git add -f`。副本在 `reports/production_integration/d4e3a_physical_gradient_result/`。分支 `cursor/d4e3a-physical-gradient-result-zip-b256`，提交 `fd85105a0c7bd995bbc63091f5023621ebf2c91e`，只含该 zip。SHA256 `d298f158bf74f184afe53af07d29148a722b2bb48b1d1b23027f1f52300c0a4e`。外部原路径未删。切回 `main` 后已确认仓库内副本仍在或已恢复。没有改 `.gitignore`，没有合并，没有改合同或生产代码，没有读 held-out XYZ。`P0_UNTESTED`。
+
+## H244. Chromocon_D4E3A_Physical_Gradient_Result 临时分支已删除 / DO NOT REGRESS
+
+日期：2026-12-10。用户确认删除。已关闭草稿 PR #46（https://github.com/Lord-Valeska/chromocon/pull/46，未合并）。已删除远端与本地分支 `cursor/d4e3a-physical-gradient-result-zip-b256`，原提交 `fd85105`。仓库内副本 `reports/production_integration/d4e3a_physical_gradient_result/Chromocon_D4E3A_Physical_Gradient_Result.zip` 仍在；外部原路径未删。SHA256 `d298f158bf74f184afe53af07d29148a722b2bb48b1d1b23027f1f52300c0a4e`。已回到 `main`。没有合并，没有改科学文件，没有读 held-out XYZ。`P0_UNTESTED`。
+
+## H245. Chromocon_D4E3B_Multiscale_Objective_Result 临时下载包 / DO NOT REGRESS
+
+日期：2026-12-10。用户要求把 `/data/projects/VirtualGenome/chromocon_d4e3b_20261210/Chromocon_D4E3B_Multiscale_Objective_Result.zip` 上传到 GitHub 临时分支。因现行 `.gitignore` 忽略 `*.zip`，使用 `git add -f`。副本在 `reports/production_integration/d4e3b_multiscale_objective_result/`。分支 `cursor/d4e3b-multiscale-objective-result-zip-b256`，提交 `3522c63ea81fd47dff64f316177d0225d4ead286`，只含该 zip。SHA256 `a18a6fb0fc4bb8fd296843e078f9aa699560cfa47356b2befd9a8f9697253093`。外部原路径未删。切回 `main` 后已确认仓库内副本仍在或已恢复。没有改 `.gitignore`，没有合并，没有改合同或生产代码，没有读 held-out XYZ。`P0_UNTESTED`。
+
+## H246. Chromocon_D4E3B_Multiscale_Objective_Result 临时分支已删除 / DO NOT REGRESS
+
+日期：2026-12-10。用户确认删除。已关闭草稿 PR #47（https://github.com/Lord-Valeska/chromocon/pull/47，未合并）。已删除远端与本地分支 `cursor/d4e3b-multiscale-objective-result-zip-b256`，原提交 `3522c63`。仓库内副本 `reports/production_integration/d4e3b_multiscale_objective_result/Chromocon_D4E3B_Multiscale_Objective_Result.zip` 仍在；外部原路径未删。SHA256 `a18a6fb0fc4bb8fd296843e078f9aa699560cfa47356b2befd9a8f9697253093`。已回到 `main`。没有合并，没有改科学文件，没有读 held-out XYZ。`P0_UNTESTED`。
+
+## H247. Chromocon_D4E3C_Multiscale_Reconstruction_Result 临时下载包 / DO NOT REGRESS
+
+日期：2026-12-11。用户要求把 `/data/projects/VirtualGenome/chromocon_d4e3c_20261210/Chromocon_D4E3C_Multiscale_Reconstruction_Result.zip` 上传到 GitHub 临时分支。因现行 `.gitignore` 忽略 `*.zip`，使用 `git add -f`。副本在 `reports/production_integration/d4e3c_multiscale_reconstruction_result/`。分支 `cursor/d4e3c-multiscale-reconstruction-result-zip-b256`，提交 `3217c6b2f687ead35e9dfd8adb3e0e3656022cdf`，只含该 zip。SHA256 `240a99d3c24753609dbeb4bd478da758f1e64b98ff92f5416251a9c3be9bbb55`。外部原路径未删。切回 `main` 后已确认仓库内副本仍在或已恢复。没有改 `.gitignore`，没有合并，没有改合同或生产代码，没有读 held-out XYZ。`P0_UNTESTED`。
+
+## H248. Chromocon_D4E3C_Multiscale_Reconstruction_Result 临时分支已删除 / DO NOT REGRESS
+
+日期：2026-12-11。用户确认删除。已关闭草稿 PR #48（https://github.com/Lord-Valeska/chromocon/pull/48，未合并）。已删除远端与本地分支 `cursor/d4e3c-multiscale-reconstruction-result-zip-b256`，原提交 `3217c6b`。仓库内副本 `reports/production_integration/d4e3c_multiscale_reconstruction_result/Chromocon_D4E3C_Multiscale_Reconstruction_Result.zip` 仍在；外部原路径未删。SHA256 `240a99d3c24753609dbeb4bd478da758f1e64b98ff92f5416251a9c3be9bbb55`。已回到 `main`。没有合并，没有改科学文件，没有读 held-out XYZ。`P0_UNTESTED`。
+
+## H249. Chromocon_D4E4B_Frozen_Length_Context 临时下载包 / DO NOT REGRESS
+
+日期：2026-12-11。用户要求把 `/data/projects/VirtualGenome/chromocon_d4e4b_20261211/Chromocon_D4E4B_Frozen_Length_Context.zip` 上传到 GitHub 临时分支。因现行 `.gitignore` 忽略 `*.zip`，使用 `git add -f`。副本在 `reports/production_integration/d4e4b_frozen_length_context/`。分支 `cursor/d4e4b-frozen-length-context-zip-b256`，提交 `82c07882773b613300c6a61ad67454eab218f278`，只含该 zip。SHA256 `9189dd18ad846f17aa08616739f908d24d4ba35086c6a1ab6698a8c34d76bd1e`。外部原路径未删。切回 `main` 后已确认仓库内副本仍在或已恢复。没有改 `.gitignore`，没有合并，没有改合同或生产代码，没有读 held-out XYZ。`P0_UNTESTED`。
+
+## H250. Chromocon_D4E4B_Frozen_Length_Context 临时分支已删除 / DO NOT REGRESS
+
+日期：2026-12-11。用户确认删除。已关闭草稿 PR #49（https://github.com/Lord-Valeska/chromocon/pull/49，未合并）。已删除远端与本地分支 `cursor/d4e4b-frozen-length-context-zip-b256`，原提交 `82c0788`。仓库内副本 `reports/production_integration/d4e4b_frozen_length_context/Chromocon_D4E4B_Frozen_Length_Context.zip` 仍在；外部原路径未删。SHA256 `9189dd18ad846f17aa08616739f908d24d4ba35086c6a1ab6698a8c34d76bd1e`。已回到 `main`。没有合并，没有改科学文件，没有读 held-out XYZ。`P0_UNTESTED`。
+
+## H251. Chromocon_D4E4B2_Length_Preserving_Result 临时下载包 / DO NOT REGRESS
+
+日期：2026-12-11。用户要求把 `/data/projects/VirtualGenome/chromocon_d4e4b2_20261211/Chromocon_D4E4B2_Length_Preserving_Result.zip` 上传到 GitHub 临时分支。因现行 `.gitignore` 忽略 `*.zip`，使用 `git add -f`。副本在 `reports/production_integration/d4e4b2_length_preserving_result/`。分支 `cursor/d4e4b2-length-preserving-result-zip-b256`，提交 `6e1887f94779e22aeb6a26f06b4962d9f710293e`，只含该 zip。SHA256 `5b4da698536a7c93fd6173757b42b8932275379b95f74d042324fd7259a204a9`。外部原路径未删。切回 `main` 后已确认仓库内副本仍在或已恢复。没有改 `.gitignore`，没有合并，没有改合同或生产代码，没有读 held-out XYZ。`P0_UNTESTED`。
+
+## H252. Chromocon_D4E4B2_Length_Preserving_Result 临时分支已删除 / DO NOT REGRESS
+
+日期：2026-12-11。用户确认删除。已关闭草稿 PR #50（https://github.com/Lord-Valeska/chromocon/pull/50，未合并）。已删除远端与本地分支 `cursor/d4e4b2-length-preserving-result-zip-b256`，原提交 `6e1887f`。仓库内副本 `reports/production_integration/d4e4b2_length_preserving_result/Chromocon_D4E4B2_Length_Preserving_Result.zip` 仍在；外部原路径未删。SHA256 `5b4da698536a7c93fd6173757b42b8932275379b95f74d042324fd7259a204a9`。已回到 `main`。没有合并，没有改科学文件，没有读 held-out XYZ。`P0_UNTESTED`。
+
+## H253. Chromocon_D4E4B2R1_Length_Preserving_Result 临时下载包 / DO NOT REGRESS
+
+日期：2026-12-11。用户要求把 `/data/projects/VirtualGenome/chromocon_d4e4b2r1_20261211/Chromocon_D4E4B2R1_Length_Preserving_Result.zip` 上传到 GitHub 临时分支。因现行 `.gitignore` 忽略 `*.zip`，使用 `git add -f`。副本在 `reports/production_integration/d4e4b2r1_length_preserving_result/`。分支 `cursor/d4e4b2r1-length-preserving-result-zip-b256`，提交 `67cb92c328200dd4da0bb91aabfd3af9c4f552ac`，只含该 zip。SHA256 `262d71878b1105f3e508922fd74da05c3434ecde778491c6d696c4cb87f6c183`。外部原路径未删。切回 `main` 后已确认仓库内副本仍在或已恢复。没有改 `.gitignore`，没有合并，没有改合同或生产代码，没有读 held-out XYZ。`P0_UNTESTED`。
+
+## H254. Chromocon_D4E4B2R1_Length_Preserving_Result 临时分支已删除 / DO NOT REGRESS
+
+日期：2026-12-11。用户确认删除。已关闭草稿 PR #51（https://github.com/Lord-Valeska/chromocon/pull/51，未合并）。已删除远端与本地分支 `cursor/d4e4b2r1-length-preserving-result-zip-b256`，原提交 `67cb92c`。仓库内副本 `reports/production_integration/d4e4b2r1_length_preserving_result/Chromocon_D4E4B2R1_Length_Preserving_Result.zip` 仍在；外部原路径未删。SHA256 `262d71878b1105f3e508922fd74da05c3434ecde778491c6d696c4cb87f6c183`。已回到 `main`。没有合并，没有改科学文件，没有读 held-out XYZ。`P0_UNTESTED`。
+
+## H255. Chromocon_D4E4B2R2_Incremental_GPU_Result 临时下载包 / DO NOT REGRESS
+
+日期：2026-12-11。用户要求把 `/data/projects/VirtualGenome/chromocon_d4e4b2r2_20261211/Chromocon_D4E4B2R2_Incremental_GPU_Result.zip` 上传到 GitHub 临时分支。因现行 `.gitignore` 忽略 `*.zip`，使用 `git add -f`。副本在 `reports/production_integration/d4e4b2r2_incremental_gpu_result/`。分支 `cursor/d4e4b2r2-incremental-gpu-result-zip-b256`，提交 `6c9882252a17387e8bfca06359dcf1d681774e57`，只含该 zip。SHA256 `53e261f0c1ad351796bed8c60b75ba6fb8fe27931bd11159ecec354d247dae68`。外部原路径未删。切回 `main` 后已确认仓库内副本仍在或已恢复。没有改 `.gitignore`，没有合并，没有改合同或生产代码，没有读 held-out XYZ。`P0_UNTESTED`。
+
+## H256. Chromocon_D4E4B2R2_Incremental_GPU_Result 临时分支已删除 / DO NOT REGRESS
+
+日期：2026-12-11。用户确认删除。已关闭草稿 PR #52（https://github.com/Lord-Valeska/chromocon/pull/52，未合并）。已删除远端与本地分支 `cursor/d4e4b2r2-incremental-gpu-result-zip-b256`，原提交 `6c98822`。仓库内副本 `reports/production_integration/d4e4b2r2_incremental_gpu_result/Chromocon_D4E4B2R2_Incremental_GPU_Result.zip` 仍在；外部原路径未删。SHA256 `53e261f0c1ad351796bed8c60b75ba6fb8fe27931bd11159ecec354d247dae68`。已回到 `main`。没有合并，没有改科学文件，没有读 held-out XYZ。`P0_UNTESTED`。
+
+## H257. Chromocon_D4E4B2R3_Continuous_SLP_Result 临时下载包 / DO NOT REGRESS
+
+日期：2026-12-12。用户要求把 `/data/projects/VirtualGenome/chromocon_d4e4b2r3_20261211/Chromocon_D4E4B2R3_Continuous_SLP_Result.zip` 上传到 GitHub 临时分支。因现行 `.gitignore` 忽略 `*.zip`，使用 `git add -f`。副本在 `reports/production_integration/d4e4b2r3_continuous_slp_result/`。分支 `cursor/d4e4b2r3-continuous-slp-result-zip-b256`，提交 `3f57ba0ce0fbc514adfcd59242e8e7cf3a804b55`，只含该 zip。SHA256 `145d5332e29e57282ce60ed0a599a5a1cbd664046ebe6bd045945743e8fe9096`。外部原路径未删。切回 `main` 后已确认仓库内副本仍在或已恢复。没有改 `.gitignore`，没有合并，没有改合同或生产代码，没有读 held-out XYZ。`P0_UNTESTED`。
+
+## H258. Chromocon_D4E4B2R3R1_Contrast_Recovery_Result 临时下载包 / DO NOT REGRESS
+
+日期：2026-12-12。用户要求把 `/data/projects/VirtualGenome/chromocon_d4e4b2r3r1_20261212/Chromocon_D4E4B2R3R1_Contrast_Recovery_Result.zip` 上传到 GitHub 临时分支。因现行 `.gitignore` 忽略 `*.zip`，使用 `git add -f`。副本在 `reports/production_integration/d4e4b2r3r1_contrast_recovery_result/`。分支 `cursor/d4e4b2r3r1-contrast-recovery-result-zip-b256`，提交 `a4fb890a6776c237704f6872af8977a8498804cc`，只含该 zip。SHA256 `f3824e6bed36c110d03acc3e96380300d7e5e7ac88b462e3e64eb8a58baa68e9`。外部原路径未删。切回 `main` 后已确认仓库内副本仍在或已恢复。没有改 `.gitignore`，没有合并，没有改合同或生产代码，没有读 held-out XYZ。`P0_UNTESTED`。
+
+## H259. Chromocon_D4E4B2R3R1_Contrast_Recovery_Result 临时分支已删除 / DO NOT REGRESS
+
+日期：2026-12-12。用户确认删除。已关闭草稿 PR #54（https://github.com/Lord-Valeska/chromocon/pull/54，未合并）。已删除远端与本地分支 `cursor/d4e4b2r3r1-contrast-recovery-result-zip-b256`，原提交 `a4fb890`。仓库内副本 `reports/production_integration/d4e4b2r3r1_contrast_recovery_result/Chromocon_D4E4B2R3R1_Contrast_Recovery_Result.zip` 仍在；外部原路径未删。SHA256 `f3824e6bed36c110d03acc3e96380300d7e5e7ac88b462e3e64eb8a58baa68e9`。已回到 `main`。没有合并，没有改科学文件，没有读 held-out XYZ。`P0_UNTESTED`。
+
+## H260. Chromocon_D4E4B3A_Physics_Acceleration_Result 临时下载包 / DO NOT REGRESS
+
+日期：2026-12-12。用户要求把 `/data/projects/VirtualGenome/chromocon_d4e4b3a_20261212/Chromocon_D4E4B3A_Physics_Acceleration_Result.zip` 上传到 GitHub 临时分支。因现行 `.gitignore` 忽略 `*.zip`，使用 `git add -f`。副本在 `reports/production_integration/d4e4b3a_physics_acceleration_result/`。分支 `cursor/d4e4b3a-physics-acceleration-result-zip-b256`，提交 `d33af1c5f777a1dafc7c459028d6d35d5271d066`，只含该 zip。SHA256 `3f85eb83ca7ab4ddd99e71f501ea75f2f9a8f7a58e5bfa7a1035a8d962ab725d`。外部原路径未删。切回 `main` 后已确认仓库内副本仍在或已恢复。没有改 `.gitignore`，没有合并，没有改合同或生产代码，没有读 held-out XYZ。`P0_UNTESTED`。
+
+## H261. Chromocon_D4E4B3A 与 D4E4B2R3 临时分支已删除 / DO NOT REGRESS
+
+日期：2026-12-12。用户确认删除两个临时分支。已关闭草稿 PR #55（https://github.com/Lord-Valeska/chromocon/pull/55）与 #53（https://github.com/Lord-Valeska/chromocon/pull/53，均未合并）。已删除远端与本地分支 `cursor/d4e4b3a-physics-acceleration-result-zip-b256`（原提交 `d33af1c`）与 `cursor/d4e4b2r3-continuous-slp-result-zip-b256`（原提交 `3f57ba0`）。仓库内副本均未删。`Chromocon_D4E4B3A_Physics_Acceleration_Result.zip` 外部原路径未删，SHA256 `3f85eb83ca7ab4ddd99e71f501ea75f2f9a8f7a58e5bfa7a1035a8d962ab725d`。`Chromocon_D4E4B2R3_Continuous_SLP_Result.zip` 删除时发现外部原路径缺失，已从仓库副本恢复至 `/data/projects/VirtualGenome/chromocon_d4e4b2r3_20261211/`，SHA256 `145d5332e29e57282ce60ed0a599a5a1cbd664046ebe6bd045945743e8fe9096`。已回到 `main`。没有合并，没有改科学文件，没有读 held-out XYZ。`P0_UNTESTED`。
+
+## H262. Chromocon_D4E4B3B_Restoration_Batch_Result 临时下载包 / DO NOT REGRESS
+
+日期：2026-12-12。用户要求把 `/data/projects/VirtualGenome/chromocon_d4e4b3b_20261212/Chromocon_D4E4B3B_Restoration_Batch_Result.zip` 上传到 GitHub 临时分支。因现行 `.gitignore` 忽略 `*.zip`，使用 `git add -f`。副本在 `reports/production_integration/d4e4b3b_restoration_batch_result/`。分支 `cursor/d4e4b3b-restoration-batch-result-zip-b256`，提交 `9eecc67065ba4f2a3b5bf4110041814c822ef89f`，只含该 zip。SHA256 `d314ae100cf0fd053fb93a30620198605e24461c2227ec2ad48a3ccbb9ec69fb`。外部原路径未删。切回 `main` 后已确认仓库内副本仍在或已恢复。没有改 `.gitignore`，没有合并，没有改合同或生产代码，没有读 held-out XYZ。`P0_UNTESTED`。
+
+## H263. Chromocon_D4E4B3B_Restoration_Batch_Result 临时分支已删除 / DO NOT REGRESS
+
+日期：2026-12-12。用户确认删除。已关闭草稿 PR #56（https://github.com/Lord-Valeska/chromocon/pull/56，未合并）。已删除远端与本地分支 `cursor/d4e4b3b-restoration-batch-result-zip-b256`，原提交 `9eecc67`。仓库内副本 `reports/production_integration/d4e4b3b_restoration_batch_result/Chromocon_D4E4B3B_Restoration_Batch_Result.zip` 仍在；外部原路径未删。SHA256 `d314ae100cf0fd053fb93a30620198605e24461c2227ec2ad48a3ccbb9ec69fb`。已回到 `main`。没有合并，没有改科学文件，没有读 held-out XYZ。`P0_UNTESTED`。
+
+## H264. Chromocon_D4E4B3C_FULL_Only_R1_Result 临时下载包 / DO NOT REGRESS
+
+日期：2026-12-13。用户要求把 `/data/projects/VirtualGenome/chromocon_d4e4b3c_r1_20261212/Chromocon_D4E4B3C_FULL_Only_R1_Result.zip` 上传到 GitHub 临时分支。因现行 `.gitignore` 忽略 `*.zip`，使用 `git add -f`。副本在 `reports/production_integration/d4e4b3c_full_only_r1_result/`。分支 `cursor/d4e4b3c-full-only-r1-result-zip-b256`，提交 `3f01de8`，只含该 zip。SHA256 `b30907126cbc028ac4cd6edaf421a6488533355a26c8141911e41036b1bee943`。外部原路径未删。切回 `main` 后已确认仓库内副本仍在或已恢复。没有改 `.gitignore`，没有合并，没有改合同或生产代码，没有读 held-out XYZ。`P0_UNTESTED`。
+
+## H265. Chromocon_D4E4B3C_FULL_Only_R1_Result 临时分支已删除 / DO NOT REGRESS
+
+日期：2026-12-13。用户确认删除。已关闭草稿 PR #57（https://github.com/Lord-Valeska/chromocon/pull/57，未合并）。已删除远端与本地分支 `cursor/d4e4b3c-full-only-r1-result-zip-b256`，原提交 `3f01de8`。仓库内副本 `reports/production_integration/d4e4b3c_full_only_r1_result/Chromocon_D4E4B3C_FULL_Only_R1_Result.zip` 仍在；外部原路径未删。SHA256 `b30907126cbc028ac4cd6edaf421a6488533355a26c8141911e41036b1bee943`。已回到 `main`。没有合并，没有改科学文件，没有读 held-out XYZ。`P0_UNTESTED`。
+
+## H266. Chromocon_D5B_Fixed_Center_Direction_Result 临时下载包 / DO NOT REGRESS
+
+日期：2026-12-13。用户要求把 `/data/projects/VirtualGenome/chromocon_d5b_20261213/Chromocon_D5B_Fixed_Center_Direction_Result.zip` 上传到 GitHub 临时分支。因现行 `.gitignore` 忽略 `*.zip`，使用 `git add -f`。副本在 `reports/production_integration/d5b_fixed_center_direction_result/`。分支 `cursor/d5b-fixed-center-direction-result-zip-b256`，提交 `6fa70cc`，只含该 zip。SHA256 `8c22aeeb889bd672823e7b99996fef8a1760a837ef7a7574ec223be49a681fac`。外部原路径未删。切回 `main` 后已确认仓库内副本仍在或已恢复。没有改 `.gitignore`，没有合并，没有改合同或生产代码，没有读 held-out XYZ。`P0_UNTESTED`。
+
+## H267. Chromocon_D5B_Fixed_Center_Direction_Result 临时分支已删除 / DO NOT REGRESS
+
+日期：2026-12-13。用户确认删除。已关闭草稿 PR #58（https://github.com/Lord-Valeska/chromocon/pull/58，未合并）。已删除远端与本地分支 `cursor/d5b-fixed-center-direction-result-zip-b256`，原提交 `6fa70cc`。仓库内副本 `reports/production_integration/d5b_fixed_center_direction_result/Chromocon_D5B_Fixed_Center_Direction_Result.zip` 仍在；外部原路径未删。SHA256 `8c22aeeb889bd672823e7b99996fef8a1760a837ef7a7574ec223be49a681fac`。已回到 `main`。没有合并，没有改科学文件，没有读 held-out XYZ。`P0_UNTESTED`。
+
+## H268. DAPI Production Module Installation v1.0 / DO NOT REGRESS
+
+日期：2026-12-13。执行包在仓库外 `/data/projects/VirtualGenome/chromocon_dapi_prod_install_20261213`。上传包 SHA256 `8bb5f22fb8b26821eb902452823387564ebba743fbbca7e8ece0f47302f4496f`。`SHA256SUMS.txt` 通过。`install.py plan` 通过：388 pins，release CLOSED，em false。`install.py install` 使用 GPU 4，UUID `GPU-635560d8-6c86-a2d8-8b42-6d0a4396b1cb`。标记 `DAPI_PRODUCTION_INSTALL_BLOCKED`。结果包 `/data/projects/VirtualGenome/chromocon_dapi_prod_install_20261213/Chromocon_DAPI_Production_Module_Installation_v1_0_Result.zip`，SHA256 `63e7693feabeee425df6b5f009c74f084cdc9e6b1a4260cf4a9c266f72b6d971`。未执行旧的 DAPI Contract Finalization 包。没有清理，没有 commit 或 push。`P0_UNTESTED`。
+
+真实迁移两条都是 PASS：`fov007/cell003` 2 态 17 条，149.01 秒；`fov024/cell002` 1 态 9 条，72.641 秒。合计 26 条。发布发生在正式 import 验收之前。失败环节是 `INSTALLED_IMPORT_OR_VERIFY`：`installed_import.log` 为 `ModuleNotFoundError: No module named 'model.dapi.verify'`。`model/dapi/__init__.py` 只导出 `DAPIObservation` 与 `profile_discrepancy`。没有 `verify.py`。staging 目录已空并移除。没有 `receipt.json`。没有重跑。
+
+已发布且保留的路径：`model/dapi/`、`tests/dapi/`、`docs/contracts/Chromocon_Official_DAPI_Contract_v1.0.md`、`research/dapi/contract_v1_evidence/`。其中 `migration_validation/` 是发布瞬间的副本，含 preflight、device、两细胞 parity 与 staging tests，不含 `blocked.txt` 与 `installed_import.log`。HEAD 仍是 `ed2e6cde56d2db9234a409fbe3e6a2b6f09074e6`。历史证据目录未删。
+
+## H269. DAPI Production Installation Recovery / DO NOT REGRESS
+
+日期：2026-12-13。恢复包在仓库外 `/data/projects/VirtualGenome/chromocon_dapi_prod_recover_20261213`。上传包 SHA256 `58989000d82673c911ae1e3da917da2861dd4280455d03a968f937cc602274ed`。`SHA256SUMS.txt` 通过。`recover.py plan` 读到原结果 2 细胞、3 态、26 条 parity。包内 `prior_result.zip` SHA256 `63e7693feabeee425df6b5f009c74f084cdc9e6b1a4260cf4a9c266f72b6d971`，与 H268 阻断结果包相同。`recover.py recover` 标记 `DAPI_PRODUCTION_INSTALL_PASS 2 3 26`。结果包 `/data/projects/VirtualGenome/chromocon_dapi_prod_recover_20261213/Chromocon_DAPI_Production_Module_Installation_v1_0_Recovery_Result.zip`，SHA256 `5610deae516129bf4de413bbe9790d81cc979f0fee59a96a4659e27c252f880d`。没有新 GPU，没有重跑原安装器，没有 commit 或 push。`P0_UNTESTED`。
+
+生产变更只有 `model/dapi/verify.py` 与 `model/dapi/SHA256SUMS.txt`。其余 79 项已发布 pins 与包内记录一致。校验器输出 `DAPI_PRODUCTION_VERIFY_PASS`，module_files 25，upstream 7，contract 1，tests 1。正式 import 为 `DAPI_PRODUCTION_IMPORT_PASS`。已安装 CPU 测试 `DAPI_PRODUCTION_CPU_TESTS_PASS 5`。收据 `new_gpu_runs=0`。证据在 `research/dapi/contract_v1_evidence/install_recovery_v1/`。HEAD 仍是 `ed2e6cde56d2db9234a409fbe3e6a2b6f09074e6`。两个外部目录都保留。
+
+## H268. Chromocon_DAPI_Production_Module_Installation_v1_0_Result 临时下载包 / DO NOT REGRESS
+
+日期：2026-12-13。用户要求把 `/data/projects/VirtualGenome/chromocon_dapi_prod_install_20261213/Chromocon_DAPI_Production_Module_Installation_v1_0_Result.zip` 上传到 GitHub 临时分支。因现行 `.gitignore` 忽略 `*.zip`，使用 `git add -f`。副本在 `reports/production_integration/dapi_production_module_installation_v1_0_result/`。分支 `cursor/dapi-prod-module-install-v1-result-zip-b256`，提交 `8f45107`，只含该 zip。SHA256 `63e7693feabeee425df6b5f009c74f084cdc9e6b1a4260cf4a9c266f72b6d971`。外部原路径未删。切回 `main` 后已确认仓库内副本仍在或已恢复。没有改 `.gitignore`，没有合并，没有改合同或生产代码，没有读 held-out XYZ。`P0_UNTESTED`。
+
+## H269. Chromocon_DAPI_Production_Module_Installation_v1_0_Result 临时分支已删除 / DO NOT REGRESS
+
+日期：2026-12-13。用户确认删除。已关闭草稿 PR #59（https://github.com/Lord-Valeska/chromocon/pull/59，未合并）。已删除远端与本地分支 `cursor/dapi-prod-module-install-v1-result-zip-b256`，原提交 `8f45107`。仓库内副本 `reports/production_integration/dapi_production_module_installation_v1_0_result/Chromocon_DAPI_Production_Module_Installation_v1_0_Result.zip` 仍在；外部原路径未删。SHA256 `63e7693feabeee425df6b5f009c74f084cdc9e6b1a4260cf4a9c266f72b6d971`。已回到 `main`。没有合并，没有改科学文件，没有读 held-out XYZ。`P0_UNTESTED`。
+
+## H270. DAPI Production Cleanup v1.1 / DO NOT REGRESS
+
+日期：2026-12-13。清理包在仓库外 `/data/projects/VirtualGenome/chromocon_dapi_cleanup_v11_20261213`。上传包 SHA256 `8928948bdbb0897e1990cb05cfea3335e70c426f97fe51400c7192d6e9bcd4b5`。未执行 Cleanup v1.0。标记 `DAPI_PRODUCTION_CLEANUP_PARTIAL`。结果包 `/data/projects/VirtualGenome/chromocon_dapi_cleanup_v11_20261213/Chromocon_DAPI_Production_Cleanup_v1_1_Result.zip`，SHA256 `2086e0578e7ad789de6f4ecd8abbdd93e9461231aea4a70f12c7b7304a316ad9`。没有 GPU，没有改 `model/dapi`，没有 E/M，没有 commit 或 push。`P0_UNTESTED`。HEAD 仍是 `ed2e6cde56d2db9234a409fbe3e6a2b6f09074e6`。`DAPI_PRODUCTION_VERIFY_PASS`。`DAPI_PRODUCTION_CPU_TESTS_PASS 5`。
+
+`research/dapi` 的 `du -s -B1` 从 631664640 降到 510509056。缓存删除是 0 字节。6 个历史输出目录进入 `research/dapi/archive_v1/cleanup_v1_1_bundle/`：原逻辑 197603096，唯一内容 181720806，去重少存 15882290，`blobs.tar.gz` 79750846，SHA256 `eaab09c671c9a34016a056b6d6e6c9695b2ef1e6aaf297c396de305965a214d1`。9 个旧 engine 因 `d4e3c_engine_v1` 与未转交安装目录的运行时导入而整组 KEEP。两个安装外部目录 KEEP_PENDING_TRANSFER。Recovery Result ZIP 仍是 `/data/projects/VirtualGenome/chromocon_dapi_prod_recover_20261213/Chromocon_DAPI_Production_Module_Installation_v1_0_Recovery_Result.zip`，SHA256 `5610deae516129bf4de413bbe9790d81cc979f0fee59a96a4659e27c252f880d`。3C 与 D5B 外部目录本轮开始时已不存在。`d4d3`、`d4c`、两份 continuous validation、`d2a` 的 npz 与梯度 npz 未授权处理。
+
+## H270. Chromocon_DAPI_Production_Cleanup_v1_1_Result 临时下载包 / DO NOT REGRESS
+
+日期：2026-12-13。用户要求把 `/data/projects/VirtualGenome/chromocon_dapi_cleanup_v11_20261213/Chromocon_DAPI_Production_Cleanup_v1_1_Result.zip` 上传到 GitHub 临时分支。因现行 `.gitignore` 忽略 `*.zip`，使用 `git add -f`。副本在 `reports/production_integration/dapi_production_cleanup_v1_1_result/`。分支 `cursor/dapi-prod-cleanup-v11-result-zip-b256`，提交 `c88f510`，只含该 zip。SHA256 `2086e0578e7ad789de6f4ecd8abbdd93e9461231aea4a70f12c7b7304a316ad9`。外部原路径未删。切回 `main` 后已确认仓库内副本仍在或已恢复。没有改 `.gitignore`，没有合并，没有改合同或生产代码，没有读 held-out XYZ。`P0_UNTESTED`。
+
+## H271. Chromocon_DAPI_Production_Cleanup_v1_1_Result 临时分支已删除 / DO NOT REGRESS
+
+日期：2026-12-13。用户确认删除。已关闭草稿 PR #60（https://github.com/Lord-Valeska/chromocon/pull/60，未合并）。已删除远端与本地分支 `cursor/dapi-prod-cleanup-v11-result-zip-b256`，原提交 `c88f510`。仓库内副本 `reports/production_integration/dapi_production_cleanup_v1_1_result/Chromocon_DAPI_Production_Cleanup_v1_1_Result.zip` 仍在；外部原路径未删。SHA256 `2086e0578e7ad789de6f4ecd8abbdd93e9461231aea4a70f12c7b7304a316ad9`。已回到 `main`。没有合并，没有改科学文件，没有读 held-out XYZ。`P0_UNTESTED`。
+
+## H272. DAPI 最终归档 / DO NOT REGRESS
+
+日期：2026-12-13。用户批准把剩余已结束的 DAPI 研究目录和相互依赖的历史 engine 整体归档，并授权 commit 与 push。没有改 `model/dapi`、`tests/dapi`、DAPI Contract v1.0 或历史执行器里的 HEAD 检查。旧基准仍是 `ed2e6cde56d2db9234a409fbe3e6a2b6f09074e6`。没有 GPU，没有 E/M。`P0_UNTESTED`。
+
+最终归档 `research/dapi/archive_v1/cleanup_final_bundle/`，schema `DAPI_CLEANUP_FINAL_V1`，29 个目录，2618 个文件。逻辑字节 419487582，唯一内容 317856615，blob 1491。`blobs.tar.gz` SHA256 `a7e8e1adead251cc6f027e72c015b7779769b3257229a9699d62888a5cca5dde`。v1.1 归档 SHA256 仍是 `eaab09c671c9a34016a056b6d6e6c9695b2ef1e6aaf297c396de305965a214d1`。索引在 `research/dapi/archive_v1/INDEX.md`。两个 tar 留在服务器，不进入 Git。`contract_v1_evidence/install_recovery_v1/receipt.json` 仍是 `DAPI_PRODUCTION_INSTALL_PASS`，`prior_result.zip` SHA256 `63e7693feabeee425df6b5f009c74f084cdc9e6b1a4260cf4a9c266f72b6d971`。

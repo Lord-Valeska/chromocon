@@ -1,0 +1,116 @@
+{
+  "cell": "fov024/cell002",
+  "states": 1,
+  "checks": [
+    {
+      "state": "step0",
+      "order": 4,
+      "backend": "new_cpu_vs_old_cpu",
+      "raw": 0.0,
+      "image": 0.0,
+      "capture": 0.0,
+      "D": 0.0,
+      "gain": 0.0,
+      "offset": 0.0,
+      "grad": 0.0
+    },
+    {
+      "state": "step0",
+      "order": 8,
+      "backend": "new_cpu_vs_old_cpu",
+      "raw": 0.0,
+      "image": 0.0,
+      "capture": 0.0,
+      "D": 0.0,
+      "gain": 0.0,
+      "offset": 0.0,
+      "grad": 0.0
+    },
+    {
+      "state": "step0",
+      "order": 4,
+      "backend": "old_gpu_vs_old_cpu",
+      "raw": 5.518913471735356e-15,
+      "image": 5.2458629628415975e-15,
+      "capture": 1.1102230246251565e-16,
+      "D": 1.6653345369377348e-16,
+      "gain": 2.9103830456733704e-11,
+      "offset": 9.094947017729282e-13,
+      "grad": 9.546121235251152e-15
+    },
+    {
+      "state": "step0",
+      "order": 8,
+      "backend": "old_gpu_vs_old_cpu",
+      "raw": 5.485189384094544e-15,
+      "image": 5.204762417373089e-15,
+      "capture": 3.3306690738754696e-16,
+      "D": 1.1102230246251565e-16,
+      "gain": 1.4551915228366852e-11,
+      "offset": 9.094947017729282e-13,
+      "grad": 9.351090707317736e-15
+    },
+    {
+      "state": "step0",
+      "order": 4,
+      "backend": "new_gpu_vs_old_cpu",
+      "raw": 5.516428650693547e-15,
+      "image": 5.243644186476658e-15,
+      "capture": 0.0,
+      "D": 1.6653345369377348e-16,
+      "gain": 2.1827872842550278e-11,
+      "offset": 9.094947017729282e-13,
+      "grad": 9.497038487088547e-15
+    },
+    {
+      "state": "step0",
+      "order": 4,
+      "backend": "new_gpu_vs_old_gpu",
+      "raw": 5.653892317032189e-16,
+      "image": 3.035947514331088e-16,
+      "capture": 1.1102230246251565e-16,
+      "D": 0.0,
+      "gain": 7.275957614183426e-12,
+      "offset": 0.0,
+      "grad": 4.1410799345281643e-16
+    },
+    {
+      "state": "step0",
+      "order": 8,
+      "backend": "new_gpu_vs_old_cpu",
+      "raw": 5.48617200500825e-15,
+      "image": 5.204640230546283e-15,
+      "capture": 3.3306690738754696e-16,
+      "D": 1.1102230246251565e-16,
+      "gain": 1.4551915228366852e-11,
+      "offset": 9.094947017729282e-13,
+      "grad": 9.354796176635619e-15
+    },
+    {
+      "state": "step0",
+      "order": 8,
+      "backend": "new_gpu_vs_old_gpu",
+      "raw": 5.707449863019388e-16,
+      "image": 3.056708516893687e-16,
+      "capture": 0.0,
+      "D": 0.0,
+      "gain": 0.0,
+      "offset": 0.0,
+      "grad": 1.713255032061487e-16
+    },
+    {
+      "state": "step0_repeat",
+      "order": 8,
+      "backend": "new_gpu_checked_repeat",
+      "raw": 5.486570485196296e-15,
+      "image": 5.2055942218306806e-15,
+      "capture": 3.3306690738754696e-16,
+      "D": 1.1102230246251565e-16,
+      "gain": 1.4551915228366852e-11,
+      "offset": 9.094947017729282e-13,
+      "grad": 9.352631527061549e-15
+    }
+  ],
+  "seconds": 72.64090814162046,
+  "status": "PASS"
+}

@@ -1,0 +1,66 @@
+{
+  "source_zip_sha256": "b30907126cbc028ac4cd6edaf421a6488533355a26c8141911e41036b1bee943",
+  "scope": "all completed sweep checkpoints, fixed before scoring; common cohort sweeps 0\u20134; later available sweeps descriptive per-cell",
+  "files": {
+    "fov007_cell003_sweep_00.npz": "3f97f18b77401bb159402dcda22747e5d80c392172cf9f1450a26a204aa22f0c",
+    "fov007_cell003_sweep_01.npz": "e699158ff00a8ed6072b064e0d7f900faa387a887da4b84055e7c3f5656c98c7",
+    "fov007_cell003_sweep_02.npz": "db85bb0a60589cd707b323c28d8f2f2a9b3d2752383e1517dd389ac31c41b562",
+    "fov007_cell003_sweep_03.npz": "d7e934620dca79d6b417c1178a383c37f8b9bb151fe8372fdbef78a0385f6ce5",
+    "fov007_cell003_sweep_04.npz": "87991b5516976968e76577a81b119fdad1ee885719bb3d4a746fb809edee7f18",
+    "fov007_cell003_sweep_05.npz": "e4596e3067031b5c7425f46da09ead591341c05847970456a351e04cadb5acc9",
+    "fov007_cell003_sweep_06.npz": "ab51ce5b7ef280ea0754baa3dd02bd9d07dc15b44fe8e5c23f7b53e5111e5be4",
+    "fov007_cell003_sweep_07.npz": "1234eb77d62de8a064667b44471873dc47642e7ccdb285132efdd92b00a87e9b",
+    "fov018_cell009_sweep_00.npz": "1336e86cb8685507b77b24160bfd052ebf3d0d87e7b45e47f419c1c7eacfeb70",
+    "fov018_cell009_sweep_01.npz": "cdce2e2abac594b513cb3b00f32ecd8640bc0595fabc5ddd1c8970387aa89ba3",
+    "fov018_cell009_sweep_02.npz": "75abebae8ef63eee713b80fdf72afee722795324b2206d91e710de460eb90556",
+    "fov018_cell009_sweep_03.npz": "c60a8ad33e0bfcb83cde0ad5edd4988b766ee41a4475fb8401036836a30f5175",
+    "fov018_cell009_sweep_04.npz": "84fd019ef194b97118261e5ab4ad91862e0806c6ec920d9af9217474256cb5f0",
+    "fov018_cell009_sweep_05.npz": "b29185cb51276e7e1e8d1ff1fe05bf5c0f89c402a96806484afaa406abad1963",
+    "fov018_cell009_sweep_06.npz": "7afe15ea3d35c700fcd0b4958fdb2319c4a7b2607e3a84d792f1b964ef77bb69",
+    "fov024_cell002_sweep_00.npz": "6d64aa28807f44cb96a7ae08f69ec31df2bafc0feb87a24b20fc61002d791366",
+    "fov024_cell002_sweep_01.npz": "3449bc5f1591388cbf7cb344604e25f2b519a71e785baf74da7921939b891060",
+    "fov024_cell002_sweep_02.npz": "7aa8df5a8d12b6dbfd901908e5fdecb52b590901e2dd42573a0dd60c655dca68",
+    "fov024_cell002_sweep_03.npz": "6db0ffa98a36c80c11d31a08ff411bd458d455d414a583e58e82ece3439a404e",
+    "fov024_cell002_sweep_04.npz": "85c0c8fe5b240fb80b9167637d24866466ee80337a3465ac85b9622955e82820"
+  },
+  "cells": {
+    "fov007/cell003": {
+      "transactions": 80,
+      "complete_sweeps": 7,
+      "checkpoint_hashes": {
+        "0": "3700e463328a869fdb6fe4fd5baf1edd3c031010158a151cde102704ece0a899",
+        "1": "857cd8a20f7362a04b133a6ca44bbc865920081feba5b6c80866c19e7b3edc7a",
+        "2": "e750d864d3a907bd4658a8823129b6e4acaa4be2de2d8da48c1bc12f963bff3c",
+        "3": "f13d73451aeebbea76a0a9380d34be8313996d56ffbb189b5a38f2736a73da9f",
+        "4": "3a2ebf3e7e0b7693e45b060ffe90489e830774b5c93327edb94d9fc59a02c23c",
+        "5": "d78bd016467d7cee3371f9c51b608ad9c0cc87c561956b05c9b18404d6c2a48a",
+        "6": "4ce929c1b595f3f4fd1e0e8e89c4308be3fd6931d28c6643917b0976947f7e9e",
+        "7": "934c036eece41a5a014456061b2c329cc2ef796cf396528499008a012a540d5e"
+      }
+    },
+    "fov018/cell009": {
+      "transactions": 74,
+      "complete_sweeps": 6,
+      "checkpoint_hashes": {
+        "0": "041d98648bcbe3c506a655e5ab65b2d4dac5bc5d1afca18880546f0633c5db52",
+        "1": "5ae50d0c66bcf13d8d2f147c6ffc2631e26ea8b639f45fd95003903982d6ed85",
+        "2": "613529a0e9a8732a5459be557e1503c0154f2a1233d25e0bb73ed69b78fd52ce",
+        "3": "b2bcfecff2c6cd91fe9d253b7686178f7a3cd58b592df319de34722f80121a91",
+        "4": "d177fef1347d5250f3db7a8578881cfe24853c7c505a8b6e917ca9ee445cc42e",
+        "5": "7eb534791b058590b531c0b2ecf1a8ead372e1b2f19e31645643df98e6896712",
+        "6": "8c2dad3e87700352d59a09ac9203cbfa39c9d8984aa805e62bcdf50c4296dabf"
+      }
+    },
+    "fov024/cell002": {
+      "transactions": 53,
+      "complete_sweeps": 4,
+      "checkpoint_hashes": {
+        "0": "626a6506e3f3843863872f07a9d10a029d4738b6f44450c83f2e6d1d7f97e550",
+        "1": "6b875170b947d615485249834b9a66948fe19d9ed9f7fed40783c9fe074863ba",
+        "2": "1eb6056fbea367bfae74df31728ede6ed18de4db237d2e370b50f077f08e6430",
+        "3": "0aa9bae524208e5f68635fb567abac1d4f8f75de275814aa4cecf116ca854cb8",
+        "4": "61c5a3aea44a0f3bdce09ecbf725d5ba06c75cb7be81e268b2d232fc3099fe7f"
+      }
+    }
+  }
+}

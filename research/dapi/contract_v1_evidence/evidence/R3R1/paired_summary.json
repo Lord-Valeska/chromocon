@@ -1,0 +1,1100 @@
+{
+  "P0_UNTESTED": true,
+  "arms": {
+    "baseline": {
+      "autosome": {
+        "metrics": {
+          "fixed_euclidean_um": {
+            "cell_bootstrap_95": null,
+            "cell_mean": 1.4691547377372853,
+            "pooled": 1.462941611900925
+          },
+          "fixed_z_um": {
+            "cell_bootstrap_95": null,
+            "cell_mean": 1.4117373060908187,
+            "pooled": 1.4067684982494064
+          },
+          "nearest_euclidean_disagrees": {
+            "cell_bootstrap_95": null,
+            "cell_mean": 0.008771929824561403,
+            "pooled": 0.007462686567164179
+          },
+          "nearest_euclidean_tie": {
+            "cell_bootstrap_95": null,
+            "cell_mean": 0.0,
+            "pooled": 0.0
+          },
+          "nearest_euclidean_um": {
+            "cell_bootstrap_95": null,
+            "cell_mean": 1.445121876539097,
+            "pooled": 1.4424957449114215
+          },
+          "nearest_z_um": {
+            "cell_bootstrap_95": null,
+            "cell_mean": 1.387633078113704,
+            "pooled": 1.386261916239025
+          }
+        },
+        "n": 134,
+        "n_cells": 3,
+        "per_cell": {
+          "fov007/cell003": {
+            "fixed_euclidean_um": 1.3705902613889571,
+            "fixed_z_um": 1.3173079056373322,
+            "n": 65,
+            "nearest_euclidean_disagrees": 0.0,
+            "nearest_euclidean_tie": 0.0,
+            "nearest_euclidean_um": 1.3705902613889571,
+            "nearest_z_um": 1.3173079056373322
+          },
+          "fov018/cell009": {
+            "fixed_euclidean_um": 1.2079144521183456,
+            "fixed_z_um": 1.1426267973058362,
+            "n": 31,
+            "nearest_euclidean_disagrees": 0.0,
+            "nearest_euclidean_tie": 0.0,
+            "nearest_euclidean_um": 1.2079144521183456,
+            "nearest_z_um": 1.1426267973058362
+          },
+          "fov024/cell002": {
+            "fixed_euclidean_um": 1.8289594997045533,
+            "fixed_z_um": 1.7752772153292877,
+            "n": 38,
+            "nearest_euclidean_disagrees": 0.02631578947368421,
+            "nearest_euclidean_tie": 0.0,
+            "nearest_euclidean_um": 1.756860916109988,
+            "nearest_z_um": 1.702964531397944
+          }
+        }
+      },
+      "chrX": {
+        "metrics": {
+          "fixed_euclidean_um": {
+            "cell_bootstrap_95": null,
+            "cell_mean": 1.549178973570541,
+            "pooled": 1.6787605688938576
+          },
+          "fixed_z_um": {
+            "cell_bootstrap_95": null,
+            "cell_mean": 1.4964383693628287,
+            "pooled": 1.6343207610746961
+          }
+        },
+        "n": 5,
+        "n_cells": 3,
+        "per_cell": {
+          "fov007/cell003": {
+            "fixed_euclidean_um": 1.5728954074680952,
+            "fixed_z_um": 1.535219333719011,
+            "n": 2
+          },
+          "fov018/cell009": {
+            "fixed_euclidean_um": 0.9012709969539581,
+            "fixed_z_um": 0.8070264108034905,
+            "n": 1
+          },
+          "fov024/cell002": {
+            "fixed_euclidean_um": 2.17337051628957,
+            "fixed_z_um": 2.1470693635659845,
+            "n": 2
+          }
+        }
+      },
+      "chrY": {
+        "metrics": {
+          "fixed_euclidean_um": {
+            "cell_bootstrap_95": null,
+            "cell_mean": null,
+            "pooled": null
+          },
+          "fixed_z_um": {
+            "cell_bootstrap_95": null,
+            "cell_mean": null,
+            "pooled": null
+          }
+        },
+        "n": 0,
+        "n_cells": 0,
+        "per_cell": {}
+      }
+    },
+    "contrast": {
+      "autosome": {
+        "metrics": {
+          "fixed_euclidean_um": {
+            "cell_bootstrap_95": null,
+            "cell_mean": 1.4685926636418027,
+            "pooled": 1.4621417396083107
+          },
+          "fixed_z_um": {
+            "cell_bootstrap_95": null,
+            "cell_mean": 1.4112077218039003,
+            "pooled": 1.4060114281543352
+          },
+          "nearest_euclidean_disagrees": {
+            "cell_bootstrap_95": null,
+            "cell_mean": 0.008771929824561403,
+            "pooled": 0.007462686567164179
+          },
+          "nearest_euclidean_tie": {
+            "cell_bootstrap_95": null,
+            "cell_mean": 0.0,
+            "pooled": 0.0
+          },
+          "nearest_euclidean_um": {
+            "cell_bootstrap_95": null,
+            "cell_mean": 1.4446764535194079,
+            "pooled": 1.4417951130862734
+          },
+          "nearest_z_um": {
+            "cell_bootstrap_95": null,
+            "cell_mean": 1.3872167046308752,
+            "pooled": 1.385601159813105
+          }
+        },
+        "n": 134,
+        "n_cells": 3,
+        "per_cell": {
+          "fov007/cell003": {
+            "fixed_euclidean_um": 1.3691188010004642,
+            "fixed_z_um": 1.3159264360242866,
+            "n": 65,
+            "nearest_euclidean_disagrees": 0.0,
+            "nearest_euclidean_tie": 0.0,
+            "nearest_euclidean_um": 1.3691188010004642,
+            "nearest_z_um": 1.3159264360242866
+          },
+          "fov018/cell009": {
+            "fixed_euclidean_um": 1.2083968820949174,
+            "fixed_z_um": 1.1431660979456366,
+            "n": 31,
+            "nearest_euclidean_disagrees": 0.0,
+            "nearest_euclidean_tie": 0.0,
+            "nearest_euclidean_um": 1.2083968820949174,
+            "nearest_z_um": 1.1431660979456366
+          },
+          "fov024/cell002": {
+            "fixed_euclidean_um": 1.8282623078300262,
+            "fixed_z_um": 1.7745306314417775,
+            "n": 38,
+            "nearest_euclidean_disagrees": 0.02631578947368421,
+            "nearest_euclidean_tie": 0.0,
+            "nearest_euclidean_um": 1.756513677462842,
+            "nearest_z_um": 1.7025575799227026
+          }
+        }
+      },
+      "chrX": {
+        "metrics": {
+          "fixed_euclidean_um": {
+            "cell_bootstrap_95": null,
+            "cell_mean": 1.549178973570541,
+            "pooled": 1.6787605688938576
+          },
+          "fixed_z_um": {
+            "cell_bootstrap_95": null,
+            "cell_mean": 1.4964383693628287,
+            "pooled": 1.6343207610746961
+          }
+        },
+        "n": 5,
+        "n_cells": 3,
+        "per_cell": {
+          "fov007/cell003": {
+            "fixed_euclidean_um": 1.5728954074680952,
+            "fixed_z_um": 1.535219333719011,
+            "n": 2
+          },
+          "fov018/cell009": {
+            "fixed_euclidean_um": 0.9012709969539581,
+            "fixed_z_um": 0.8070264108034905,
+            "n": 1
+          },
+          "fov024/cell002": {
+            "fixed_euclidean_um": 2.17337051628957,
+            "fixed_z_um": 2.1470693635659845,
+            "n": 2
+          }
+        }
+      },
+      "chrY": {
+        "metrics": {
+          "fixed_euclidean_um": {
+            "cell_bootstrap_95": null,
+            "cell_mean": null,
+            "pooled": null
+          },
+          "fixed_z_um": {
+            "cell_bootstrap_95": null,
+            "cell_mean": null,
+            "pooled": null
+          }
+        },
+        "n": 0,
+        "n_cells": 0,
+        "per_cell": {}
+      }
+    },
+    "full": {
+      "autosome": {
+        "metrics": {
+          "fixed_euclidean_um": {
+            "cell_bootstrap_95": null,
+            "cell_mean": 1.4687647053990285,
+            "pooled": 1.4624392277124514
+          },
+          "fixed_z_um": {
+            "cell_bootstrap_95": null,
+            "cell_mean": 1.4113709720252194,
+            "pooled": 1.4063391213977603
+          },
+          "nearest_euclidean_disagrees": {
+            "cell_bootstrap_95": null,
+            "cell_mean": 0.008771929824561403,
+            "pooled": 0.007462686567164179
+          },
+          "nearest_euclidean_tie": {
+            "cell_bootstrap_95": null,
+            "cell_mean": 0.0,
+            "pooled": 0.0
+          },
+          "nearest_euclidean_um": {
+            "cell_bootstrap_95": null,
+            "cell_mean": 1.444587645263697,
+            "pooled": 1.4418706840152289
+          },
+          "nearest_z_um": {
+            "cell_bootstrap_95": null,
+            "cell_mean": 1.3871187553776458,
+            "pooled": 1.3857066385781824
+          }
+        },
+        "n": 134,
+        "n_cells": 3,
+        "per_cell": {
+          "fov007/cell003": {
+            "fixed_euclidean_um": 1.3695666202996464,
+            "fixed_z_um": 1.3165225078569627,
+            "n": 65,
+            "nearest_euclidean_disagrees": 0.0,
+            "nearest_euclidean_tie": 0.0,
+            "nearest_euclidean_um": 1.3695666202996464,
+            "nearest_z_um": 1.3165225078569627
+          },
+          "fov018/cell009": {
+            "fixed_euclidean_um": 1.2072312357301749,
+            "fixed_z_um": 1.141850893673307,
+            "n": 31,
+            "nearest_euclidean_disagrees": 0.0,
+            "nearest_euclidean_tie": 0.0,
+            "nearest_euclidean_um": 1.2072312357301749,
+            "nearest_z_um": 1.141850893673307
+          },
+          "fov024/cell002": {
+            "fixed_euclidean_um": 1.8294962601672646,
+            "fixed_z_um": 1.7757395145453894,
+            "n": 38,
+            "nearest_euclidean_disagrees": 0.02631578947368421,
+            "nearest_euclidean_tie": 0.0,
+            "nearest_euclidean_um": 1.7569650797612695,
+            "nearest_z_um": 1.7029828646026683
+          }
+        }
+      },
+      "chrX": {
+        "metrics": {
+          "fixed_euclidean_um": {
+            "cell_bootstrap_95": null,
+            "cell_mean": 1.549178973570541,
+            "pooled": 1.6787605688938576
+          },
+          "fixed_z_um": {
+            "cell_bootstrap_95": null,
+            "cell_mean": 1.4964383693628287,
+            "pooled": 1.6343207610746961
+          }
+        },
+        "n": 5,
+        "n_cells": 3,
+        "per_cell": {
+          "fov007/cell003": {
+            "fixed_euclidean_um": 1.5728954074680952,
+            "fixed_z_um": 1.535219333719011,
+            "n": 2
+          },
+          "fov018/cell009": {
+            "fixed_euclidean_um": 0.9012709969539581,
+            "fixed_z_um": 0.8070264108034905,
+            "n": 1
+          },
+          "fov024/cell002": {
+            "fixed_euclidean_um": 2.17337051628957,
+            "fixed_z_um": 2.1470693635659845,
+            "n": 2
+          }
+        }
+      },
+      "chrY": {
+        "metrics": {
+          "fixed_euclidean_um": {
+            "cell_bootstrap_95": null,
+            "cell_mean": null,
+            "pooled": null
+          },
+          "fixed_z_um": {
+            "cell_bootstrap_95": null,
+            "cell_mean": null,
+            "pooled": null
+          }
+        },
+        "n": 0,
+        "n_cells": 0,
+        "per_cell": {}
+      }
+    },
+    "physics": {
+      "autosome": {
+        "metrics": {
+          "fixed_euclidean_um": {
+            "cell_bootstrap_95": null,
+            "cell_mean": 1.4694870644673899,
+            "pooled": 1.4629127289723516
+          },
+          "fixed_z_um": {
+            "cell_bootstrap_95": null,
+            "cell_mean": 1.4120925775401572,
+            "pooled": 1.4067753280561865
+          },
+          "nearest_euclidean_disagrees": {
+            "cell_bootstrap_95": null,
+            "cell_mean": 0.008771929824561403,
+            "pooled": 0.007462686567164179
+          },
+          "nearest_euclidean_tie": {
+            "cell_bootstrap_95": null,
+            "cell_mean": 0.0,
+            "pooled": 0.0
+          },
+          "nearest_euclidean_um": {
+            "cell_bootstrap_95": null,
+            "cell_mean": 1.445244927880385,
+            "pooled": 1.4422888217266907
+          },
+          "nearest_z_um": {
+            "cell_bootstrap_95": null,
+            "cell_mean": 1.3877751976658323,
+            "pooled": 1.3860874078645968
+          }
+        },
+        "n": 134,
+        "n_cells": 3,
+        "per_cell": {
+          "fov007/cell003": {
+            "fixed_euclidean_um": 1.3691688336176695,
+            "fixed_z_um": 1.3159815853915027,
+            "n": 65,
+            "nearest_euclidean_disagrees": 0.0,
+            "nearest_euclidean_tie": 0.0,
+            "nearest_euclidean_um": 1.3691688336176695,
+            "nearest_z_um": 1.3159815853915027
+          },
+          "fov018/cell009": {
+            "fixed_euclidean_um": 1.2083968820949174,
+            "fixed_z_um": 1.1431660979456366,
+            "n": 31,
+            "nearest_euclidean_disagrees": 0.0,
+            "nearest_euclidean_tie": 0.0,
+            "nearest_euclidean_um": 1.2083968820949174,
+            "nearest_z_um": 1.1431660979456366
+          },
+          "fov024/cell002": {
+            "fixed_euclidean_um": 1.830895477689583,
+            "fixed_z_um": 1.7771300492833317,
+            "n": 38,
+            "nearest_euclidean_disagrees": 0.02631578947368421,
+            "nearest_euclidean_tie": 0.0,
+            "nearest_euclidean_um": 1.7581690679285684,
+            "nearest_z_um": 1.7041779096603575
+          }
+        }
+      },
+      "chrX": {
+        "metrics": {
+          "fixed_euclidean_um": {
+            "cell_bootstrap_95": null,
+            "cell_mean": 1.549178973570541,
+            "pooled": 1.6787605688938576
+          },
+          "fixed_z_um": {
+            "cell_bootstrap_95": null,
+            "cell_mean": 1.4964383693628287,
+            "pooled": 1.6343207610746961
+          }
+        },
+        "n": 5,
+        "n_cells": 3,
+        "per_cell": {
+          "fov007/cell003": {
+            "fixed_euclidean_um": 1.5728954074680952,
+            "fixed_z_um": 1.535219333719011,
+            "n": 2
+          },
+          "fov018/cell009": {
+            "fixed_euclidean_um": 0.9012709969539581,
+            "fixed_z_um": 0.8070264108034905,
+            "n": 1
+          },
+          "fov024/cell002": {
+            "fixed_euclidean_um": 2.17337051628957,
+            "fixed_z_um": 2.1470693635659845,
+            "n": 2
+          }
+        }
+      },
+      "chrY": {
+        "metrics": {
+          "fixed_euclidean_um": {
+            "cell_bootstrap_95": null,
+            "cell_mean": null,
+            "pooled": null
+          },
+          "fixed_z_um": {
+            "cell_bootstrap_95": null,
+            "cell_mean": null,
+            "pooled": null
+          }
+        },
+        "n": 0,
+        "n_cells": 0,
+        "per_cell": {}
+      }
+    }
+  },
+  "complete": [
+    "fov024/cell002",
+    "fov007/cell003",
+    "fov018/cell009"
+  ],
+  "missing": [],
+  "paired": {
+    "contrast_vs_baseline": {
+      "autosome": {
+        "cell_mean": {
+          "cosine_mean": 0.0026135039226437445,
+          "delta_euclidean_um": -0.0005620740954827935,
+          "delta_z_um": -0.0005295842869183707,
+          "movement_um": 0.010525862482971646
+        },
+        "cells_z_improved": 2,
+        "n_cells": 3,
+        "paired_cell_bootstrap_95": {
+          "cosine_mean": null,
+          "delta_euclidean_um": null,
+          "delta_z_um": null,
+          "movement_um": null
+        },
+        "per_cell": {
+          "fov007/cell003": {
+            "cosine_mean": 0.10976004616034488,
+            "delta_euclidean_um": -0.0014714603884929203,
+            "delta_z_um": -0.0013814696130455616,
+            "movement_um": 0.008724124298673915,
+            "n": 65,
+            "n_cosine": 27
+          },
+          "fov018/cell009": {
+            "cosine_mean": -0.09526394020273463,
+            "delta_euclidean_um": 0.0004824299765714502,
+            "delta_z_um": 0.000539300639800358,
+            "movement_um": 0.010352344354031122,
+            "n": 31,
+            "n_cosine": 13
+          },
+          "fov024/cell002": {
+            "cosine_mean": -0.006655594189679016,
+            "delta_euclidean_um": -0.0006971918745269104,
+            "delta_z_um": -0.0007465838875099087,
+            "movement_um": 0.012501118796209902,
+            "n": 38,
+            "n_cosine": 19
+          }
+        }
+      },
+      "chrX": {
+        "cell_mean": {
+          "cosine_mean": null,
+          "delta_euclidean_um": 0.0,
+          "delta_z_um": 0.0,
+          "movement_um": 0.0
+        },
+        "cells_z_improved": 0,
+        "n_cells": 3,
+        "paired_cell_bootstrap_95": {
+          "cosine_mean": null,
+          "delta_euclidean_um": null,
+          "delta_z_um": null,
+          "movement_um": null
+        },
+        "per_cell": {
+          "fov007/cell003": {
+            "cosine_mean": null,
+            "delta_euclidean_um": 0.0,
+            "delta_z_um": 0.0,
+            "movement_um": 0.0,
+            "n": 2,
+            "n_cosine": 0
+          },
+          "fov018/cell009": {
+            "cosine_mean": null,
+            "delta_euclidean_um": 0.0,
+            "delta_z_um": 0.0,
+            "movement_um": 0.0,
+            "n": 1,
+            "n_cosine": 0
+          },
+          "fov024/cell002": {
+            "cosine_mean": null,
+            "delta_euclidean_um": 0.0,
+            "delta_z_um": 0.0,
+            "movement_um": 0.0,
+            "n": 2,
+            "n_cosine": 0
+          }
+        }
+      },
+      "chrY": {
+        "cell_mean": {
+          "cosine_mean": null,
+          "delta_euclidean_um": null,
+          "delta_z_um": null,
+          "movement_um": null
+        },
+        "cells_z_improved": 0,
+        "n_cells": 0,
+        "paired_cell_bootstrap_95": {
+          "cosine_mean": null,
+          "delta_euclidean_um": null,
+          "delta_z_um": null,
+          "movement_um": null
+        },
+        "per_cell": {}
+      }
+    },
+    "contrast_vs_full": {
+      "autosome": {
+        "cell_mean": {
+          "cosine_mean": -0.02092724440670701,
+          "delta_euclidean_um": -0.00017204175722599344,
+          "delta_z_um": -0.00016325022131912336,
+          "movement_um": 0.005257017316463292
+        },
+        "cells_z_improved": 2,
+        "n_cells": 3,
+        "paired_cell_bootstrap_95": {
+          "cosine_mean": null,
+          "delta_euclidean_um": null,
+          "delta_z_um": null,
+          "movement_um": null
+        },
+        "per_cell": {
+          "fov007/cell003": {
+            "cosine_mean": 0.1835836503749232,
+            "delta_euclidean_um": -0.0004478192991822061,
+            "delta_z_um": -0.0005960718326758809,
+            "movement_um": 0.0031411455851941754,
+            "n": 65,
+            "n_cosine": 22
+          },
+          "fov018/cell009": {
+            "cosine_mean": -0.164475836095706,
+            "delta_euclidean_um": 0.0011656463647424428,
+            "delta_z_um": 0.0013152042723296538,
+            "movement_um": 0.008125118109797656,
+            "n": 31,
+            "n_cosine": 16
+          },
+          "fov024/cell002": {
+            "cosine_mean": -0.0818895474993382,
+            "delta_euclidean_um": -0.0012339523372382171,
+            "delta_z_um": -0.001208883103611143,
+            "movement_um": 0.004504788254398046,
+            "n": 38,
+            "n_cosine": 17
+          }
+        }
+      },
+      "chrX": {
+        "cell_mean": {
+          "cosine_mean": null,
+          "delta_euclidean_um": 0.0,
+          "delta_z_um": 0.0,
+          "movement_um": 0.0
+        },
+        "cells_z_improved": 0,
+        "n_cells": 3,
+        "paired_cell_bootstrap_95": {
+          "cosine_mean": null,
+          "delta_euclidean_um": null,
+          "delta_z_um": null,
+          "movement_um": null
+        },
+        "per_cell": {
+          "fov007/cell003": {
+            "cosine_mean": null,
+            "delta_euclidean_um": 0.0,
+            "delta_z_um": 0.0,
+            "movement_um": 0.0,
+            "n": 2,
+            "n_cosine": 0
+          },
+          "fov018/cell009": {
+            "cosine_mean": null,
+            "delta_euclidean_um": 0.0,
+            "delta_z_um": 0.0,
+            "movement_um": 0.0,
+            "n": 1,
+            "n_cosine": 0
+          },
+          "fov024/cell002": {
+            "cosine_mean": null,
+            "delta_euclidean_um": 0.0,
+            "delta_z_um": 0.0,
+            "movement_um": 0.0,
+            "n": 2,
+            "n_cosine": 0
+          }
+        }
+      },
+      "chrY": {
+        "cell_mean": {
+          "cosine_mean": null,
+          "delta_euclidean_um": null,
+          "delta_z_um": null,
+          "movement_um": null
+        },
+        "cells_z_improved": 0,
+        "n_cells": 0,
+        "paired_cell_bootstrap_95": {
+          "cosine_mean": null,
+          "delta_euclidean_um": null,
+          "delta_z_um": null,
+          "movement_um": null
+        },
+        "per_cell": {}
+      }
+    },
+    "contrast_vs_physics": {
+      "autosome": {
+        "cell_mean": {
+          "cosine_mean": 0.027656634013332338,
+          "delta_euclidean_um": -0.0008944008255872722,
+          "delta_z_um": -0.0008848557362565584,
+          "movement_um": 0.0034935265811633855
+        },
+        "cells_z_improved": 2,
+        "n_cells": 3,
+        "paired_cell_bootstrap_95": {
+          "cosine_mean": null,
+          "delta_euclidean_um": null,
+          "delta_z_um": null,
+          "movement_um": null
+        },
+        "per_cell": {
+          "fov007/cell003": {
+            "cosine_mean": -0.054247326169775574,
+            "delta_euclidean_um": -5.003261720507835e-05,
+            "delta_z_um": -5.5149367216140894e-05,
+            "movement_um": 0.00025132379419742226,
+            "n": 65,
+            "n_cosine": 14
+          },
+          "fov018/cell009": {
+            "cosine_mean": null,
+            "delta_euclidean_um": 0.0,
+            "delta_z_um": 0.0,
+            "movement_um": 0.0,
+            "n": 31,
+            "n_cosine": 0
+          },
+          "fov024/cell002": {
+            "cosine_mean": 0.10956059419644025,
+            "delta_euclidean_um": -0.002633169859556738,
+            "delta_z_um": -0.0025994178415535345,
+            "movement_um": 0.010229255949292734,
+            "n": 38,
+            "n_cosine": 19
+          }
+        }
+      },
+      "chrX": {
+        "cell_mean": {
+          "cosine_mean": null,
+          "delta_euclidean_um": 0.0,
+          "delta_z_um": 0.0,
+          "movement_um": 0.0
+        },
+        "cells_z_improved": 0,
+        "n_cells": 3,
+        "paired_cell_bootstrap_95": {
+          "cosine_mean": null,
+          "delta_euclidean_um": null,
+          "delta_z_um": null,
+          "movement_um": null
+        },
+        "per_cell": {
+          "fov007/cell003": {
+            "cosine_mean": null,
+            "delta_euclidean_um": 0.0,
+            "delta_z_um": 0.0,
+            "movement_um": 0.0,
+            "n": 2,
+            "n_cosine": 0
+          },
+          "fov018/cell009": {
+            "cosine_mean": null,
+            "delta_euclidean_um": 0.0,
+            "delta_z_um": 0.0,
+            "movement_um": 0.0,
+            "n": 1,
+            "n_cosine": 0
+          },
+          "fov024/cell002": {
+            "cosine_mean": null,
+            "delta_euclidean_um": 0.0,
+            "delta_z_um": 0.0,
+            "movement_um": 0.0,
+            "n": 2,
+            "n_cosine": 0
+          }
+        }
+      },
+      "chrY": {
+        "cell_mean": {
+          "cosine_mean": null,
+          "delta_euclidean_um": null,
+          "delta_z_um": null,
+          "movement_um": null
+        },
+        "cells_z_improved": 0,
+        "n_cells": 0,
+        "paired_cell_bootstrap_95": {
+          "cosine_mean": null,
+          "delta_euclidean_um": null,
+          "delta_z_um": null,
+          "movement_um": null
+        },
+        "per_cell": {}
+      }
+    },
+    "full_vs_baseline": {
+      "autosome": {
+        "cell_mean": {
+          "cosine_mean": 0.0037988334430891038,
+          "delta_euclidean_um": -0.00039003233825680013,
+          "delta_z_um": -0.0003663340655992474,
+          "movement_um": 0.01031809920137493
+        },
+        "cells_z_improved": 2,
+        "n_cells": 3,
+        "paired_cell_bootstrap_95": {
+          "cosine_mean": null,
+          "delta_euclidean_um": null,
+          "delta_z_um": null,
+          "movement_um": null
+        },
+        "per_cell": {
+          "fov007/cell003": {
+            "cosine_mean": 0.07181245425582813,
+            "delta_euclidean_um": -0.0010236410893107143,
+            "delta_z_um": -0.0007853977803696805,
+            "movement_um": 0.008159656218353647,
+            "n": 65,
+            "n_cosine": 26
+          },
+          "fov018/cell009": {
+            "cosine_mean": 0.035525920899511655,
+            "delta_euclidean_um": -0.0006832163881709926,
+            "delta_z_um": -0.0007759036325292957,
+            "movement_um": 0.011672340934667378,
+            "n": 31,
+            "n_cosine": 15
+          },
+          "fov024/cell002": {
+            "cosine_mean": -0.09594187482607247,
+            "delta_euclidean_um": 0.0005367604627113066,
+            "delta_z_um": 0.0004622992161012342,
+            "movement_um": 0.011122300451103767,
+            "n": 38,
+            "n_cosine": 17
+          }
+        }
+      },
+      "chrX": {
+        "cell_mean": {
+          "cosine_mean": null,
+          "delta_euclidean_um": 0.0,
+          "delta_z_um": 0.0,
+          "movement_um": 0.0
+        },
+        "cells_z_improved": 0,
+        "n_cells": 3,
+        "paired_cell_bootstrap_95": {
+          "cosine_mean": null,
+          "delta_euclidean_um": null,
+          "delta_z_um": null,
+          "movement_um": null
+        },
+        "per_cell": {
+          "fov007/cell003": {
+            "cosine_mean": null,
+            "delta_euclidean_um": 0.0,
+            "delta_z_um": 0.0,
+            "movement_um": 0.0,
+            "n": 2,
+            "n_cosine": 0
+          },
+          "fov018/cell009": {
+            "cosine_mean": null,
+            "delta_euclidean_um": 0.0,
+            "delta_z_um": 0.0,
+            "movement_um": 0.0,
+            "n": 1,
+            "n_cosine": 0
+          },
+          "fov024/cell002": {
+            "cosine_mean": null,
+            "delta_euclidean_um": 0.0,
+            "delta_z_um": 0.0,
+            "movement_um": 0.0,
+            "n": 2,
+            "n_cosine": 0
+          }
+        }
+      },
+      "chrY": {
+        "cell_mean": {
+          "cosine_mean": null,
+          "delta_euclidean_um": null,
+          "delta_z_um": null,
+          "movement_um": null
+        },
+        "cells_z_improved": 0,
+        "n_cells": 0,
+        "paired_cell_bootstrap_95": {
+          "cosine_mean": null,
+          "delta_euclidean_um": null,
+          "delta_z_um": null,
+          "movement_um": null
+        },
+        "per_cell": {}
+      }
+    },
+    "full_vs_physics": {
+      "autosome": {
+        "cell_mean": {
+          "cosine_mean": 0.020605085789161648,
+          "delta_euclidean_um": -0.0007223590683612787,
+          "delta_z_um": -0.0007216055149374352,
+          "movement_um": 0.007173261217107752
+        },
+        "cells_z_improved": 2,
+        "n_cells": 3,
+        "paired_cell_bootstrap_95": {
+          "cosine_mean": null,
+          "delta_euclidean_um": null,
+          "delta_z_um": null,
+          "movement_um": null
+        },
+        "per_cell": {
+          "fov007/cell003": {
+            "cosine_mean": -0.1713343286500579,
+            "delta_euclidean_um": 0.0003977866819771277,
+            "delta_z_um": 0.0005409224654597401,
+            "movement_um": 0.0031319679528409783,
+            "n": 65,
+            "n_cosine": 22
+          },
+          "fov018/cell009": {
+            "cosine_mean": 0.1770575062102135,
+            "delta_euclidean_um": -0.0011656463647424428,
+            "delta_z_um": -0.0013152042723296538,
+            "movement_um": 0.008125118109797656,
+            "n": 31,
+            "n_cosine": 16
+          },
+          "fov024/cell002": {
+            "cosine_mean": 0.05609207980732936,
+            "delta_euclidean_um": -0.0013992175223185212,
+            "delta_z_um": -0.0013905347379423918,
+            "movement_um": 0.010262697588684623,
+            "n": 38,
+            "n_cosine": 19
+          }
+        }
+      },
+      "chrX": {
+        "cell_mean": {
+          "cosine_mean": null,
+          "delta_euclidean_um": 0.0,
+          "delta_z_um": 0.0,
+          "movement_um": 0.0
+        },
+        "cells_z_improved": 0,
+        "n_cells": 3,
+        "paired_cell_bootstrap_95": {
+          "cosine_mean": null,
+          "delta_euclidean_um": null,
+          "delta_z_um": null,
+          "movement_um": null
+        },
+        "per_cell": {
+          "fov007/cell003": {
+            "cosine_mean": null,
+            "delta_euclidean_um": 0.0,
+            "delta_z_um": 0.0,
+            "movement_um": 0.0,
+            "n": 2,
+            "n_cosine": 0
+          },
+          "fov018/cell009": {
+            "cosine_mean": null,
+            "delta_euclidean_um": 0.0,
+            "delta_z_um": 0.0,
+            "movement_um": 0.0,
+            "n": 1,
+            "n_cosine": 0
+          },
+          "fov024/cell002": {
+            "cosine_mean": null,
+            "delta_euclidean_um": 0.0,
+            "delta_z_um": 0.0,
+            "movement_um": 0.0,
+            "n": 2,
+            "n_cosine": 0
+          }
+        }
+      },
+      "chrY": {
+        "cell_mean": {
+          "cosine_mean": null,
+          "delta_euclidean_um": null,
+          "delta_z_um": null,
+          "movement_um": null
+        },
+        "cells_z_improved": 0,
+        "n_cells": 0,
+        "paired_cell_bootstrap_95": {
+          "cosine_mean": null,
+          "delta_euclidean_um": null,
+          "delta_z_um": null,
+          "movement_um": null
+        },
+        "per_cell": {}
+      }
+    },
+    "physics_vs_baseline": {
+      "autosome": {
+        "cell_mean": {
+          "cosine_mean": -0.05302878270090561,
+          "delta_euclidean_um": 0.0003323267301044786,
+          "delta_z_um": 0.0003552714493381878,
+          "movement_um": 0.008969906088318373
+        },
+        "cells_z_improved": 1,
+        "n_cells": 3,
+        "paired_cell_bootstrap_95": {
+          "cosine_mean": null,
+          "delta_euclidean_um": null,
+          "delta_z_um": null,
+          "movement_um": null
+        },
+        "per_cell": {
+          "fov007/cell003": {
+            "cosine_mean": 0.10411868704360953,
+            "delta_euclidean_um": -0.001421427771287842,
+            "delta_z_um": -0.0013263202458294206,
+            "movement_um": 0.00876889087667835,
+            "n": 65,
+            "n_cosine": 27
+          },
+          "fov018/cell009": {
+            "cosine_mean": -0.09526394020273463,
+            "delta_euclidean_um": 0.0004824299765714502,
+            "delta_z_um": 0.000539300639800358,
+            "movement_um": 0.010352344354031122,
+            "n": 31,
+            "n_cosine": 13
+          },
+          "fov024/cell002": {
+            "cosine_mean": -0.16794109494359172,
+            "delta_euclidean_um": 0.0019359779850298276,
+            "delta_z_um": 0.001852833954043626,
+            "movement_um": 0.0077884830342456485,
+            "n": 38,
+            "n_cosine": 13
+          }
+        }
+      },
+      "chrX": {
+        "cell_mean": {
+          "cosine_mean": null,
+          "delta_euclidean_um": 0.0,
+          "delta_z_um": 0.0,
+          "movement_um": 0.0
+        },
+        "cells_z_improved": 0,
+        "n_cells": 3,
+        "paired_cell_bootstrap_95": {
+          "cosine_mean": null,
+          "delta_euclidean_um": null,
+          "delta_z_um": null,
+          "movement_um": null
+        },
+        "per_cell": {
+          "fov007/cell003": {
+            "cosine_mean": null,
+            "delta_euclidean_um": 0.0,
+            "delta_z_um": 0.0,
+            "movement_um": 0.0,
+            "n": 2,
+            "n_cosine": 0
+          },
+          "fov018/cell009": {
+            "cosine_mean": null,
+            "delta_euclidean_um": 0.0,
+            "delta_z_um": 0.0,
+            "movement_um": 0.0,
+            "n": 1,
+            "n_cosine": 0
+          },
+          "fov024/cell002": {
+            "cosine_mean": null,
+            "delta_euclidean_um": 0.0,
+            "delta_z_um": 0.0,
+            "movement_um": 0.0,
+            "n": 2,
+            "n_cosine": 0
+          }
+        }
+      },
+      "chrY": {
+        "cell_mean": {
+          "cosine_mean": null,
+          "delta_euclidean_um": null,
+          "delta_z_um": null,
+          "movement_um": null
+        },
+        "cells_z_improved": 0,
+        "n_cells": 0,
+        "paired_cell_bootstrap_95": {
+          "cosine_mean": null,
+          "delta_euclidean_um": null,
+          "delta_z_um": null,
+          "movement_um": null
+        },
+        "per_cell": {}
+      }
+    }
+  },
+  "validation_class": "ALL_DATA_QC_LABEL_CONDITIONED_DEVELOPMENT_VALIDATION"
+}

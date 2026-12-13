@@ -1,0 +1,14 @@
+{
+  "authorized_cells": [],
+  "deletion_authorized": false,
+  "destinations": [
+    "model/dapi",
+    "tests/dapi",
+    "research/dapi/contract_v1_evidence",
+    "docs/contracts/Chromocon_Official_DAPI_Contract_v1.0.md"
+  ],
+  "em": false,
+  "head": "ed2e6cde56d2db9234a409fbe3e6a2b6f09074e6",
+  "pins": 388,
+  "release": "CLOSED"
+}

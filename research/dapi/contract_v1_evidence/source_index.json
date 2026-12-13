@@ -1,0 +1,261 @@
+[
+  {
+    "path": "evidence/D1B/Chromocon_D1B_Imaging_Calibration_Result/final_report.md",
+    "source": "Chromocon_D1B_Imaging_Calibration_Result.zip",
+    "member": "Chromocon_D1B_Imaging_Calibration_Result/final_report.md",
+    "sha256": "fecdf4622f0482ac70d30784b9c33d7adeef17d64a7f81a684dc42a0ac05161e",
+    "verification": "EXTRACTED_HASH_ONLY"
+  },
+  {
+    "path": "evidence/D1B/Chromocon_D1B_Imaging_Calibration_Result/tables/b_model_summary.csv",
+    "source": "Chromocon_D1B_Imaging_Calibration_Result.zip",
+    "member": "Chromocon_D1B_Imaging_Calibration_Result/tables/b_model_summary.csv",
+    "sha256": "52f678efa1eec07a1b7641f6da46a1dac3d21410569a1da784d8ff141a958433",
+    "verification": "EXTRACTED_HASH_ONLY"
+  },
+  {
+    "path": "evidence/D2A/final_report.md",
+    "source": "Chromocon_D2A_Forward_Result.zip",
+    "member": "final_report.md",
+    "sha256": "3b6eca8f0c823e327715654fbe027ebca9400850499cfc5f4a00c5e44c43106f",
+    "verification": "MEMBER_MANIFEST_MATCH"
+  },
+  {
+    "path": "evidence/D2B/final_report.md",
+    "source": "Chromocon_D2B_Adjoint_Result.zip",
+    "member": "final_report.md",
+    "sha256": "fa9e93d9e3d2bb6f2447e641a91523716d822c1c0403b131f2429cd983c5635a",
+    "verification": "MEMBER_MANIFEST_MATCH"
+  },
+  {
+    "path": "evidence/D2C/Chromocon_D2C_Chromatin_Width_Research_Result/final_report.md",
+    "source": "Chromocon_D2C_Chromatin_Width_Research_Result.zip",
+    "member": "Chromocon_D2C_Chromatin_Width_Research_Result/final_report.md",
+    "sha256": "46f5d89a63c9c17c86856c10d23bac32d41d2c95a62a332be686183469860953",
+    "verification": "EXTRACTED_HASH_ONLY"
+  },
+  {
+    "path": "evidence/D2C/Chromocon_D2C_Chromatin_Width_Research_Result/candidate_widths.csv",
+    "source": "Chromocon_D2C_Chromatin_Width_Research_Result.zip",
+    "member": "Chromocon_D2C_Chromatin_Width_Research_Result/candidate_widths.csv",
+    "sha256": "98a50cd5ad68dc8e66a147070c4c41b56423490fbaf7f7bce0e755f31c05ff08",
+    "verification": "EXTRACTED_HASH_ONLY"
+  },
+  {
+    "path": "evidence/D3A/final_report.md",
+    "source": "Chromocon_D3A_Profiled_DAPI_Observation_Result.zip",
+    "member": "final_report.md",
+    "sha256": "64f678dd34ed016c2afaabb2da5cd6219b64ddd0dcab1f5cc3924fd7be2557e7",
+    "verification": "MEMBER_MANIFEST_MATCH"
+  },
+  {
+    "path": "evidence/D3A/scenario_metrics.csv",
+    "source": "Chromocon_D3A_Profiled_DAPI_Observation_Result.zip",
+    "member": "scenario_metrics.csv",
+    "sha256": "76f07a4f1ca99c021aa5c0c73aa424cbdb209ed65db086a81d0e8ad0f4c6fcaa",
+    "verification": "MEMBER_MANIFEST_MATCH"
+  },
+  {
+    "path": "evidence/D3B/final_report.md",
+    "source": "Chromocon_D3B_Axial_FIT_Tangent_Result.zip",
+    "member": "final_report.md",
+    "sha256": "668a7b497c268c5e8f7d9cac5676341d00040cc007df4515f52b0fbd06172077",
+    "verification": "MEMBER_MANIFEST_MATCH"
+  },
+  {
+    "path": "evidence/D3B/scenario_metrics.csv",
+    "source": "Chromocon_D3B_Axial_FIT_Tangent_Result.zip",
+    "member": "scenario_metrics.csv",
+    "sha256": "09adb28a4b8a8942a056c870f1e3d60e221849f6972929c53730d83990a90a3f",
+    "verification": "MEMBER_MANIFEST_MATCH"
+  },
+  {
+    "path": "evidence/D3B/projected_gradients_by_copy.csv",
+    "source": "Chromocon_D3B_Axial_FIT_Tangent_Result.zip",
+    "member": "projected_gradients_by_copy.csv",
+    "sha256": "9b1d8213041819bb1cd4f03202a8af9d8e20612bb5c50d150452506699452466",
+    "verification": "MEMBER_MANIFEST_MATCH"
+  },
+  {
+    "path": "evidence/E2/final_report.md",
+    "source": "Chromocon_D4E2_GPU_Integration_Result.zip",
+    "member": "final_report.md",
+    "sha256": "7f5bc526ca2346662a3e07be1530310cd8af633c01b5113243613aaf55245a91",
+    "verification": "MEMBER_MANIFEST_MATCH"
+  },
+  {
+    "path": "evidence/E2/installed_manifest.txt",
+    "source": "Chromocon_D4E2_GPU_Integration_Result.zip",
+    "member": "installed_manifest.txt",
+    "sha256": "291f9987ad7051231b32ca609634713d453cc7cf06c82b7bd20b633ae5d08075",
+    "verification": "MEMBER_MANIFEST_MATCH"
+  },
+  {
+    "path": "evidence/E3C/final_report.md",
+    "source": "Chromocon_D4E3C_Multiscale_Reconstruction_Result.zip",
+    "member": "final_report.md",
+    "sha256": "23b135455678bf6d08fe3b12faca2b65e1e737cb36abb1748d62ebbf48100348",
+    "verification": "MEMBER_MANIFEST_MATCH"
+  },
+  {
+    "path": "evidence/E3C/paired_summary.json",
+    "source": "Chromocon_D4E3C_Multiscale_Reconstruction_Result.zip",
+    "member": "paired_summary.json",
+    "sha256": "c04e64115ec6120fb96a4a1254e91a3551a8396f43480844647757d75f593488",
+    "verification": "MEMBER_MANIFEST_MATCH"
+  },
+  {
+    "path": "evidence/R3R1/final_report.md",
+    "source": "Chromocon_D4E4B2R3R1_Contrast_Recovery_Result.zip",
+    "member": "final_report.md",
+    "sha256": "6e375d948b9b433e6117ac0f71b00df75efb561268f2f21e4c8b98a36ebda9da",
+    "verification": "MEMBER_MANIFEST_MATCH"
+  },
+  {
+    "path": "evidence/R3R1/paired_summary.json",
+    "source": "Chromocon_D4E4B2R3R1_Contrast_Recovery_Result.zip",
+    "member": "paired_summary.json",
+    "sha256": "14304deede55c8cb642c06029cb1e112a4f2ee9ee1b7e1a19c4b9a3f97a22451",
+    "verification": "MEMBER_MANIFEST_MATCH"
+  },
+  {
+    "path": "evidence/3A/final_report.md",
+    "source": "Chromocon_D4E4B3A_Physics_Acceleration_Result.zip",
+    "member": "final_report.md",
+    "sha256": "cc60f35facb647b7bfda2f5653863d0b22777902c50a7a1c9d06b541a02d2c20",
+    "verification": "MEMBER_MANIFEST_MATCH"
+  },
+  {
+    "path": "evidence/3A/timing_summary.json",
+    "source": "Chromocon_D4E4B3A_Physics_Acceleration_Result.zip",
+    "member": "timing_summary.json",
+    "sha256": "b1777df9a2a0e1e69c90fac24b41084223990cfa22b753bdc5be1d94e5acc3b8",
+    "verification": "MEMBER_MANIFEST_MATCH"
+  },
+  {
+    "path": "evidence/3B/final_report.md",
+    "source": "Chromocon_D4E4B3B_Restoration_Batch_Result.zip",
+    "member": "final_report.md",
+    "sha256": "7aab24f18cd81299471f7a07be0497a71069c38729e62cf307093a55ca2ddbbb",
+    "verification": "MEMBER_MANIFEST_MATCH"
+  },
+  {
+    "path": "evidence/3B/paired_summary.json",
+    "source": "Chromocon_D4E4B3B_Restoration_Batch_Result.zip",
+    "member": "paired_summary.json",
+    "sha256": "25662d234e26068bc8610ac6d3f295226e9d250d2b3da0adbe1f81404a11f889",
+    "verification": "MEMBER_MANIFEST_MATCH"
+  },
+  {
+    "path": "evidence/3B/timing_summary.json",
+    "source": "Chromocon_D4E4B3B_Restoration_Batch_Result.zip",
+    "member": "timing_summary.json",
+    "sha256": "4d3a50b0253a511fadf61ad17face1aa99f7ca9c33ec0ff8660a6d219d163dd8",
+    "verification": "MEMBER_MANIFEST_MATCH"
+  },
+  {
+    "path": "evidence/3C_R1/final_report.md",
+    "source": "Chromocon_D4E4B3C_FULL_Only_R1_Result.zip",
+    "member": "final_report.md",
+    "sha256": "a30b19284d6973bd47083282e09383a29861be4042e64490f6479dd6dca024b9",
+    "verification": "MEMBER_MANIFEST_MATCH"
+  },
+  {
+    "path": "evidence/3C_R1/dispatch_results.json",
+    "source": "Chromocon_D4E4B3C_FULL_Only_R1_Result.zip",
+    "member": "dispatch_results.json",
+    "sha256": "5c9a4e90c0e4780df330c4fab6774311bdbf0455c5d0f058a95aece0d7dfd75f",
+    "verification": "MEMBER_MANIFEST_MATCH"
+  },
+  {
+    "path": "evidence/3C_R1/timing_summary.json",
+    "source": "Chromocon_D4E4B3C_FULL_Only_R1_Result.zip",
+    "member": "timing_summary.json",
+    "sha256": "17497fd4f06d670680426c8c9a5ce970b1f67135861e0abc6f6369d59394d289",
+    "verification": "MEMBER_MANIFEST_MATCH"
+  },
+  {
+    "path": "evidence/D5A/Chromocon_D5A_Identifiability_Research_Result/final_report.md",
+    "source": "Chromocon_D5A_Identifiability_Research_Result.zip",
+    "member": "Chromocon_D5A_Identifiability_Research_Result/final_report.md",
+    "sha256": "690e9bb673629cd4de3d7c829373a8e3c29c0c2cb222271588cbe3cbedd7686c",
+    "verification": "EXTRACTED_HASH_ONLY"
+  },
+  {
+    "path": "evidence/D5A2/Chromocon_D5A2_Spatial_Multiscale_Research_Result/final_report.md",
+    "source": "Chromocon_D5A2_Spatial_Multiscale_Research_Result.zip",
+    "member": "Chromocon_D5A2_Spatial_Multiscale_Research_Result/final_report.md",
+    "sha256": "698ef473f753d26b27aa31be6bbd8e80f0da6227418c5787374d022c87ceb330",
+    "verification": "EXTRACTED_HASH_ONLY"
+  },
+  {
+    "path": "evidence/D5B/final_report.md",
+    "source": "Chromocon_D5B_Fixed_Center_Direction_Result.zip",
+    "member": "final_report.md",
+    "sha256": "937b18817c1d9ae0aa8050b89cfc8b2ffb08f97df6927c56d173573bfb9b9f98",
+    "verification": "MEMBER_MANIFEST_MATCH"
+  },
+  {
+    "path": "evidence/D5B/copy_specific_summary.json",
+    "source": "Chromocon_D5B_Fixed_Center_Direction_Result.zip",
+    "member": "copy_specific_summary.json",
+    "sha256": "3a19020906203758b280e6d10fd41487c008150e23a4d610de944a262d909aac",
+    "verification": "MEMBER_MANIFEST_MATCH"
+  },
+  {
+    "path": "evidence/D5B/paired_summary.json",
+    "source": "Chromocon_D5B_Fixed_Center_Direction_Result.zip",
+    "member": "paired_summary.json",
+    "sha256": "fcc0b274b8d4e7454b7f1b132933fb6ecb2b994ff952dd8f66e6c33b06a81e24",
+    "verification": "MEMBER_MANIFEST_MATCH"
+  },
+  {
+    "path": "evidence/3C_local/checkpoint_metrics.csv",
+    "source": "local checkpoint diagnostic",
+    "member": "checkpoint_metrics.csv",
+    "sha256": "64cce40fe461a841d2932c933a08e2cd711341e534cc4dc4a6169649cdf27758",
+    "verification": "LOCAL_DERIVED_NOT_FORMAL_TERMINAL"
+  },
+  {
+    "path": "evidence/3C_local/summary.json",
+    "source": "local checkpoint diagnostic",
+    "member": "summary.json",
+    "sha256": "d3976b6e152ea38bb0b8f410fc8f742e734e8e32ce483f298d653608c803a1f7",
+    "verification": "LOCAL_DERIVED_NOT_FORMAL_TERMINAL"
+  },
+  {
+    "path": "evidence/3C_local/checkpoint_freeze.json",
+    "source": "local checkpoint diagnostic",
+    "member": "checkpoint_freeze.json",
+    "sha256": "b54defc13ffb8e2c2840e50f87f3831caf72efe6690d67184cff065decac89ab",
+    "verification": "LOCAL_DERIVED_NOT_FORMAL_TERMINAL"
+  },
+  {
+    "path": "evidence/research_archives/Chromocon_D5A2_Spatial_Multiscale_Research.zip",
+    "source": "Chromocon_D5A2_Spatial_Multiscale_Research.zip",
+    "member": "entire ZIP",
+    "sha256": "18ec7a68550a1721e442e18616d0f915a3f374589436d8d0968b6cb2dc98b1a7",
+    "verification": "ALL_DECLARED_MEMBER_HASHES_MATCH"
+  },
+  {
+    "path": "evidence/research_archives/Chromocon_D5A2_Spatial_Multiscale_Research_Result.zip",
+    "source": "Chromocon_D5A2_Spatial_Multiscale_Research_Result.zip",
+    "member": "entire ZIP",
+    "sha256": "1c044c0b644c92f4de13d0981299171cef25d60e695fa004f8510cfb31ca71ee",
+    "verification": "ALL_DECLARED_MEMBER_HASHES_MATCH"
+  },
+  {
+    "path": "evidence/research_archives/Chromocon_D5A_Identifiability_Research.zip",
+    "source": "Chromocon_D5A_Identifiability_Research.zip",
+    "member": "entire ZIP",
+    "sha256": "c1efe70437d76e691354f33ebefdfb572be96ec1d3157c6ed7651940ca31e1eb",
+    "verification": "ALL_DECLARED_MEMBER_HASHES_MATCH"
+  },
+  {
+    "path": "evidence/research_archives/Chromocon_D5A_Identifiability_Research_Result.zip",
+    "source": "Chromocon_D5A_Identifiability_Research_Result.zip",
+    "member": "entire ZIP",
+    "sha256": "c0cc916e089d0b3da50f7d9688957f09172f43b5cfc52e00c0adb4c4e851d88d",
+    "verification": "ALL_DECLARED_MEMBER_HASHES_MATCH"
+  }
+]

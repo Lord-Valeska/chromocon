@@ -1,0 +1,283 @@
+{
+  "rows": [
+    {
+      "cell": "fov024/cell002",
+      "variant": "batch4",
+      "accepted": 63,
+      "accepted_copies": 39,
+      "drop_per_second": 2.9602558623349457e-05,
+      "levels": [
+        "0",
+        "1",
+        "2"
+      ],
+      "local_feasible": 63,
+      "max_move": 0.10427573527471477,
+      "multi_reference_pass": true,
+      "multi_transactions": 20,
+      "objective_drop": 0.10285040850050198,
+      "objective_end": 3.3515904660222766,
+      "objective_start": 3.4544408745227786,
+      "optimization_seconds": 3474.3756379010156,
+      "rms_control_move": 0.04277946965198686,
+      "seconds": 3673.6139246379025,
+      "slots": 94,
+      "transactions": 24,
+      "visited": [
+        46,
+        46
+      ]
+    },
+    {
+      "cell": "fov024/cell002",
+      "variant": "legacy",
+      "accepted": 54,
+      "accepted_copies": 34,
+      "drop_per_second": 1.298141401753309e-05,
+      "levels": [
+        "0",
+        "1",
+        "2"
+      ],
+      "local_feasible": 54,
+      "max_move": 0.10255359729901678,
+      "multi_reference_pass": false,
+      "multi_transactions": 0,
+      "objective_drop": 0.06418547528588725,
+      "objective_end": 3.3902553992368913,
+      "objective_start": 3.4544408745227786,
+      "optimization_seconds": 4944.413235661108,
+      "rms_control_move": 0.028769902599731365,
+      "seconds": 5146.150846811011,
+      "slots": 94,
+      "transactions": 54,
+      "visited": [
+        46,
+        46
+      ]
+    },
+    {
+      "cell": "fov024/cell002",
+      "variant": "seq",
+      "accepted": 63,
+      "accepted_copies": 39,
+      "drop_per_second": 2.1928887442380924e-05,
+      "levels": [
+        "0",
+        "1",
+        "2"
+      ],
+      "local_feasible": 63,
+      "max_move": 0.1042757355864658,
+      "multi_reference_pass": false,
+      "multi_transactions": 0,
+      "objective_drop": 0.10566910751225134,
+      "objective_end": 3.3487717670105273,
+      "objective_start": 3.4544408745227786,
+      "optimization_seconds": 4818.71721900627,
+      "rms_control_move": 0.04419463970628379,
+      "seconds": 5021.767594459001,
+      "slots": 94,
+      "transactions": 63,
+      "visited": [
+        46,
+        46
+      ]
+    },
+    {
+      "cell": "fov007/cell003",
+      "variant": "batch4",
+      "accepted": 73,
+      "accepted_copies": 42,
+      "drop_per_second": 3.229908611761682e-05,
+      "levels": [
+        "0",
+        "1",
+        "2"
+      ],
+      "local_feasible": 73,
+      "max_move": 0.10523782590304688,
+      "multi_reference_pass": true,
+      "multi_transactions": 21,
+      "objective_drop": 0.08904295681471242,
+      "objective_end": 3.1548469465387377,
+      "objective_start": 3.24388990335345,
+      "optimization_seconds": 2756.8258894528262,
+      "rms_control_move": 0.044038981927233344,
+      "seconds": 2936.7545883990824,
+      "slots": 92,
+      "transactions": 23,
+      "visited": [
+        46,
+        46
+      ]
+    },
+    {
+      "cell": "fov007/cell003",
+      "variant": "legacy",
+      "accepted": 61,
+      "accepted_copies": 38,
+      "drop_per_second": 1.3566477578483503e-05,
+      "levels": [
+        "0",
+        "1",
+        "2"
+      ],
+      "local_feasible": 61,
+      "max_move": 0.08346656017432114,
+      "multi_reference_pass": false,
+      "multi_transactions": 0,
+      "objective_drop": 0.05544404101558209,
+      "objective_end": 3.188445862337868,
+      "objective_start": 3.24388990335345,
+      "optimization_seconds": 4086.8413112270646,
+      "rms_control_move": 0.030521676161069634,
+      "seconds": 4262.07554818131,
+      "slots": 92,
+      "transactions": 61,
+      "visited": [
+        46,
+        46
+      ]
+    },
+    {
+      "cell": "fov007/cell003",
+      "variant": "seq",
+      "accepted": 73,
+      "accepted_copies": 42,
+      "drop_per_second": 2.149215888218823e-05,
+      "levels": [
+        "0",
+        "1",
+        "2"
+      ],
+      "local_feasible": 73,
+      "max_move": 0.10523782590304688,
+      "multi_reference_pass": false,
+      "multi_transactions": 0,
+      "objective_drop": 0.089046742709594,
+      "objective_end": 3.154843160643856,
+      "objective_start": 3.24388990335345,
+      "optimization_seconds": 4143.220008641947,
+      "rms_control_move": 0.04403401247886015,
+      "seconds": 4321.133799823932,
+      "slots": 92,
+      "transactions": 73,
+      "visited": [
+        46,
+        46
+      ]
+    },
+    {
+      "cell": "fov018/cell009",
+      "variant": "batch4",
+      "accepted": 82,
+      "accepted_copies": 45,
+      "drop_per_second": 6.078667719869477e-05,
+      "levels": [
+        "0",
+        "1",
+        "2",
+        "final"
+      ],
+      "local_feasible": 82,
+      "max_move": 0.10735412733160239,
+      "multi_reference_pass": true,
+      "multi_transactions": 23,
+      "objective_drop": 0.1490803231001654,
+      "objective_end": 2.961653771793491,
+      "objective_start": 3.1107340948936564,
+      "optimization_seconds": 2452.5164060681127,
+      "rms_control_move": 0.060343289547153796,
+      "seconds": 2632.490539435763,
+      "slots": 92,
+      "transactions": 24,
+      "visited": [
+        46,
+        46
+      ]
+    },
+    {
+      "cell": "fov018/cell009",
+      "variant": "legacy",
+      "accepted": 69,
+      "accepted_copies": 38,
+      "drop_per_second": 2.049228138582018e-05,
+      "levels": [
+        "0",
+        "1",
+        "2"
+      ],
+      "local_feasible": 69,
+      "max_move": 0.10012047319051774,
+      "multi_reference_pass": false,
+      "multi_transactions": 0,
+      "objective_drop": 0.08330931384509865,
+      "objective_end": 3.0274247810485577,
+      "objective_start": 3.1107340948936564,
+      "optimization_seconds": 4065.3996632480994,
+      "rms_control_move": 0.03900259384406747,
+      "seconds": 4240.270582686178,
+      "slots": 92,
+      "transactions": 69,
+      "visited": [
+        46,
+        46
+      ]
+    },
+    {
+      "cell": "fov018/cell009",
+      "variant": "seq",
+      "accepted": 82,
+      "accepted_copies": 45,
+      "drop_per_second": 3.799321940064271e-05,
+      "levels": [
+        "0",
+        "1",
+        "2",
+        "final"
+      ],
+      "local_feasible": 82,
+      "max_move": 0.10735412733160239,
+      "multi_reference_pass": false,
+      "multi_transactions": 0,
+      "objective_drop": 0.14908100299734217,
+      "objective_end": 2.961653091896314,
+      "objective_start": 3.1107340948936564,
+      "optimization_seconds": 3923.8844548882917,
+      "rms_control_move": 0.0603291651048223,
+      "seconds": 4099.927201311104,
+      "slots": 92,
+      "transactions": 82,
+      "visited": [
+        46,
+        46
+      ]
+    }
+  ],
+  "per_cell_comparisons": {
+    "fov024/cell002": {
+      "seq_vs_legacy_local_feasible_delta": 9,
+      "seq_vs_legacy_accepted_delta": 9,
+      "batch_vs_seq_wall_ratio": 1.3869304074206021,
+      "batch_vs_seq_drop_per_second_ratio": 1.3499343594667732,
+      "seq_vs_legacy_drop_per_second_ratio": 1.6892526047442218
+    },
+    "fov007/cell003": {
+      "seq_vs_legacy_local_feasible_delta": 12,
+      "seq_vs_legacy_accepted_delta": 12,
+      "batch_vs_seq_wall_ratio": 1.502895059311958,
+      "batch_vs_seq_drop_per_second_ratio": 1.5028311625029398,
+      "seq_vs_legacy_drop_per_second_ratio": 1.5842106956543307
+    },
+    "fov018/cell009": {
+      "seq_vs_legacy_local_feasible_delta": 13,
+      "seq_vs_legacy_accepted_delta": 13,
+      "batch_vs_seq_wall_ratio": 1.5999421839461143,
+      "batch_vs_seq_drop_per_second_ratio": 1.5999348872674495,
+      "seq_vs_legacy_drop_per_second_ratio": 1.8540258493098998
+    }
+  },
+  "median_batch_vs_seq_wall_ratio": 1.502895059311958,
+  "notes": "optimization wall includes actual proposal threads, rejected subsets and first multi reference; elapsed includes initialization and terminal audit. Do not sum per-copy group seconds. No selection on held-out."
+}

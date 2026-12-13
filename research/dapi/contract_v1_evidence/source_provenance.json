@@ -1,0 +1,146 @@
+[
+  {
+    "archive": "Chromocon_D2A_Forward_Result.zip",
+    "member": "code/forward.py",
+    "sha256": "505771fa5ba36c5954f2e36dd11e19777e903c3ec3d9a6df4d1d29d02873b841",
+    "matching_historical_pins": [
+      "research/dapi/d2a/forward.py"
+    ]
+  },
+  {
+    "archive": "Chromocon_D2B_Adjoint_Result.zip",
+    "member": "code/d2b_operator.py",
+    "sha256": "e891933e17e11b4ad17c3e110cb68387473715176df4e4fd4e349c81eaeb37f2",
+    "matching_historical_pins": [
+      "research/dapi/d2b/d2b_operator.py"
+    ]
+  },
+  {
+    "archive": "Chromocon_D3B_Axial_FIT_Tangent_Result.zip",
+    "member": "kernel.py",
+    "sha256": "ba310ffb6d3417dfc20008789fa8270eefcdfe69f20ff2c506ed859fae5a402f",
+    "matching_historical_pins": [
+      "research/dapi/d3a/kernel.py",
+      "research/dapi/d3b/kernel.py",
+      "research/dapi/d4c_engine_v1/kernel.py",
+      "research/dapi/d4d3_engine_v1/kernel.py"
+    ]
+  },
+  {
+    "archive": "Chromocon_D3B_Axial_FIT_Tangent_Result.zip",
+    "member": "run_d3b.py",
+    "sha256": "40130c7f56b2e080d3abc0b5a21d2e02740edf708b44801ce4d2e6aa0020e358",
+    "matching_historical_pins": [
+      "research/dapi/d3b/run_d3b.py",
+      "research/dapi/d4c_engine_v1/run_d3b.py",
+      "research/dapi/d4d3_engine_v1/run_d3b.py"
+    ]
+  },
+  {
+    "archive": "Chromocon_D4D3_Joint_Multicell_Execution.zip",
+    "member": "optimizer.py",
+    "sha256": "dca891e07b72434211c738dbbb90b27c956581fd9fed9841e81b14574e6d18fc",
+    "matching_historical_pins": [
+      "research/dapi/d4d3_engine_v1/optimizer.py"
+    ]
+  },
+  {
+    "archive": "Chromocon_D3B_Axial_FIT_Tangent_Result.zip",
+    "member": "sandbox/smooth.cpp",
+    "sha256": "43d1582139d396f311be527898ea864dfc3bee67ba157be703ecc7d001b5a2bb",
+    "matching_historical_pins": [
+      "research/dapi/d2b/smooth.cpp",
+      "research/dapi/d3a/sandbox/smooth.cpp",
+      "research/dapi/d3b/sandbox/smooth.cpp",
+      "research/dapi/d4c_engine_v1/sandbox/smooth.cpp",
+      "research/dapi/d4d3_engine_v1/sandbox/smooth.cpp"
+    ]
+  },
+  {
+    "archive": "Chromocon_D3B_Axial_FIT_Tangent_Result.zip",
+    "member": "profile.py",
+    "sha256": "3fdd2a9a3a1bbe4ae09844fb64136d1810e2d26dc6dd15d05b1d45523f63cbb9",
+    "matching_historical_pins": [
+      "research/dapi/d3b/profile.py",
+      "research/dapi/d4c_engine_v1/profile.py",
+      "research/dapi/d4d3_engine_v1/profile.py"
+    ]
+  },
+  {
+    "archive": "Chromocon_D4E2_GPU_Integration_Result.zip",
+    "member": "package/gpu_dapi.py",
+    "sha256": "3d26c19c63fec0309bf54dda40d5144ed983301f11a70ecd0631024ea0a3bce4",
+    "matching_historical_pins": [
+      "research/dapi/d4e2_engine_v1/gpu_dapi.py"
+    ]
+  },
+  {
+    "archive": "Chromocon_D4E2_GPU_Integration_Result.zip",
+    "member": "package/mapping.py",
+    "sha256": "de62d714bdada933da8a5e716186d312dd1eed40da92cc4fc306a06a2c4855e2",
+    "matching_historical_pins": [
+      "research/dapi/d4e2_engine_v1/mapping.py"
+    ]
+  },
+  {
+    "archive": "Chromocon_D4E2_GPU_Integration_Result.zip",
+    "member": "package/stencil.cu",
+    "sha256": "5a7663f174d33d54262aa91bcb2c949574ec8d0a83823ef853fd4da3165120f7",
+    "matching_historical_pins": [
+      "research/dapi/d4e2_engine_v1/stencil.cu"
+    ]
+  },
+  {
+    "archive": "Chromocon_D4E2_GPU_Integration_Result.zip",
+    "member": "package/wire.py",
+    "sha256": "2fd081cf75df7f5ad15919772b16abe7cb50745bbb32942bad3ac38c517996a7",
+    "matching_historical_pins": [
+      "research/dapi/d4e2_engine_v1/wire.py",
+      "research/dapi/d4e3a_engine_v1/wire.py",
+      "research/dapi/d4e4b2r2_engine_v1/wire.py",
+      "research/dapi/d4e4b2r3r1_engine_v1/wire.py",
+      "research/dapi/d4e4b3a_engine_v1/wire.py"
+    ]
+  },
+  {
+    "archive": "Chromocon_D4E2_GPU_Integration_Result.zip",
+    "member": "package/resident_worker.py",
+    "sha256": "e689e9fc1018022a9ed5400a99f7bafec43f2e28f84297dd46cd43b34e447567",
+    "matching_historical_pins": [
+      "research/dapi/d4e2_engine_v1/resident_worker.py"
+    ]
+  },
+  {
+    "archive": "Chromocon_D4E2_GPU_Integration_Result.zip",
+    "member": "package/resident_adapter.py",
+    "sha256": "4ae3e7f3bedc070155c95f8b4c6e9992827597a36e3ad956df61457ac6cfb2fd",
+    "matching_historical_pins": [
+      "research/dapi/d4e2_engine_v1/resident_adapter.py"
+    ]
+  },
+  {
+    "archive": "Chromocon_D2A_Forward_Result.zip",
+    "member": "evidence/a_cell_integrity.csv",
+    "sha256": "ab5b15208496c445c740dfc0ac31bb67611ba39a4d1284bed06208966a2b04a9",
+    "matching_historical_pins": [
+      "research/dapi/d2a/evidence/a_cell_integrity.csv"
+    ]
+  },
+  {
+    "archive": "Chromocon_D2A_Forward_Result.zip",
+    "member": "evidence/b_transform_comparison.csv",
+    "sha256": "ee301830a5fa898364f996c53a3329aff2d0b565fc81a542f0549f08d64d106d",
+    "matching_historical_pins": [
+      "research/dapi/d2a/evidence/b_transform_comparison.csv"
+    ]
+  },
+  {
+    "archive": "Chromocon_D4D3_Joint_Multicell_Execution.zip",
+    "member": "image_identity.csv",
+    "sha256": "e8d6fbb2ffa0e73c1a0ab94542b1d319e4d493921523dace52e564c18b21e49d",
+    "matching_historical_pins": [
+      "research/dapi/d4c_engine_v1/image_identity.csv",
+      "research/dapi/d4d3_engine_v1/image_identity.csv"
+    ]
+  }
+]
