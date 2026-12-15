@@ -1,0 +1,43 @@
+ORIGINAL_C2A_SOURCE_PINS_PASS 2807
+EXECUTION_CN.md: OK
+MATHEMATICS_CN.md: OK
+README.md: OK
+arc.py: OK
+binding.py: OK
+census.py: OK
+family.py: OK
+local_tests.log: OK
+origins.json: OK
+pack.py: OK
+run.sh: OK
+summarize.py: OK
+test_census.py: OK
+/data/projects/VirtualGenome/chromocon_h3c3c2b_recovery_20261214/C2A_replay/H3C3C2A_Result.zip 253755 334cc6f63fc2e6cf5e50cabb49013ebe42112a1168ccfc4944494516a68dec43
+ORIGINAL_C2A_SOURCE_PINS_PASS 2807
+RECOVERED_CENSUS 216954082 e2458d5c6b95fcb2767cb8cdbb0730e051728b18c812b683daff9f7488a21aa2
+FROZEN_CENSUS_REPRODUCED e2458d5c6b95fcb2767cb8cdbb0730e051728b18c812b683daff9f7488a21aa2
+./EXECUTION_CN.md: OK
+./MATHEMATICS_CN.md: OK
+./README.md: OK
+./arc.py: OK
+./binding.py: OK
+./census.py: OK
+./directed.py: OK
+./family.py: OK
+./local_tests.log: OK
+./pack.py: OK
+./pilot.py: OK
+./protected.py: OK
+./reference/census_input_sources.json: OK
+./reference/feature_lock.json: OK
+./reference/grid_receipt.json: OK
+./reference/verdict.json: OK
+./run.sh: OK
+./score.py: OK
+./select_sites.py: OK
+./summarize.py: OK
+./test_census.py: OK
+./test_directed.py: OK
+./watchdog.py: OK
+/data/projects/VirtualGenome/chromocon_h3c3c2b_recovery_20261214/C2B/H3C3C2B_Result.zip 519525 ebc35ae7ef05cfc5fba31ebd86a89d6b87bb0d764e48f6bcfe58e8afc43faeb2
+RECOVERY_EXIT_CODE=0
