@@ -1,4 +1,4 @@
-# Chromocon — RESEARCH_STATE
+# Chromocon — Research status
 
 **Last updated:** 2026-12-16 | **Scope:** post-DAPI research handoff, not a new official scientific contract.
 
@@ -9,8 +9,8 @@
 - Repository: `Lord-Valeska/chromocon`; default branch `main`; verified remote main HEAD `95682e82ab669b35b3ce7dcbc0f92258bb8667b1` (DAPI official baseline publication). CCMP predecessor `ed2e6cde56d2db9234a409fbe3e6a2b6f09074e6`.
 - CCMP is frozen; DAPI observation model is locked but not validated as a reconstruction improvement. DAPI remains mandatory. H-stage research does not change either official release.
 - Latest experiment: **H4AJ Resume**, return commit `1d3f7ad620c325a314dd8e26d412eb10976c7b88` on the original `transfer/h4aj-20261215` branch. `H4AJ_PARTIAL`, `science_status=NOT_DEMONSTRATED`, `official_parity=PASS`, `production_adoption=false`, `P0_UNTESTED=true`, `oracle=false`, `development_validation=true`.
-- All 28 cells passed baseline preflight; previous 10-cell prefix recertified, remaining 18 processed, 87 transactions accepted and frozen before evaluation. Official autosomal held-out evaluation has 1,137 loci. H4AJ did not improve spatial reconstruction: Z-aware mean 1.7260433818 → 1.7263883958 μm (gain −0.0003450141 μm). Euclidean mean 1.7802481051 → 1.7805200206 μm.
-- **Next work:** independently audit H4AJ's frozen transactions, search coverage, population discrimination and feature lock; identify why effective changes at held-out loci were so rare. Do not treat H4AJ as adopted, re-run the already resolved P-cap incident, relax physical caps, or tune against held-out truth. No new algorithm or next numbered execution round is authorized by this handoff alone.
+- All 28 cells passed baseline preflight; previous 10-cell prefix recertified, remaining 18 processed, 87 changes committed and frozen before evaluation (133 candidates passed all gates). Official autosomal held-out evaluation has 1,137 loci. H4AJ did not improve spatial reconstruction: Z-aware mean 1.7260433818 → 1.7263883958 μm (gain −0.0003450141 μm). Euclidean mean 1.7802481051 → 1.7805200206 μm.
+- **Research decision (2026-12-16).** H3C3 already established widespread first-order mobility and certified finite displacements at the tested sites. The proposed repeat genome-wide H4B1 mobility census is withdrawn. See section 3.1 for the original results and section 5 for the H4AJ audit. The open problems are choosing the correct single-cell conformation from feasible alternatives and achieving broader search coverage. No new experiment is authorized.
 
 ## 2. Frozen foundations and non-negotiable requirements
 
@@ -42,13 +42,32 @@ Authoritative: `docs/contracts/Chromocon_Official_DAPI_Contract_v1.0.md`, `model
 | H2A observation audit (Dec 13) | `H2A_BLOCKED_HISTORY`; one official PGP1 mega hg38 mcool, 9 resolutions, 1 Mb symmetric-upper. | Keep population contact provenance; missing historical evidence is not a scientific negative. |
 | H3C2R2 | User approved Hi-C-guided feasible generation and matched unguided control, then population discrimination; CCMP geometry and nuclear constraints strictly inherited. | Candidate generation must stay in the frozen feasible domain. |
 | H3C2R2B/B2 (Dec 13–14) | `H3C2R2B_PILOT_PARTIAL`; baseline blocked, no matched cells and no R2C; B2 preflight passed but run stopped at collective import KeyError before 72 proposals. | Infrastructure blockers, not completed scientific experiments. |
-| H3C3C2B (Dec 14) | `INPUT_BLOCKED` / `FROZEN_CENSUS_MISSING`: census.csv and 52 shards had been cleaned; contract prohibited reconstruction. | Never delete a pinned dependency or rebuild it without authorization. |
+| H3C3A–C2A | Outer bounds followed by a numerical survey of 168,980 sites in 28 cells. | First-order mobility is widespread. |
+| H3C3C2B | An early attempt lacked the frozen census. The recovered result records `H3C3C2B_COMPLETE`, 66 certified endpoints at five sites. | The earlier input blocker was superseded. Preserve pinned dependencies. |
+| H3C3C2C | `H3C3C2C_PARTIAL`. Ten of twelve targets reached 1 μm. Two were baseline-blocked. | Finite, certified endpoints exist at all ten tested sites. |
+| H3C3D1–D2C | Candidate discrimination on the frozen C2C set. | No demonstrated reliable recovery of the oracle gains. |
 | H4A/H4AJ (Dec 15) | User chose coarse Hi-C genomic attribution followed by DAPI detail refinement and joint final transaction; comprehensive multiscale information mandatory. | Move away from contact-frequency-only search. H4AJ is one joint method, not independently optimizing and summing two unrelated endpoints. |
 | H4AJ first execution (Dec 15–16) | `H4AJ_BLOCKED`, first 10 cells completed, 52 candidates / 33 commits reported in prior handoff; stopped at fov016/cell008 baseline P cap. No compare, no held-out XYZ read at that point. | Preserve prefix states and original gates. |
 | H4AJ baseline diagnostic | Prior handoff: floating upper excess +3.33e−19, exact rational margin −3.76247e−19; no cap relaxation. | Use exact certificate at disputed boundary, not an increased tolerance. |
 | H4AJ Resume (latest) | `ALL_28_BASELINES_AND_10_PREFIX_PASS`, exact P tolerance=0, `PREFIX_10_RECERTIFIED_AND_POPULATION_RESTORED`; population replay errors <9e−16; `H4AJ_FROZEN 87`; final evaluation executed. | Numerical blocker resolved. Latest scientific outcome is not demonstrated, not an incomplete-cohort error. |
 
-H2/H3 rows above summarize historical chat evidence; intermediate H3/H4 contracts and all prior return packages were not exhaustively re-audited. The latest H4AJ status supersedes the earlier chat's pending-resume state. Do not infer unrecorded stage outcomes.
+### 3.1. H3C3 reachability and candidate discrimination
+
+The [archived results](https://github.com/Lord-Valeska/chromocon/tree/2a9a09323c014e14247ea2f403da80c048e38f2e/transfer) include 11 original result and return packages across ten task IDs. All ZIPs and their SHA-256 files were verified against the uploaded copies. Each ZIP has a sibling SHA-256 file. The C2A archive matches the feature lock and verdict recorded by C2B. It contains the census receipt and summaries. The full 216,954,082-byte census is not bundled.
+
+| Task and original result | Evidence | Interpretation |
+|---|---|---|
+| [H3C3A](./H3C3A/H3C3A_Result.zip) | Theoretical reachability bounds and proof conditions. | No real-cell test. |
+| [H3C3B](./H3C3B/H3C3B_Result.zip) | Outer bounds across 28 cells and 1,288 copies. No candidates generated. | Optimistic pointwise ceilings alone cannot establish attainability. |
+| [H3C3C1](./H3C3C1/H3C3C1_Result.zip) | Deformation families and synthetic tests. | Conditions for constructing moves. |
+| [H3C3C2A](./H3C3C2A/H3C3C2A_Result.zip) | Numerical tangent checks at 168,980 sites. Pass counts for gap/local, gap/global, window/local, window/global and global/global were 162,851, 165,380, 166,680, 168,980 and 168,980. | First-order feasibility under FIT and length equalities. Finite endpoints still require all physical checks. |
+| [H3C3C2B](./H3C3C2B/H3C3C2B_Result.zip) | 192 slots recorded. 66 endpoints certified at five sites. | The eight-cell oracle panel showed essentially zero gain. |
+| [H3C3C2C](./H3C3C2C/H3C3C2C_Result.zip) and [candidate restoration](./H3C3C2C/H3C3C2C_Restore_Return.zip) | 288 slots recorded. 178 certified endpoints, including 37 at 1 μm across ten sites. The other two sites had 48 baseline-blocked slots. The restoration receipt reports byte-identical recovery. | All ten tested targets had a certified 1 μm endpoint. Neither continuous deformation paths nor simultaneous genome-wide displacement were certified. |
+| [H3C3D1](./H3C3D1/H3C3D1_Return.zip) | 178 candidates and 12 baselines. Mean target Z-aware gain in μm was −0.1724 for real Hi-C, −0.0365 for DAPI, and −0.0240 for random selection. | Added value of Hi-C remained unproven. |
+| [H3C3D2A](./H3C3D2A/H3C3D2A_Result.zip) and [H3C3D2B](./H3C3D2B/H3C3D2B_Return.zip) | Theory and a diagnostic comparison of 72 correlated Hi-C scoring variants on 190 states, with ten active cells. | Exploratory evidence only. |
+| [H3C3D2C](./H3C3D2C/H3C3D2C_Return.zip) | 64 nulls. Near-cis conditional exact contrast gave a direction score of 0.655 on ten active sites but a target gain of −0.0528 μm over all twelve. All four primary comparisons were `NOT_DEMONSTRATED`. | A directional signal did not establish improved coordinates. |
+
+**Oracle scope.** C2C selected sites using locus identity without held-out XYZ. A retrospective oracle using the true positions improved ten targets, averaging +0.4341 μm across all twelve, including the two blocked targets. The whole-cell oracle averaged +0.01069 μm across the 12-cell autosomal panel and +0.02157 μm on its Q4 panel. These are development diagnostics on a frozen candidate set. They cannot be used for candidate selection, hyperparameter choices or a claim of predictive improvement.
 
 ## 4. Latest H4AJ result — direct archive evidence
 
@@ -71,19 +90,16 @@ ALL Euclidean: 1.780248 → 1.780520 μm. Tail counts above 3/4/5 μm remained 1
 
 `transport_status.json`: exit 0, status `H4AJ_PARTIAL`; main head and remote main unchanged at `95682e82...`; pre-existing local modification `.cursor/rules/handoff.mdc` preserved before/after with identical diff hash. `cleanup_receipt.json`: deleted 0, retained all historical/current science assets, `CLEANUP_PASS_NO_REDUNDANT_ASSETS`.
 
-## 5. Research continuation — recommended, not yet authorized as an execution package
+## 5. H4AJ audit and next research question
 
-Start with a read-only evidence audit, not a new search or hyperparameter sweep. Retrieve `H4AJ_Resume_Return.zip` and `H4AJ_Resume_Transfer.zip` from `transfer/H4AJ/` or from `transfer/` at pinned commit `b3973db2b72b0a0ba3abed15b7644d3197240ebd`. Selectively inspect `search_summary.json`, `feature_lock.json`, `cell_status.jsonl`, `seeds.jsonl`, `proposals.jsonl`, `transactions.jsonl`, `commits.jsonl`, `archive.json`, plus `MATHEMATICS_CN.md`, `EXECUTION_CN.md`, `directed.py`, `propose.py`, `reconstruct.py`, `compare.py` and tests. Use exact paths from ZIP index; avoid reading all NPZs and per-proposal logs initially.
+The read-only audit used the [frozen H4AJ packages](https://github.com/Lord-Valeska/chromocon/tree/68730203c917f64e56076e96cee69aefdd0e67c8/transfer/H4AJ). All 1,549 feature-lock hashes and 28 archive hashes matched. Reapplying the logged selection rule recovered all 87 committed winners. Of 28 cells, 26 finished their seed budgets and two reached the deadline. All 28 entered the frozen comparison.
 
-Questions to answer without choosing parameters using held-out XYZ:
+- **Search coverage.** Of 58,362 eligible block opportunities, 336 seeds were selected and 334 reached proposal generation. The 999 attempts yielded 133 certified endpoints and 87 commits. The union of direct target intervals by cell, chromosome and homolog spanned 2.259% of diploid autosomal sequence across attempted moves and 0.328% across commits. Spline effects can extend beyond these intervals.
+- **Rejections.** First recorded failures were coarse assignment (400), final block shape (144), nuclear history unresolved or violated (127), N/P/L or local arc (89), construction (81), final DAPI (16), length/FIT (5) and F or replay (4). The 144 shape failures had passed the coarse shape check. Of these, 140 completed three fine steps. The fine step locks centroids. The final shape check tests internal deformation separately.
+- **Observed effect.** The 15 covered autosomal loci refer to FIT gaps. Only one lay in a direct committed target interval and none of the 284 Q4 loci did. Eight autosomal loci moved by more than 1e−7 μm, six by at least 0.1 μm and one by at least 0.5 μm. The cell-balanced mean displacement limits the gain from the realized moves to 0.0019905 μm overall and 0.0007126 μm in Q4 by the reverse triangle inequality. These bounds apply only to the observed moves.
+- **Discrimination.** Both quadrature orders showed about 0.178% lower population assignment JS. DAPI discrepancy fell in all 28 cells. Neither result established spatial improvement. The H4AJ development targets remain gains of at least 0.1 μm overall and 0.5 μm on Q4, with Q1–Q3 gain at least −0.05 μm.
 
-1. Proposal opportunity: gap/arc coverage, candidate support and actual displacement relative to available degrees of freedom; distinguish lack of opportunities, failed proposals, and accepted but negligible moves.
-2. Constraint bottleneck: separate hard FIT, length, nucleus, N/P/L/F, and DAPI final-gate rejections; inspect numerical margins and reason codes without changing thresholds. Do not equate a binding cap with an unjustified cap.
-3. Multi-scale Hi-C signal: verify exactly how each structural feature enters candidate generation and discrimination, the scale and support of conditional block-level JS and population aggregation, and whether the objective is sensitive to meaningful genomic relocation rather than only tiny perturbations. Audit annotation provenance and confounds. Do not claim a feature is used merely because its file exists.
-4. Joint transaction: inspect coarse attribution versus DAPI refinement, objective changes, rollback/rejection logic and final transaction criteria; test the hypothesis that DAPI refinement undoes coarse relocation using proposal/transaction records (not held-out-guided tuning).
-5. Evaluation: independently reconcile frozen candidates, 87 accepted transactions and official 1,137-locus evaluation; quantify available search coverage and compare against predeclared gates. Held-out scores above are retrospective reporting only. No new tuning or candidate selection against these data.
-
-Deliver a closed scientific diagnosis and a proposed next design with mathematical definitions and validation protocol. User approves before a new implementation or scientifically substantive change. If an input is absent, report exact missing evidence and stop rather than improvising a replacement. Do not declare production-ready or launch E/M.
+**Proposed next discussion.** How can multiscale population Hi-C, cell-specific IGS and mandatory DAPI distinguish the correct spatial assignment among physically feasible alternatives? Assess discrimination separately from search coverage. Preserve a matched unguided control, all CCMP constraints and the freeze-before-evaluation rule. Never use held-out locations or XYZ to prioritize search. No repeat mobility census, new run, E/M or production adoption has been authorized. Obtain researcher approval before implementing a new scientific design.
 
 ## 6. Agent and hardware protocol
 
@@ -95,7 +111,7 @@ Deliver a closed scientific diagnosis and a proposed next design with mathematic
 
 Use branch **`transfer/research-state`** for all task packages, returned results, and updates to `transfer/research_status.md`. Give each task ID its own folder under `transfer/`. Keep the task packages, returns, and checksums together in that folder. Keep this status file directly under `transfer/`. This handoff branch starts from main at `95682e82ab669b35b3ce7dcbc0f92258bb8667b1` and copies the H4AJ files from `1d3f7ad620c325a314dd8e26d412eb10976c7b88`.
 
-All three H4AJ stages (initial run, baseline diagnostic, and resume) share [the H4AJ folder](./H4AJ/). Each ZIP has a matching `.sha256` file. The original branch name is historical. The archived files remain available at commit [`b3973db`](https://github.com/Lord-Valeska/chromocon/tree/b3973db2b72b0a0ba3abed15b7644d3197240ebd/transfer).
+Section 3.1 indexes the H3C3 results by task. All three H4AJ stages (initial run, baseline diagnostic, and resume) share [the H4AJ folder](./H4AJ/). Each ZIP has a matching `.sha256` file. The original branch name is historical. The archived files remain available at commit [`b3973db`](https://github.com/Lord-Valeska/chromocon/tree/b3973db2b72b0a0ba3abed15b7644d3197240ebd/transfer).
 
 | Package | SHA-256 verified during transfer |
 |---|---|
@@ -113,7 +129,7 @@ For future packages, use unique stage+version names (e.g. `transfer/<task_id>/<t
 - [Main frozen commit](https://github.com/Lord-Valeska/chromocon/commit/95682e82ab669b35b3ce7dcbc0f92258bb8667b1)
 - [DAPI contract at pinned main](https://github.com/Lord-Valeska/chromocon/blob/95682e82ab669b35b3ce7dcbc0f92258bb8667b1/docs/contracts/Chromocon_Official_DAPI_Contract_v1.0.md)
 - [Original H4AJ return commit (historical)](https://github.com/Lord-Valeska/chromocon/commit/1d3f7ad620c325a314dd8e26d412eb10976c7b88)
-- [Latest result archive](https://github.com/Lord-Valeska/chromocon/blob/b3973db2b72b0a0ba3abed15b7644d3197240ebd/transfer/H4AJ_Resume_Return.zip)
-- [Latest result SHA-256 sidecar](https://github.com/Lord-Valeska/chromocon/blob/b3973db2b72b0a0ba3abed15b7644d3197240ebd/transfer/H4AJ_Resume_Return.zip.sha256)
+- [Latest result archive](https://github.com/Lord-Valeska/chromocon/blob/68730203c917f64e56076e96cee69aefdd0e67c8/transfer/H4AJ/H4AJ_Resume_Return.zip)
+- [Latest result SHA-256 sidecar](https://github.com/Lord-Valeska/chromocon/blob/68730203c917f64e56076e96cee69aefdd0e67c8/transfer/H4AJ/H4AJ_Resume_Return.zip.sha256)
 
-This handoff combines targeted post-DAPI conversation/file retrieval, direct reading of main DAPI contract, GitHub ref/commit/diff inventory, and selective decompression of latest ZIP's text receipts and verdict. It does not claim a complete audit of every historical conversation, old archive, or all 1,561 latest ZIP members; no model re-run, fresh held-out evaluation, or change to scientific contracts was made. If state conflicts with a pinned official contract or actual immutable execution evidence, report the discrepancy; do not silently overwrite history. Update this document as new evidence arrives instead of relying on long chat history.
+This handoff combines the DAPI contract, historical records, H3C3 result packages and the H4AJ code and frozen output audit. It does not claim a complete audit of every historical conversation, old archive, or all 1,561 latest ZIP members; no model re-run, fresh held-out evaluation, or change to scientific contracts was made. If state conflicts with a pinned official contract or actual immutable execution evidence, report the discrepancy; do not silently overwrite history. Update this document as new evidence arrives instead of relying on long chat history.
