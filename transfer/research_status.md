@@ -19,8 +19,9 @@
 - **FIT ranking review (2026-12-17).** [H4B4B FIT distance ranking](./H4B4B/H4B4B_Review_CN.md), §5.6.1. Only 1 Mb trans passed the conditional association test. No demonstrated localization gain.
 - **Orientation review (2026-12-17).** [H4B4C four-point orientation](./H4B4C/H4B4C_Review_CN.md), §5.7.1. Execution accepted. Orientation was not demonstrated. The H4B4B distance result remains a separate question.
 - **Incremental ranking review (2026-12-17).** [H4B4D incremental trans ranking](./H4B4D/H4B4D_Review_CN.md), §5.8.1. Full pixel ranking fell below the two-endpoint background. The specific contribution of the opposite chromosome remains open.
-- **Latest review (2026-12-17).** [H4B4E partner specificity](./H4B4E/H4B4E_Review_CN.md), §5.9.1. General trans propensity ranked distances better than the true partner background. Specific partner identity added no demonstrated gain.
-- **Active task (2026-12-17).** [H4B4F locus-level trans propensity and spatial position](./H4B4F/H4B4F_Coding_Execution_v1.zip), §5.10. One read-only CPU run authorized. Freeze pairings before decoding FIT XYZ. No held-out XYZ, reconstruction, E/M or production changes.
+- **Partner review (2026-12-17).** [H4B4E partner specificity](./H4B4E/H4B4E_Review_CN.md), §5.9.1. General trans propensity ranked distances better than the true partner background. Specific partner identity added no demonstrated gain.
+- **Latest review (2026-12-17).** [H4B4F locus-level association](./H4B4F/H4B4F_Review_CN.md), §5.10.1. Higher general trans propensity tended to rank FIT loci closer to other chromosomes. Incremental information beyond Step0 remains open.
+- **Active task (2026-12-17).** [H4B4G direction of Step0 distance error](./H4B4G/H4B4G_Coding_Execution_v1.zip), §5.11. One CPU development evaluation authorized only after locking and reproducing predictions. No curve changes or production adoption.
 
 ## 2. Frozen foundations and non-negotiable requirements
 
@@ -280,9 +281,26 @@ The read-only audit used the [frozen H4AJ packages](https://github.com/Lord-Vale
 
 [Coding execution ZIP](./H4B4F/H4B4F_Coding_Execution_v1.zip) · [SHA-256](./H4B4F/H4B4F_Coding_Execution_v1.zip.sha256). Input transfer snapshot `6b5398046e57d174d86aa53d9679fe101d9ee7a2`. ZIP SHA-256 `d8c3f372fe35c72da38b89b83a5ab853365286b4643669c9a03b9f8b98ae1a7f`.
 
-- **Issued to Coding Agent, awaiting return.** Fetch the [H4B4D return](./H4B4D/H4B4D_Coding_Return_v1.zip) and checksum. Use its frozen log means, pinned FIT, fixed QC identities and locked nuclear masks. Require the same 2,717 non-overlapping within-copy segments as H4B4C before reading FIT coordinates. No raw Hi-C, held-out XYZ, DAPI intensity, gain tables or curves.
+- **Completed and reviewed in §5.10.1.** Fetch the [H4B4D return](./H4B4D/H4B4D_Coding_Return_v1.zip) and checksum. Use its frozen log means, pinned FIT, fixed QC identities and locked nuclear masks. Require the same 2,717 non-overlapping within-copy segments as H4B4C before reading FIT coordinates. No raw Hi-C, held-out XYZ, DAPI intensity, gain tables or curves.
 - Compare loci by mean Euclidean distance to other chromosomes' observed FIT representatives. Exchange odd and even autosomes between Hi-C and imaging references, excluding the target chromosome on both sides. Combine folds per comparison, then average within and across cells. Test field sign flips, chromosome-wise circular shifts, deletion stability, raw counts and balancing weight controls. Separately describe FIT reference centroid distance, nuclear radius and depth in the official signed field.
-- Local checks passed on the D input, C pairing digest, synthetic nuclear geometry, synthetic 6,528-row pipeline with simulated file readers, null replay and tamper rejection. Real Parquet and TIFF I/O tests are part of the server run. No real H4B4F result yet. Return only `H4B4F_Coding_Return_v1.zip` and its SHA-256 sidecar under `transfer/H4B4F/`. P0_UNTESTED=true.
+- Local checks passed on the D input, C pairing digest, synthetic nuclear geometry, synthetic 6,528-row pipeline with simulated file readers, null replay and tamper rejection. Real Parquet and TIFF I/O tests are part of the server run. See §5.10.1 for the return. Return only `H4B4F_Coding_Return_v1.zip` and its SHA-256 sidecar under `transfer/H4B4F/`. P0_UNTESTED=true.
+
+### 5.10.1 H4B4F independent acceptance · 2026-12-17
+
+[Coding return](./H4B4F/H4B4F_Coding_Return_v1.zip) · [SHA-256](./H4B4F/H4B4F_Coding_Return_v1.zip.sha256) · [Return commit 9f74e6a](https://github.com/Lord-Valeska/chromocon/commit/9f74e6a376c1c4b005044b8af689c540b05ba7f8) · [Independent review](./H4B4F/H4B4F_Review_CN.md). ZIP SHA-256 `6ebcfd375e80e492ae61b76542eb8c53d24c1f4fe000904825e2beba443118eb`.
+
+- **H4B4F_COMPLETE / POSITIVE_LOCUS_DISTANCE_ASSOCIATION.** Rebuilt pairings, predictions, scores, null distributions and deletions from frozen archives and derived arrays. Server receipt reports 5.19 s CPU, zero GPUs, unchanged checkout and no held-out XYZ or gain table access. Original server FIT coordinates and masks were not independently reread.
+- Of 2,717 non-overlapping within-copy pairs, 2,051 contributed nonzero scores. Cell-balanced S=+0.12846 with quantization bounds and +0.14209 at voxel centers. Concordance on resolved comparisons was 58.67% and 59.54% in the two folds. Field flips p=1/512 and chromosome rotations p=1/4096. S was positive in 27/28 cells, 9/9 fields and 16/22 target chromosomes. All single deletions retained positive S. Raw S=+0.09126, close-weight subset +0.12660 and weight-only +0.02569.
+- Mean distance and distance to the FIT reference centroid agreed on all 1,936 jointly resolved pairs. Mean distance and nuclear radius disagreed on only 7 of 1,927. These observations do not distinguish mechanisms. Do not sum them as independent evidence. Localization improvement remains untested. P0_UNTESTED=true.
+
+### 5.11 H4B4G direction of frozen Step0 distance error · approved 2026-12-17
+
+[Coding execution ZIP](./H4B4G/H4B4G_Coding_Execution_v1.zip) · [SHA-256](./H4B4G/H4B4G_Coding_Execution_v1.zip.sha256). Input transfer snapshot `9f74e6a376c1c4b005044b8af689c540b05ba7f8`. ZIP SHA-256 `a5b8d0036e58194fbc22a574a507cf2ab880206a48475aa141023ec8c542b834`.
+
+- **Issued to Coding Agent, awaiting return.** Fetch the [H4B4D return](./H4B4D/H4B4D_Coding_Return_v1.zip) and checksum. Keep 1,288 actual Step0 curves and fixed QC identities. At all 1,137 autosomal development loci, contrast the Hi-C rank with the current mean-distance rank against same-copy FIT representatives. Exchange disjoint odd and even chromosomes between contact and geometry references. Include abstentions in the full denominators.
+- Freeze references, predictions, eligibility, controls and analysis before held-out access. A separate process must rebuild the plan and check its hashes before one official Step0 evaluation. Retain fresh official files privately under `reports/production_integration/h4b4g_v1_<uuid>/` on the server. No prior outcome tables. The evaluation uses all-data QC labels and a previously used development set.
+- Require positive directional score and positive paired gain over a geometry-only return to the middle rank, both field and rotation gates, coverage and robustness as specified in SPEC_CN.md. A positive result would only motivate a separate proposal. No reconstruction, physical constraint changes, P0 test or production adoption.
+- Local checks passed on the D archive, synthetic decision branches, synthetic 1,288-curve and 1,137-target replay through the official evaluation function with simulated Parquet I/O, lock checks and tamper rejection. Real data execution is pending. Return only `H4B4G_Coding_Return_v1.zip` and its SHA-256 sidecar under `transfer/H4B4G/`. P0_UNTESTED=true.
 
 ## 6. Agent and hardware protocol
 
