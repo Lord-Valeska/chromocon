@@ -17,8 +17,9 @@
 - **Width review (2026-12-17).** [H4B3B R3](./H4B3B/H4B3B_Review_CN.md) execution accepted, §5.4.4. H4B3B_COMPLETE / UNRESOLVED_WITH_AMBIGUITIES. Neither narrow width passed even after enumerating the three ambiguous null choices. End the width scan without selecting a new width.
 - **Conditional assignment review (2026-12-17).** [H4B4A](./H4B4A/H4B4A_Review_CN.md) accepted with corrections, §5.5.1. No direct bulk-to-cell assignment. Real incremental spatial information remains open.
 - **FIT ranking review (2026-12-17).** [H4B4B FIT distance ranking](./H4B4B/H4B4B_Review_CN.md), §5.6.1. Only 1 Mb trans passed the conditional association test. No demonstrated localization gain.
-- **Latest review (2026-12-17).** [H4B4C four-point orientation](./H4B4C/H4B4C_Review_CN.md), §5.7.1. Execution accepted. Orientation was not demonstrated. The H4B4B distance result remains a separate question.
-- **Active task (2026-12-17).** [H4B4D incremental trans ranking](./H4B4D/H4B4D_Coding_Execution_v1.zip), §5.8. One read-only CPU run authorized. Awaiting return. No XYZ, reconstruction, E/M or production changes.
+- **Orientation review (2026-12-17).** [H4B4C four-point orientation](./H4B4C/H4B4C_Review_CN.md), §5.7.1. Execution accepted. Orientation was not demonstrated. The H4B4B distance result remains a separate question.
+- **Latest review (2026-12-17).** [H4B4D incremental trans ranking](./H4B4D/H4B4D_Review_CN.md), §5.8.1. Full pixel ranking fell below the two-endpoint background. The specific contribution of the opposite chromosome remains open.
+- **Active task (2026-12-17).** [H4B4E partner chromosome specificity](./H4B4E/H4B4E_Coding_Execution_v1.zip), §5.9. One read-only CPU run on frozen B and D returns authorized. Awaiting return. No raw maps, XYZ, reconstruction, E/M or production changes.
 
 ## 2. Frozen foundations and non-negotiable requirements
 
@@ -246,9 +247,25 @@ The read-only audit used the [frozen H4AJ packages](https://github.com/Lord-Vale
 
 [Coding execution ZIP](./H4B4D/H4B4D_Coding_Execution_v1.zip) · [SHA-256](./H4B4D/H4B4D_Coding_Execution_v1.zip.sha256). Input transfer snapshot `0b4feaa26b71ac0a6cceb69fe945abc5ec42d9fc`. ZIP SHA-256 `aef80f41462dc58c7da1b5fb44c986066383761db0f0313d40b6334b993e922a`.
 
-- **Issued to Coding Agent, awaiting return.** Fetch both [B](./H4B4B/H4B4B_Coding_Return_v1.zip) and [C](./H4B4C/H4B4C_Coding_Return_v1.zip) returns with checksums. Replay the B trans scores and check both archives against the pinned native 1 Mb map. Use all 273,914 B comparisons in order with original distance intervals. C provides cross-checks only.
+- **Completed and reviewed in §5.8.1.** Fetch both [B](./H4B4B/H4B4B_Coding_Return_v1.zip) and [C](./H4B4C/H4B4C_Coding_Return_v1.zip) returns with checksums. Replay the B trans scores and check both archives against the pinned native 1 Mb map. Use all 273,914 B comparisons in order with original distance intervals. C provides cross-checks only.
 - Fit an additive row and column background to each full-width autosomal chromosome-pair log map, excluding both compared pixels jointly. Keep native balancing weights fixed. Verify residual invariance against raw counts. The primary endpoint is cell-balanced full minus endpoint-only signed ranking score. Report residual, raw, center, shared-bin and rank-reversal diagnostics. Require both full and incremental scores to pass coverage, grouped field and chromosome-pair sign checks and positive direction under every cell, field and chromosome deletion. This is a conditional ranking diagnostic on reused data.
-- Direct deleted-pixel least squares, synthetic full-size execution with simulated I/O, historical B replay and tamper rejection passed. Real HDF5 and map checks remain part of the server run. No XYZ, outcome tables, GPU, contact assignment, fitting of curves, E/M or production adoption. Return only `H4B4D_Coding_Return_v1.zip` and its SHA-256 sidecar under `transfer/H4B4D/`. P0_UNTESTED=true.
+- Direct deleted-pixel least squares, synthetic full-size execution with simulated I/O, historical B replay and tamper rejection passed. The server run included HDF5 and native map checks. No XYZ, outcome tables, GPU, contact assignment, fitting of curves, E/M or production adoption. Return only `H4B4D_Coding_Return_v1.zip` and its SHA-256 sidecar under `transfer/H4B4D/`. P0_UNTESTED=true.
+
+### 5.8.1 H4B4D independent acceptance · 2026-12-17
+
+[Coding return](./H4B4D/H4B4D_Coding_Return_v1.zip) · [SHA-256](./H4B4D/H4B4D_Coding_Return_v1.zip.sha256) · [Return commit fd60d28](https://github.com/Lord-Valeska/chromocon/commit/fd60d28aa21694dce680d76360cce1fd400bfdb6) · [Independent review](./H4B4D/H4B4D_Review_CN.md). ZIP SHA-256 `496db133fc116daef20648f909fa83d293ff6b783dc9d99d589006b39bee2706`.
+
+- **H4B4D_COMPLETE / NOT_DEMONSTRATED.** Verified inputs, output and frozen array digests. Independently solved the simultaneous two-pixel deletion equations and reproduced scoring, direction gates, grouped flips and deletion checks. Native mcool extraction was not repeated. Server receipt reports 13.06 s CPU, no GPU or XYZ access and unchanged checkout.
+- Of 273,914 comparisons, 237,558 were decisive. Cell-balanced concordance was 52.15% for full pixels, 53.71% for the additive endpoint background and 49.80% for residuals. Full minus background S was −0.02718, one-sided p=0.99219 by field and 1.00000 by chromosome pair. Of 76,993 decisive reversals, 40,505 favored the background. The increment stayed negative under every cell, field or chromosome deletion.
+- The endpoint background retains the identity of the opposite chromosome. General visibility, regional exposure and specific territory association remain distinct possible explanations. No evidence of reconstruction gain or individual contact assignment. P0_UNTESTED=true.
+
+### 5.9 H4B4E partner chromosome specificity · approved 2026-12-17
+
+[Coding execution ZIP](./H4B4E/H4B4E_Coding_Execution_v1.zip) · [SHA-256](./H4B4E/H4B4E_Coding_Execution_v1.zip.sha256). Input transfer snapshot `fd60d28aa21694dce680d76360cce1fd400bfdb6`. ZIP SHA-256 `a55ca240f21fe71458c718c6dcb2e66d257dfee48dca7da51759ce5e3000cec0`.
+
+- **Issued to Coding Agent, awaiting return.** Fetch only the [B](./H4B4B/H4B4B_Coding_Return_v1.zip) and [D](./H4B4D/H4B4D_Coding_Return_v1.zip) returns and checksums as scientific inputs. Retain the same 273,914 comparisons, interval bounds and cell weights.
+- Primary contrast is D's jointly deleted endpoint ranking minus a general tendency ranking averaged over the 20 other autosomes, omitting the target block. Check false partners matched by valid bin counts and average the signed predictions across all 380 ordered distinct replacements. Require grouped field and chromosome-pair robustness and single-group deletions. Removing each chromosome from reference pools as well as target comparisons must preserve the primary direction for a specificity claim.
+- Historical replay, synthetic exclusion, controls, decision branches, full-size synthetic execution, independent field enumeration, readback and tamper checks passed. No real H4B4E result yet. No GPU, raw maps, XYZ, training, assignment, E/M or production changes. Return only `H4B4E_Coding_Return_v1.zip` and its SHA-256 sidecar under `transfer/H4B4E/`. P0_UNTESTED=true.
 
 ## 6. Agent and hardware protocol
 
