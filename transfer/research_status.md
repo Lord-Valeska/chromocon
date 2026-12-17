@@ -14,6 +14,7 @@
 - **Theory review (2026-12-16).** [H4B1 spatial assignment identifiability](./H4B1/H4B1_Review_CN.md) returned `H4B1_RESEARCH_COMPLETE`. Theory accepted with corrections in §5.1. External population Hi-C generally cannot uniquely assign a locus to a position in one cell. Incremental prediction remains open. No certified PGP1 counterexample, no new empirical verdict. See §5.2 for the experimental follow-up.
 - **Latest experiment and decision (2026-12-16).** [H4B2 independent review](./H4B2/H4B2_Review_CN.md) accepted. `H4B2_COMPLETE` and `NOT_DEMONSTRATED`. Target Z-aware gain −0.14754 μm over 12 sites. Of ten active targets, two improved, seven worsened and one stayed. The other two sites were baseline-blocked. Pause expansion of this selector. No E/M or production adoption authorized.
 - **Latest review (2026-12-16).** [H4B3A effective Hi-C kernel](./H4B3A/H4B3A_Review_CN.md) accepted with corrections, §5.3. Retain 2 μm as a historical working width. PGP1 effective scale and actual ranking effects remain unresolved. H4B3B approved for a controlled diagnostic only.
+- **Active task (2026-12-16).** [H4B3B Gaussian width sensitivity](./H4B3B/) packaged for Coding Agent. Awaiting server execution, return and independent review. See §5.4. No spatial evaluation or H4B4 authorized.
 
 ## 2. Frozen foundations and non-negotiable requirements
 
@@ -146,6 +147,15 @@ The read-only audit used the [frozen H4AJ packages](https://github.com/Lord-Vale
 - **H4B3A_RESEARCH_COMPLETE, accepted with corrections.** Verified both archives and manifests. Reproduced the 16 checks and independent toy JSON byte for byte. Recomputed 54 synthetic JS scores (maximum absolute error below 1.7e-16), all winners and 20 ball probabilities. A synthetic ranking reverses between 0.4 and 2 μm. No empirical rank or localization claim.
 - A shared Gaussian amplitude cancels under group conditioning. Under isotropic Gaussian relative displacement only the combined width enters the normalized kernel in that model. External imaging cutoffs motivate sensitivity probes, with no physical calibration for PGP1. Finite quadrature differences and limited grid checks do not certify general error bounds. Keep original eligibility thresholds plus numerical uncertainty margins.
 - **Decision (2026-12-16).** Approved H4B3B numerical feasibility first, then a no-held-out-XYZ sensitivity diagnostic at fixed global widths 2.00, 0.61 and 0.32 μm. Retain 178 endpoints, 12 baselines, 115 DAPI-eligible states, 28 cells and 199 matched null maps. Compare real–null with null–null agreement. No H4B4 population assignment, E/M or production change authorized.
+
+### 5.4 H4B3B frozen-bank Gaussian width sensitivity · issued 2026-12-16
+
+[Execution ZIP](./H4B3B/H4B3B_Coding_Execution_v1.zip) · [SHA-256](./H4B3B/H4B3B_Coding_Execution_v1.zip.sha256) · [Package commit 2e0fd40](https://github.com/Lord-Valeska/chromocon/commit/2e0fd403f721efd97eb7a13d357b6f74ece483b0). Input transfer snapshot ad758d6f25398dee6b8cbe752ee869ab088121fd. ZIP SHA-256 `4f065f0fb45683b5f5126da827c869e664b33fa257e3bd61ab5b44a5ff3162e2`.
+
+- **Approved and issued. Awaiting return.** CPU only, up to two threads. Run the packaged code on the original pinned Step0 and mcool inputs. No held-out XYZ or gain tables. Preserve all CCMP and DAPI constraints. Use 178 certified endpoints plus 12 baselines, 115 DAPI-eligible states, 28 cells, three equally weighted domains, and 199 paired conditional null maps.
+- Historical 2 μm GL2/GL4 replay must reproduce all 2,400 Hi-C choices, including 1,766/1,990 real–null matches at active sites. Historical null–null agreement is 84.49% at those sites. Compare global widths 2.00, 0.61 and 0.32 μm using the same reference quadrature across scales. Retain the two-order selector in parallel. Carry numerical uncertainty into possible winner sets under the specified floating-point error budget.
+- Test the increase in each map’s disagreement with the others relative to 2 μm. Compare the observed increase to paired null increases over ten active sites, retain twelve-site summaries, and correct two one-sided tests by Bonferroni. Any detected sensitivity is conditional on the null design and cannot establish localization gain or a calibrated width. P0_UNTESTED remains true.
+- Offline checks passed on a fresh extraction, including frozen-bank validation, synthetic GL64 comparison, matched-null replay, near-ties, packaging and tamper rejection. Server results pending. Return only `H4B3B_Coding_Return_v1.zip` and `.zip.sha256` under `transfer/H4B3B/`. No H4B4, E/M, fitted kernel or production change is authorized.
 
 ## 6. Agent and hardware protocol
 
