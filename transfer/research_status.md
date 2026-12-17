@@ -15,8 +15,9 @@
 - **Fixed-bank experiment (2026-12-16).** [H4B2 independent review](./H4B2/H4B2_Review_CN.md) accepted. `H4B2_COMPLETE` and `NOT_DEMONSTRATED`. Target Z-aware gain −0.14754 μm over 12 sites. Of ten active targets, two improved, seven worsened and one stayed. The other two sites were baseline-blocked. Pause expansion of this selector. No E/M or production adoption authorized.
 - **Kernel review (2026-12-16).** [H4B3A](./H4B3A/H4B3A_Review_CN.md) accepted with corrections, §5.3. The effective width for PGP1 remains uncalibrated.
 - **Width review (2026-12-17).** [H4B3B R3](./H4B3B/H4B3B_Review_CN.md) execution accepted, §5.4.4. H4B3B_COMPLETE / UNRESOLVED_WITH_AMBIGUITIES. Neither narrow width passed even after enumerating the three ambiguous null choices. End the width scan without selecting a new width.
-- **Latest review (2026-12-17).** [H4B4A](./H4B4A/H4B4A_Review_CN.md) accepted with corrections, §5.5.1. No direct bulk-to-cell assignment. Real incremental spatial information remains open.
-- **Active task (2026-12-17).** [H4B4B FIT-only distance ranking](./H4B4B/H4B4B_Coding_Execution_v1.zip), §5.6. One read-only CPU run. Awaiting return. No held-out XYZ, candidate scoring, fitting, E/M or production changes.
+- **Conditional assignment review (2026-12-17).** [H4B4A](./H4B4A/H4B4A_Review_CN.md) accepted with corrections, §5.5.1. No direct bulk-to-cell assignment. Real incremental spatial information remains open.
+- **Latest review (2026-12-17).** [H4B4B FIT distance ranking](./H4B4B/H4B4B_Review_CN.md), §5.6.1. Only 1 Mb trans passed the conditional association test. No demonstrated localization gain.
+- **Active task (2026-12-17).** [H4B4C four-point orientation](./H4B4C/H4B4C_Coding_Execution_v1.zip), §5.7. One read-only CPU run authorized. Awaiting return. No held-out XYZ, curve fitting, candidate generation, E/M or production changes.
 
 ## 2. Frozen foundations and non-negotiable requirements
 
@@ -214,7 +215,23 @@ The read-only audit used the [frozen H4AJ packages](https://github.com/Lord-Vale
 
 - **Prior work check.** H3C2R1 explicitly excluded FIT–FIT pairs. It compared measured and CCMP Gaussian point kernels on HH/HF pairs via conditional JS. H3C3D, H4B2 and H4B3B used candidate banks. No equivalent FIT-only matched distance-rank test found in the reviewed records.
 - One CPU-only server diagnostic on 6,528 FIT rows, fixed non-coordinate QC labels and the pinned hg38 mega mcool. Lock support before decoding FIT XYZ. Test same-copy near and far cis plus trans. Separate cross-copy controls. Compare matched pixel pairs under endpoint weight strata, genomic-distance controls and voxel uncertainty. Require cell-balanced positive direction, support, two 999-draw nulls with three-domain correction, deletion and sensitivity checks. Insufficient coverage is a separate result.
-- Fresh archive passed offline synthetic tests, mock input replay and tamper rejection. Actual HDF5/Parquet I/O tests run on the server before real data. No server results yet. This is a QC-conditioned development diagnostic without a Gaussian kernel or a fitted curve. No localization claim, real-data training, contact assignment, GPU, held-out access or subsequent task authorized. Return `H4B4B_Coding_Return_v1.zip` and its SHA-256 sidecar to `transfer/H4B4B/`.
+- Fresh archive passed offline synthetic tests, mock input replay and tamper rejection. Actual HDF5/Parquet I/O tests run on the server before real data. See §5.6.1 for server results. This is a QC-conditioned development diagnostic without a Gaussian kernel or a fitted curve. No localization claim, real-data training, contact assignment, GPU, held-out access or subsequent task authorized. Return `H4B4B_Coding_Return_v1.zip` and its SHA-256 sidecar to `transfer/H4B4B/`.
+
+### 5.6.1 H4B4B independent acceptance · 2026-12-17
+
+[Coding return](./H4B4B/H4B4B_Coding_Return_v1.zip) · [SHA-256](./H4B4B/H4B4B_Coding_Return_v1.zip.sha256) · [Return commit 406632b](https://github.com/Lord-Valeska/chromocon/commit/406632bbcc4d77fa2e62303a2a32dd0c664e4da9) · [Independent review](./H4B4B/H4B4B_Review_CN.md). ZIP SHA-256 `d93bd18202fd51039aa3b22dc3d1f9e3251afc6f3b150cb51883f143ed5e0ba3`.
+
+- **H4B4B_COMPLETE / POSITIVE_CONDITIONAL_ASSOCIATION**, limited to 1 Mb trans. Verified both archives, support digests and returned arrays. Reproduced all five panel decisions, 9,990 null scores, sensitivity and deletion diagnostics. Server extraction of FIT and mcool was not repeated. CPU 22.05 s, no GPU or outcome access reported, main unchanged.
+- Same-copy near had 7 decisive comparisons of 14 and insufficient coverage. Same-copy far had 2,780 of 3,664, S=0.02600 and adjusted p=0.162/0.183. Removing FOV 007 reversed the sign. Trans had 237,558 decisive comparisons of 273,914, S=0.03728, both adjusted p=0.003. Conditional concordance on decisive comparisons was 52.15% with equal cell weights. Positive direction in 27/28 cells and 189/231 chromosome pairs persisted in the pooled score after every single-cell, field or chromosome deletion.
+- Shared endpoints occurred in 48.00% of trans comparisons. Apparent stronger concordance at larger contact ratios was post hoc and cannot select a threshold. This QC-conditioned association does not establish individual contact assignment, causal orientation, prediction accuracy or reconstruction gain. P0_UNTESTED=true.
+
+### 5.7 H4B4C trans four-point relative orientation · approved 2026-12-17
+
+[Coding execution ZIP](./H4B4C/H4B4C_Coding_Execution_v1.zip) · [SHA-256](./H4B4C/H4B4C_Coding_Execution_v1.zip.sha256). Input transfer snapshot `406632bbcc4d77fa2e62303a2a32dd0c664e4da9`. ZIP SHA-256 `2830935a4b2f678d9ead1d20f6f5793b73ddade5814a05257c215224a876dc5c`.
+
+- **Issued to Coding Agent, awaiting return.** Use only the pinned 1 Mb trans map, FIT and fixed QC identities. Lock four distinct endpoints on two chromosome copies per cell before decoding FIT XYZ. Match within copies, reject pixel reuse across all rectangles, retain shared segment IDs, and apply no post hoc strength filter.
+- Compare the log contact cross ratio with the difference in squared distance sums, equal to twice the dot product of two directed FIT chords. This cancels multiplicative endpoint weights and independent translations. Propagate voxel bounds, balance by cell, require two 4,095-draw grouped sign tests and direction stability after cell, field and chromosome deletions. Only conditional orientation association is tested. This reuses H4B4B input data.
+- Fresh offline synthetic checks, mock full-row execution, independent score replay and tamper rejection passed. HDF5/Parquet tests are scheduled inside the server run. No GPU, held-out data, outcome tables, reweighting, contact allocation, training or subsequent experiment. Keep all CCMP and DAPI constraints. Return only `H4B4C_Coding_Return_v1.zip` and its SHA-256 sidecar under `transfer/H4B4C/`.
 
 ## 6. Agent and hardware protocol
 
