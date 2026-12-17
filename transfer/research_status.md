@@ -26,8 +26,9 @@
 - **FIT depth review (2026-12-17).** [H4B5B nuclear depth and trans propensity](./H4B5B/H4B5B_Review_CN.md), §5.13.1. PC1 added information about within-copy FIT depth beyond general trans propensity. The incremental MSE reduction was 1.33% to 1.40%. Reconstruction gain remains untested.
 - **Residual depth review (2026-12-17).** [H4B5C residual depth](./H4B5C/H4B5C_Review_CN.md), §5.14.1. Continuous conditional PC1 association passed but pointwise direction failed. Overall NOT_DEMONSTRATED. No pointwise corrections.
 - **Joint candidate review (2026-12-17).** [H4B5D joint candidate screen](./H4B5D/H4B5D_Review_CN.md), §5.15.1. Execution accepted, primary score NOT_DEMONSTRATED. No historical Q4 target had a better eligible alternative. The report’s proposed H4B5E is superseded.
-- **Latest review (2026-12-17).** [H5A independent review](./H5A/H5A_Review_CN.md), §5.16.1. Reproduction passed. Retain the multiscale objective for testing. Reject the proposed Q4 stopping rule and correct the physical gates. Real gain UNTESTED.
-- **Active task (2026-12-17).** [H5B1 three-arm deformation pilot](./H5B1/H5B1_Coding_Execution_v1.zip), §5.17. User approved keeping shifted Hi-C. Compare real, shifted and unguided proposals at matched FIT gaps. No held-out evaluation or production changes.
+- **Multiscale objective review (2026-12-17).** [H5A independent review](./H5A/H5A_Review_CN.md), §5.16.1. Reproduction passed. Retain the multiscale objective for testing. Reject the proposed Q4 stopping rule and correct the physical gates. Real gain UNTESTED.
+- **Latest review (2026-12-17).** [H5B1 v1 blocker](./H5B1/H5B1_v1_Review_CN.md), §5.17.1. Slot 0 stopped at LOCAL_RANK in all arms. Slot 1 stopped at parent P budget construction. Incomplete panel, UNRESOLVED.
+- **Active task (2026-12-17).** [H5B1 R1](./H5B1/H5B1_Coding_Execution_R1.zip), §5.17.2. Same six FIT gaps and REAL, SHIFT, FREE arms. Use exact P interval replay at the failing parent check. No held-out or outcome access.
 
 ## 2. Frozen foundations and non-negotiable requirements
 
@@ -401,9 +402,23 @@ The read-only audit used the [frozen H4AJ packages](https://github.com/Lord-Vale
 
 [Coding execution ZIP](./H5B1/H5B1_Coding_Execution_v1.zip) · [SHA-256](./H5B1/H5B1_Coding_Execution_v1.zip.sha256). Transfer context `92c7a41268ad7155f03de254558f88d2113033d7`, frozen main `95682e82ab669b35b3ce7dcbc0f92258bb8667b1`. ZIP SHA-256 `118ca3165da22741e28b07a52294b8904775e70ae08fda00930b938eb1218d42`.
 
-- **Issued to Coding Agent, awaiting return.** Six FIT-only gaps in distinct cells, three arms each from the same frozen Step0 and full 28-cell contact background. REAL uses actual Hi-C. SHIFT uses one prespecified cyclic control within cis chromosome and lag or trans chromosome pair. FREE uses a seeded isotropic proposal with the same true-map acceptance as REAL. Equal attempt ceilings. Keep failed and unchanged trials. This pilot provides paired diagnostics without a significance or localization claim.
+- **Blocked and reviewed in §5.17.1.** Six FIT-only gaps in distinct cells, three arms each from the same frozen Step0 and full 28-cell contact background. REAL uses actual Hi-C. SHIFT uses one prespecified cyclic control within cis chromosome and lag or trans chromosome pair. FREE uses a seeded isotropic proposal with the same true-map acceptance as REAL. Equal attempt ceilings. Keep failed and unchanged trials. This pilot provides paired diagnostics without a significance or localization claim.
 - Verify input pins, numerical gradients and normalized cache updates. Optimize real spline coefficients inside the original protections, freeze all three H endpoints per site before DAPI intensity, then refine with the official 46-copy FULL model. Recheck each finite candidate and final transaction with the frozen continuous nuclear certificate, copy-specific arc lengths and original physical gates. No merging independent endpoints.
 - Local checks passed on fresh extraction, synthetic kernel gradients, shifts, length restoration and failure gates. A separate synthetic spline harness exercised the production LP, physical gates and three-arm flow with a simulated D objective. Official DAPI, mcool and actual cells require the original server. CPU only. Return `H5B1_Coding_Return_v1.zip` and its SHA-256 file under `transfer/H5B1/`. No held-out XYZ, prior outcome tables, EM, H5B2 or production adoption authorized. P0_UNTESTED=true.
+
+### 5.17.1 H5B1 v1 blocker review · 2026-12-17
+
+[Return](./H5B1/H5B1_Coding_Return_v1.zip) · [SHA-256](./H5B1/H5B1_Coding_Return_v1.zip.sha256) · [Review](./H5B1/H5B1_v1_Review_CN.md). Return commit `7e517216b49cede99f2a41ec82a2fe2f4b1272a8`, ZIP SHA-256 `70a5f51408abbb2b75682de159f79c6f36fcea1a57db1463f4120f422fe60a10`.
+
+- H5B1_BLOCKED / UNRESOLVED after 875.714 s CPU. Verified both archives, output hashes, panel selection, domain decompositions, 24 gradient checks, H lock and all three zero deltas. Slot 0 had LOCAL_RANK before any H trial. Slot 1 reached NEGATIVE_POLYMER_BUDGET_UNCERTIFIED_PARENT before the H lock. No result for slots 2–5. No held-out or outcome access reported.
+- The global guard already had exact P replay. The direction builder separately checked the same parent with floating guards only. Reproduced this failure with historical cell008 intervals and synthetic geometry. Actual failing v1 intervals were not recorded.
+
+### 5.17.2 H5B1 R1 · 2026-12-17
+
+[Coding execution ZIP](./H5B1/H5B1_Coding_Execution_R1.zip) · [SHA-256](./H5B1/H5B1_Coding_Execution_R1.zip.sha256). ZIP SHA-256 `3b9afacece4f28e1c3d673f194b2703beaf75ac56081070b47caa3ffe0ba13a2`.
+
+- **Issued to Coding Agent, awaiting return.** Run from scratch in a new private directory. Preserve v1. Verify the identical panel SHA-256. Only the specific negative P parent error can trigger the exact interval replay. Require nonpositive exact upper bound on an original branch. Retain all original nonlinear gates and log rank diagnostics. Local reproduction passed after repair and rejected a positive violation. Same three arms, thresholds and budgets. No authorization for held-out evaluation, EM or H5B2.
+- Return only `H5B1_Coding_Return_R1.zip` and its SHA-256 under `transfer/H5B1/`. P0_UNTESTED=true.
 
 ## 6. Agent and hardware protocol
 
