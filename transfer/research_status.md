@@ -14,8 +14,9 @@
 - **Theory review (2026-12-16).** [H4B1 spatial assignment identifiability](./H4B1/H4B1_Review_CN.md) returned `H4B1_RESEARCH_COMPLETE`. Theory accepted with corrections in §5.1. External population Hi-C generally cannot uniquely assign a locus to a position in one cell. Incremental prediction remains open. No certified PGP1 counterexample, no new empirical verdict. See §5.2 for the experimental follow-up.
 - **Fixed-bank experiment (2026-12-16).** [H4B2 independent review](./H4B2/H4B2_Review_CN.md) accepted. `H4B2_COMPLETE` and `NOT_DEMONSTRATED`. Target Z-aware gain −0.14754 μm over 12 sites. Of ten active targets, two improved, seven worsened and one stayed. The other two sites were baseline-blocked. Pause expansion of this selector. No E/M or production adoption authorized.
 - **Kernel review (2026-12-16).** [H4B3A](./H4B3A/H4B3A_Review_CN.md) accepted with corrections, §5.3. The effective width for PGP1 remains uncalibrated.
-- **Latest review (2026-12-17).** [H4B3B R3](./H4B3B/H4B3B_Review_CN.md) execution accepted, §5.4.4. H4B3B_COMPLETE / UNRESOLVED_WITH_AMBIGUITIES. Neither narrow width passed even after enumerating the three ambiguous null choices. End the width scan without selecting a new width.
-- **Active task (2026-12-17).** [H4B4A conditional assignment](./H4B4A/H4B4A_Research_Execution_v1.zip), §5.5. Research Agent only. Theory, synthetic checks and evidence audit. Awaiting return. No real-data run, E/M or follow-up stage authorized.
+- **Width review (2026-12-17).** [H4B3B R3](./H4B3B/H4B3B_Review_CN.md) execution accepted, §5.4.4. H4B3B_COMPLETE / UNRESOLVED_WITH_AMBIGUITIES. Neither narrow width passed even after enumerating the three ambiguous null choices. End the width scan without selecting a new width.
+- **Latest review (2026-12-17).** [H4B4A](./H4B4A/H4B4A_Review_CN.md) accepted with corrections, §5.5.1. No direct bulk-to-cell assignment. Real incremental spatial information remains open.
+- **Active task (2026-12-17).** [H4B4B FIT-only distance ranking](./H4B4B/H4B4B_Coding_Execution_v1.zip), §5.6. One read-only CPU run. Awaiting return. No held-out XYZ, candidate scoring, fitting, E/M or production changes.
 
 ## 2. Frozen foundations and non-negotiable requirements
 
@@ -196,9 +197,24 @@ The read-only audit used the [frozen H4AJ packages](https://github.com/Lord-Vale
 
 [Research execution ZIP](./H4B4A/H4B4A_Research_Execution_v1.zip) · [SHA-256](./H4B4A/H4B4A_Research_Execution_v1.zip.sha256). Transfer input snapshot `2005ef2ef9e05858a9970d43c230cc6e3df4c01d`. Execution SHA-256 `74036fa5d2db7053b1ba6ce89d872e8854bf496f466ba8395c0d8fe156f06ed0`.
 
-- **Issued to Research Agent, awaiting return.** Separate external population S from exact cohort E. Derive sharp bounds for an imaging stratum's candidate probability, give attainable witnesses, distinguish a majority preference from individual identification, and examine sensitivity to group mass, sampling shift and unknown backgrounds. The prior one-cell replacement with 27 fixed cells is an existing control.
+- **Issued to Research Agent, reviewed in §5.5.1.** Separate external population S from exact cohort E. Derive sharp bounds for an imaging stratum's candidate probability, give attainable witnesses, distinguish a majority preference from individual identification, and examine sensitivity to group mass, sampling shift and unknown backgrounds. The prior one-cell replacement with 27 fixed cells is an existing control.
 - Require matched information ablations, mirrored counterexamples, abstention, incompatible observations, all 28 background counts, and independent enumeration of 2,197 synthetic worlds across seven scenarios. Identify what independent evidence is available for conditioning. Document missing evidence and stop if assumptions cannot be supported. No synthetic result establishes real PGP1 performance.
-- Fresh extraction passed 18 fixed CPU controls. Local test fixtures passed packaging and rejection tests. Research findings await separate review. No project data, outcome access, GPU, calibration, fitting, E/M, candidate generation, implementation or H4B4B authorized. Keep all CCMP and DAPI requirements. P0_UNTESTED=true. Return only `H4B4A_Research_Return_v1.zip` and its SHA-256 sidecar to `transfer/H4B4A/`.
+- Fresh extraction passed 18 fixed CPU controls. Local test fixtures passed packaging and rejection tests. At issue, no project data, outcome access, GPU, calibration, fitting, E/M, candidate generation, implementation or H4B4B authorized. Keep all CCMP and DAPI requirements. P0_UNTESTED=true. Return only `H4B4A_Research_Return_v1.zip` and its SHA-256 sidecar to `transfer/H4B4A/`.
+
+### 5.5.1 H4B4A independent review · 2026-12-17
+
+[Research return](./H4B4A/H4B4A_Research_Return_v1.zip) · [SHA-256](./H4B4A/H4B4A_Research_Return_v1.zip.sha256) · [Return commit e891214](https://github.com/Lord-Valeska/chromocon/commit/e8912145580d6174d7a798f38926ed98fc08220a) · [Independent review](./H4B4A/H4B4A_Review_CN.md). Return SHA-256 `34ad98ca48b1080d14e57da95866e89e62cf3c278c336e85ac3abd7428e3e037`.
+
+- **H4B4A_RESEARCH_COMPLETE, accepted with corrections.** Reproduced independent JSON and ZIP byte for byte, verified 18 controls, 3,375 projection checks, 28 background contrasts and 2,197 synthetic worlds. The same idealized cohort map admits opposite target decisions when the other 27 cells change. The joint continuous range [13/18, 8/9] concerns a stratum majority, not individual identity.
+- **NEED_INDEPENDENT_EVIDENCE.** Adequate independent calibration was not established for real PGP1 assignment. A separate bound on the complementary stratum is sufficient in the positive example but is not universally necessary. In the fixed equal-mass example, y=0.71 implies q≥0.70 even for unconstrained r. That threshold has no empirical calibration. Pause hard single-cell allocation. Association on measured FIT distances remains testable. P0_UNTESTED=true.
+
+### 5.6 H4B4B matched FIT–FIT distance ranking · approved 2026-12-17
+
+[Coding execution ZIP](./H4B4B/H4B4B_Coding_Execution_v1.zip) · [SHA-256](./H4B4B/H4B4B_Coding_Execution_v1.zip.sha256). Input transfer snapshot `e8912145580d6174d7a798f38926ed98fc08220a`. ZIP SHA-256 `d7a159d03f95393d79ce2bb011e6deae87d0c4ef582b3738c3b9641a7e0c4feb`.
+
+- **Prior work check.** H3C2R1 explicitly excluded FIT–FIT pairs. It compared measured and CCMP Gaussian point kernels on HH/HF pairs via conditional JS. H3C3D, H4B2 and H4B3B used candidate banks. No equivalent FIT-only matched distance-rank test found in the reviewed records.
+- One CPU-only server diagnostic on 6,528 FIT rows, fixed non-coordinate QC labels and the pinned hg38 mega mcool. Lock support before decoding FIT XYZ. Test same-copy near and far cis plus trans. Separate cross-copy controls. Compare matched pixel pairs under endpoint weight strata, genomic-distance controls and voxel uncertainty. Require cell-balanced positive direction, support, two 999-draw nulls with three-domain correction, deletion and sensitivity checks. Insufficient coverage is a separate result.
+- Fresh archive passed offline synthetic tests, mock input replay and tamper rejection. Actual HDF5/Parquet I/O tests run on the server before real data. No server results yet. This is a QC-conditioned development diagnostic without a Gaussian kernel or a fitted curve. No localization claim, real-data training, contact assignment, GPU, held-out access or subsequent task authorized. Return `H4B4B_Coding_Return_v1.zip` and its SHA-256 sidecar to `transfer/H4B4B/`.
 
 ## 6. Agent and hardware protocol
 
