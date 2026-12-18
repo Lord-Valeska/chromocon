@@ -29,8 +29,9 @@
 - **Multiscale objective review (2026-12-17).** [H5A independent review](./H5A/H5A_Review_CN.md), §5.16.1. Reproduction passed. Retain the multiscale objective for testing. Reject the proposed Q4 stopping rule and correct the physical gates. Real gain UNTESTED.
 - **Prior blocker (2026-12-17).** [H5B1 v1 blocker](./H5B1/H5B1_v1_Review_CN.md), §5.17.1. Slot 0 stopped at LOCAL_RANK in all arms. Slot 1 stopped at parent P budget construction. Incomplete panel, UNRESOLVED.
 - **First paired pilot (2026-12-17).** [H5B1 R1](./H5B1/H5B1_R1_Review_CN.md), §5.17.3. Execution accepted. REAL 2/6, SHIFT 1/6, FREE 0/6 final. Only slot 1 distinguished the two maps. No held-out gain tested.
-- **Latest review (2026-12-18).** [H5B2](./H5B2/H5B2_Review_CN.md), §5.18.1. Execution accepted. REAL retained slots 1 and 3 and added slot 5 with mean movement 0.006646 μm. No held-out gain tested.
-- **Active task (2026-12-18).** [H5B3](./H5B3/H5B3_Coding_Execution_v1.zip), §5.19. Test one local correction per confirmed nuclear rejection in the H search. Keep the H5B2 DAPI search, frozen envelope and all acceptance gates. No held-out or outcome access.
+- **Witness feedback review (2026-12-18).** [H5B2](./H5B2/H5B2_Review_CN.md), §5.18.1. Execution accepted. REAL retained slots 1 and 3 and added slot 5 with mean movement 0.006646 μm. No held-out gain tested.
+- **Latest review (2026-12-18).** [H5B3](./H5B3/H5B3_Review_CN.md), §5.19.1. Execution accepted. One corrected REAL proposal passed H and rolled back. All 18 final deltas exactly match H5B2.
+- **Active task (2026-12-18).** [H5B4](./H5B4/H5B4_Coding_Execution_v1.zip), §5.20. Compare FULL and WITHIN proposal gradients for real and shifted Hi-C with a seeded FREE control. Keep full H scoring, DAPI and all physical gates. No held-out or outcome access.
 
 ## 2. Frozen foundations and non-negotiable requirements
 
@@ -450,9 +451,25 @@ The read-only audit used the [frozen H4AJ packages](https://github.com/Lord-Vale
 
 [Coding execution ZIP](./H5B3/H5B3_Coding_Execution_v1.zip) · [SHA-256](./H5B3/H5B3_Coding_Execution_v1.zip.sha256). ZIP SHA-256 `82ec8ad38eb9c6fd8b9c3d25d374773d94351e12dc56c27e470e99fd374f9be5`. Transfer input `4f47fd82ac2974bb97db01a783d03bca874e5cae`. Frozen main `95682e82ab669b35b3ce7dcbc0f92258bb8667b1`.
 
-- **Issued to Coding Agent, awaiting return.** Same six FIT-only gaps, REAL, SHIFT and FREE independently from Step0. Keep H5B2 primary radii and witness feedback. Only in H, allow one extra L1 correction LP per confirmed nuclear rejection with witnesses, up to six per arm per slot. Evaluate nuclear derivatives at the rejected point with the length restoration derivative. Limit actual correction to r/4. Never score the rejected point, promote it to parent or change history.
+- **Completed and reviewed in §5.19.1.** Same six FIT-only gaps, REAL, SHIFT and FREE independently from Step0. Keep H5B2 primary radii and witness feedback. Only in H, allow one extra L1 correction LP per confirmed nuclear rejection with witnesses, up to six per arm per slot. Evaluate nuclear derivatives at the rejected point with the length restoration derivative. Limit actual correction to r/4. Never score the rejected point, promote it to parent or change history.
 - Restore original lengths and repeat complete physical certification before H scoring. Retain original H locks, DAPI refinement, H retention, full joint replay and rollback. Compare all six final motions and losses in previously successful slots 1, 3, 5 against H5B2. Separate repair attempts, physical passes, H selections and final commits. The new allowance is equal across the three arms but increases possible work relative to H5B2.
 - Offline and local synthetic checks include retraction derivatives, production LP feasibility and infeasibility, boundary violations with full physical replay, and a separate three-arm run with synthetic D. Only the original server can test the real cohort. CPU only, 18 h total, 3 h per slot. Return only `H5B3_Coding_Return_v1.zip` and its checksum under `transfer/H5B3/`. No held-out access, outcome tables, EM, production adoption or next-stage authorization. Keep the frozen Q4, ALL and Q1–3 criteria.
+
+### 5.19.1 H5B3 review · 2026-12-18
+
+[Return](./H5B3/H5B3_Coding_Return_v1.zip) · [SHA-256](./H5B3/H5B3_Coding_Return_v1.zip.sha256) · [Review](./H5B3/H5B3_Review_CN.md) · [Return commit a6affdf](https://github.com/Lord-Valeska/chromocon/commit/a6affdfa7404afd29c2264c30a1f1fd87bf38ae8). ZIP SHA-256 `bc7f6e8add3960dfe6bd503024dce4216290df53ca41702c2054f2e3e7adc6ee`.
+
+- **H5B3_COMPLETE / REAL_REPAIR_H_ONLY** after 14,326.93 s. Verified archives, panel, H locks, numerical receipts, 49 feedback rebuilds, 50 correction records, recorded gates and spline motions. REAL, SHIFT and FREE retained 3, 1 and 1 out of 6 respectively. Final gap means were 0.101976, 0.060894 and 0.000824 μm. Every final delta matched H5B2 exactly.
+- 47 local correction LPs reported certified infeasibility. The original matrices were unavailable for independent recomputation of the dual bounds. Of the three solved corrections, SHIFT slot 2 failed continuous replay elsewhere, FREE slot 3 moved 0.650268 μm on average but worsened full H, and REAL slot 2 moved 0.018561 μm and passed H. Its D proposals failed nuclear history and the original H endpoint failed the D window and joint test. No additional accepted movement. Do not infer a small global feasible space.
+- Slot 3 had a 12.7° angle between the projected real and shifted full gradients versus 126.8° for their within-group components. Test the latter as proposals only. No further change to the optimizer in H5B4. P0 and real spatial gain remain UNTESTED.
+
+### 5.20 H5B4 within-group Hi-C proposal pilot · 2026-12-18
+
+[Coding execution ZIP](./H5B4/H5B4_Coding_Execution_v1.zip) · [SHA-256](./H5B4/H5B4_Coding_Execution_v1.zip.sha256). ZIP SHA-256 `029b03631d871029df83e1fc75d4e9b12013c644e408dc67f23dcd9d78ee24d7`. Transfer input `a6affdfa7404afd29c2264c30a1f1fd87bf38ae8`. Frozen main `95682e82ab669b35b3ce7dcbc0f92258bb8667b1`.
+
+- **Issued to Coding Agent, awaiting return.** Five independent arms per fixed FIT gap, ordered REAL_FULL, SHIFT_FULL, FREE, REAL_WITHIN, SHIFT_WITHIN. WITHIN subtracts the gradient of the JS group mass term from the native-pair JS gradient in each domain. No new scoring term. Keep the original complete map for each arm's H gate and retention, H5B3 witness feedback and repair budget, DAPI and joint replay. Lock all five H outcomes before D intensity. No selection across arms.
+- Compare physically certified candidates at common radii, selected H and final states separately. Retain all six slots, including zero moves. Report paired displacement and acceptance differences, interactions, original losses and full-copy grid counts. Replay the three unchanged controls via a single frozen digest only after all slots are sealed. Do not infer spatial accuracy from displacement or H scores. Preserve frozen Q4, ALL and Q1–3 targets.
+- Fresh extraction, synthetic five-arm flow with simulated D, counterexamples to within-only acceptance, derivative checks and replay-drift checks passed locally. Only the original server can run the real panel. CPU only, 18 h total, 3 h per slot. Return only `H5B4_Coding_Return_v1.zip` and its checksum in `transfer/H5B4/`. No held-out or previous outcome access, EM, production adoption or follow-up authorization.
 
 ## 6. Agent and hardware protocol
 
