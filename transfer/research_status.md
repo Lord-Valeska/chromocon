@@ -1,6 +1,6 @@
 # Chromocon — Research status
 
-**Last updated:** 2026-12-17 | **Scope:** post-DAPI research handoff, not a new official scientific contract.
+**Last updated:** 2026-12-18 | **Scope:** post-DAPI research handoff, not a new official scientific contract.
 
 **Read first:** This file is the entry point for a new ChatGPT conversation or agent handoff. Read this file, then the specific pinned contracts or result members required for the current question. Do not load all historical chats, ZIPs, or source trees by default. Scientific changes and production adoption require user approval. Distinguish agent execution status, scientific verdict, and official release status.
 
@@ -28,8 +28,9 @@
 - **Joint candidate review (2026-12-17).** [H4B5D joint candidate screen](./H4B5D/H4B5D_Review_CN.md), §5.15.1. Execution accepted, primary score NOT_DEMONSTRATED. No historical Q4 target had a better eligible alternative. The report’s proposed H4B5E is superseded.
 - **Multiscale objective review (2026-12-17).** [H5A independent review](./H5A/H5A_Review_CN.md), §5.16.1. Reproduction passed. Retain the multiscale objective for testing. Reject the proposed Q4 stopping rule and correct the physical gates. Real gain UNTESTED.
 - **Prior blocker (2026-12-17).** [H5B1 v1 blocker](./H5B1/H5B1_v1_Review_CN.md), §5.17.1. Slot 0 stopped at LOCAL_RANK in all arms. Slot 1 stopped at parent P budget construction. Incomplete panel, UNRESOLVED.
-- **Latest review (2026-12-17).** [H5B1 R1](./H5B1/H5B1_R1_Review_CN.md), §5.17.3. Execution accepted. REAL 2/6, SHIFT 1/6, FREE 0/6 final. Only slot 1 distinguished the two maps. No held-out gain tested.
-- **Active task (2026-12-17).** [H5B2](./H5B2/H5B2_Coding_Execution_v1.zip), §5.18. Feed nuclear violations back into the next LP at the same certified parent. Keep identical arms, slots, budgets and physical constraints. No held-out or outcome access.
+- **First paired pilot (2026-12-17).** [H5B1 R1](./H5B1/H5B1_R1_Review_CN.md), §5.17.3. Execution accepted. REAL 2/6, SHIFT 1/6, FREE 0/6 final. Only slot 1 distinguished the two maps. No held-out gain tested.
+- **Latest review (2026-12-18).** [H5B2](./H5B2/H5B2_Review_CN.md), §5.18.1. Execution accepted. REAL retained slots 1 and 3 and added slot 5 with mean movement 0.006646 μm. No held-out gain tested.
+- **Active task (2026-12-18).** [H5B3](./H5B3/H5B3_Coding_Execution_v1.zip), §5.19. Test one local correction per confirmed nuclear rejection in the H search. Keep the H5B2 DAPI search, frozen envelope and all acceptance gates. No held-out or outcome access.
 
 ## 2. Frozen foundations and non-negotiable requirements
 
@@ -433,9 +434,25 @@ The read-only audit used the [frozen H4AJ packages](https://github.com/Lord-Vale
 
 [Coding execution ZIP](./H5B2/H5B2_Coding_Execution_v1.zip) · [SHA-256](./H5B2/H5B2_Coding_Execution_v1.zip.sha256). ZIP SHA-256 `94bd39b036abc2c9b54937248e19f440fb9ab869323bb616200b82aa1e604034`. Transfer input `a02257cb469933d4a97327c3e6ebe82b3949e248`. Frozen main `95682e82ab669b35b3ce7dcbc0f92258bb8667b1`.
 
-- **Issued to Coding Agent, awaiting return.** Run once from a new directory. Keep R1 panel, seeded arms, H then D, LP counts, original Step0, continuous history envelope, copy lengths including both Vlocal lengths, all other original gates and joint rollback. At each nuclear rejection with witnesses, exchange the failed sites and interval endpoints and midpoints into the next smaller radius at the same parent. Never share new rows between arms or parents.
+- **Completed and reviewed in §5.18.1.** Run once from a new directory. Keep R1 panel, seeded arms, H then D, LP counts, original Step0, continuous history envelope, copy lengths including both Vlocal lengths, all other original gates and joint rollback. At each nuclear rejection with witnesses, exchange the failed sites and interval endpoints and midpoints into the next smaller radius at the same parent. Never share new rows between arms or parents.
 - Report all six gaps and focus on physical certification, H acceptance, D refinement and final acceptance at slots 2, 4, 5. Report losses at slots 1 and 3. Record effective new rows, real versus shifted motion, and shared group versus within-group projected gradients by domain. The highest recovered stage alone does not establish net benefit or spatial accuracy.
 - CPU only, single thread, 18 h total. Return only `H5B2_Coding_Return_v1.zip` and its SHA-256 in `transfer/H5B2/`. No outcome or held-out access, EM, production adoption or subsequent task. Preserve future frozen Q4, ALL and Q1–3 targets.
+
+### 5.18.1 H5B2 review · 2026-12-18
+
+[Return](./H5B2/H5B2_Coding_Return_v1.zip) · [SHA-256](./H5B2/H5B2_Coding_Return_v1.zip.sha256) · [Review](./H5B2/H5B2_Review_CN.md) · [Return commit 4f47fd8](https://github.com/Lord-Valeska/chromocon/commit/4f47fd82ac2974bb97db01a783d03bca874e5cae). ZIP SHA-256 `2540c19294acf5d5aa85deba72c5fd8c4434fa3cc2b2bcd631846eda0dfb5797`.
+
+- **H5B2_COMPLETE / NEW_REAL_ACCEPT** in 13,486.10 seconds. Independent review checked both archives, panel, six H locks, 18 final displacements, 48 feedback rebuilds, 35 scored trial receipts and joint gates. REAL, SHIFT and FREE retained 3, 1 and 1 of 6 independent moves, respectively. Mean gap motion including zero outcomes was 0.101976, 0.060894 and 0.000824 μm.
+- Slot 5 first diverged from R1 at radius 0.03 μm in REAL. The added move has a full-copy displacement bound of 0.024782 μm. All D trials failed H retention. The smallest retained only 10.62% of the H improvement. Slots 1 and 3 kept their R1 displacements. FREE gained a small move in slot 2. No new REAL motion reached 0.1 μm.
+- Slot 4 at 124.0855 Mb had a predicted linear margin of 0.00154 μm and a measured violation of 0.001086 μm at radius 0.08 μm. At slot 3, projected REAL/SHIFT gradients had cosine 0.975, but the within-group cosine was −0.599. Keep these as distinct diagnostics. No map-specific accuracy or high-error gain established. Real gain and P0 remain UNTESTED.
+
+### 5.19 H5B3 finite-step nuclear correction · 2026-12-18
+
+[Coding execution ZIP](./H5B3/H5B3_Coding_Execution_v1.zip) · [SHA-256](./H5B3/H5B3_Coding_Execution_v1.zip.sha256). ZIP SHA-256 `82ec8ad38eb9c6fd8b9c3d25d374773d94351e12dc56c27e470e99fd374f9be5`. Transfer input `4f47fd82ac2974bb97db01a783d03bca874e5cae`. Frozen main `95682e82ab669b35b3ce7dcbc0f92258bb8667b1`.
+
+- **Issued to Coding Agent, awaiting return.** Same six FIT-only gaps, REAL, SHIFT and FREE independently from Step0. Keep H5B2 primary radii and witness feedback. Only in H, allow one extra L1 correction LP per confirmed nuclear rejection with witnesses, up to six per arm per slot. Evaluate nuclear derivatives at the rejected point with the length restoration derivative. Limit actual correction to r/4. Never score the rejected point, promote it to parent or change history.
+- Restore original lengths and repeat complete physical certification before H scoring. Retain original H locks, DAPI refinement, H retention, full joint replay and rollback. Compare all six final motions and losses in previously successful slots 1, 3, 5 against H5B2. Separate repair attempts, physical passes, H selections and final commits. The new allowance is equal across the three arms but increases possible work relative to H5B2.
+- Offline and local synthetic checks include retraction derivatives, production LP feasibility and infeasibility, boundary violations with full physical replay, and a separate three-arm run with synthetic D. Only the original server can test the real cohort. CPU only, 18 h total, 3 h per slot. Return only `H5B3_Coding_Return_v1.zip` and its checksum under `transfer/H5B3/`. No held-out access, outcome tables, EM, production adoption or next-stage authorization. Keep the frozen Q4, ALL and Q1–3 criteria.
 
 ## 6. Agent and hardware protocol
 
