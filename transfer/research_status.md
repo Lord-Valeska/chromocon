@@ -27,8 +27,9 @@
 - **Residual depth review (2026-12-17).** [H4B5C residual depth](./H4B5C/H4B5C_Review_CN.md), §5.14.1. Continuous conditional PC1 association passed but pointwise direction failed. Overall NOT_DEMONSTRATED. No pointwise corrections.
 - **Joint candidate review (2026-12-17).** [H4B5D joint candidate screen](./H4B5D/H4B5D_Review_CN.md), §5.15.1. Execution accepted, primary score NOT_DEMONSTRATED. No historical Q4 target had a better eligible alternative. The report’s proposed H4B5E is superseded.
 - **Multiscale objective review (2026-12-17).** [H5A independent review](./H5A/H5A_Review_CN.md), §5.16.1. Reproduction passed. Retain the multiscale objective for testing. Reject the proposed Q4 stopping rule and correct the physical gates. Real gain UNTESTED.
-- **Latest review (2026-12-17).** [H5B1 v1 blocker](./H5B1/H5B1_v1_Review_CN.md), §5.17.1. Slot 0 stopped at LOCAL_RANK in all arms. Slot 1 stopped at parent P budget construction. Incomplete panel, UNRESOLVED.
-- **Active task (2026-12-17).** [H5B1 R1](./H5B1/H5B1_Coding_Execution_R1.zip), §5.17.2. Same six FIT gaps and REAL, SHIFT, FREE arms. Use exact P interval replay at the failing parent check. No held-out or outcome access.
+- **Prior blocker (2026-12-17).** [H5B1 v1 blocker](./H5B1/H5B1_v1_Review_CN.md), §5.17.1. Slot 0 stopped at LOCAL_RANK in all arms. Slot 1 stopped at parent P budget construction. Incomplete panel, UNRESOLVED.
+- **Latest review (2026-12-17).** [H5B1 R1](./H5B1/H5B1_R1_Review_CN.md), §5.17.3. Execution accepted. REAL 2/6, SHIFT 1/6, FREE 0/6 final. Only slot 1 distinguished the two maps. No held-out gain tested.
+- **Active task (2026-12-17).** [H5B2](./H5B2/H5B2_Coding_Execution_v1.zip), §5.18. Feed nuclear violations back into the next LP at the same certified parent. Keep identical arms, slots, budgets and physical constraints. No held-out or outcome access.
 
 ## 2. Frozen foundations and non-negotiable requirements
 
@@ -417,8 +418,24 @@ The read-only audit used the [frozen H4AJ packages](https://github.com/Lord-Vale
 
 [Coding execution ZIP](./H5B1/H5B1_Coding_Execution_R1.zip) · [SHA-256](./H5B1/H5B1_Coding_Execution_R1.zip.sha256). ZIP SHA-256 `3b9afacece4f28e1c3d673f194b2703beaf75ac56081070b47caa3ffe0ba13a2`.
 
-- **Issued to Coding Agent, awaiting return.** Run from scratch in a new private directory. Preserve v1. Verify the identical panel SHA-256. Only the specific negative P parent error can trigger the exact interval replay. Require nonpositive exact upper bound on an original branch. Retain all original nonlinear gates and log rank diagnostics. Local reproduction passed after repair and rejected a positive violation. Same three arms, thresholds and budgets. No authorization for held-out evaluation, EM or H5B2.
+- **Completed and reviewed in §5.17.3.** Run from scratch in a new private directory. Preserve v1. Verify the identical panel SHA-256. Only the specific negative P parent error can trigger the exact interval replay. Require nonpositive exact upper bound on an original branch. Retain all original nonlinear gates and log rank diagnostics. Local reproduction passed after repair and rejected a positive violation. Same three arms, thresholds and budgets. No authorization for held-out evaluation, EM or H5B2.
 - Return only `H5B1_Coding_Return_R1.zip` and its SHA-256 under `transfer/H5B1/`. P0_UNTESTED=true.
+
+### 5.17.3 H5B1 R1 review · 2026-12-17
+
+[Return](./H5B1/H5B1_Coding_Return_R1.zip) · [SHA-256](./H5B1/H5B1_Coding_Return_R1.zip.sha256) · [Review](./H5B1/H5B1_R1_Review_CN.md) · [Return commit a02257c](https://github.com/Lord-Valeska/chromocon/commit/a02257cb469933d4a97327c3e6ebe82b3949e248). ZIP SHA-256 `8751fe1ca04ff66b584575a00ecba0a29e6b77ad6359f32b5ec1c095bebc0aed`.
+
+- **H5B1_COMPLETE / PILOT_ACCEPTED_MOVES** in 10,427.24 seconds. Independent checks passed on the archives, 72 numerical checks, six H locks, 18 final deltas, spline displacements and recorded gate decisions. Exact parent replay cleared the P blocker without relaxing any cap. No full server rerun by the reviewer.
+- REAL, SHIFT, FREE reached H on 2, 2, 0 gaps, refined on 2, 2, 0 and committed on 2, 1, 0 independent trials. Final gap mean displacements including zeros were 0.100868, 0.060894 and 0 μm. Both REAL accepts were chr21 copy 1. At slot 1 the shifted move rolled back after D. Trans accounted for 93.5% of the first real H gain there. At slot 3 both maps chose the same motion within roundoff even before D.
+- Slot 0 failed the Vlocal dual-length rank test. Of 22 REAL proposals 19 violated nuclear history, one failed N and two passed. All six REAL radii failed nuclear history at each of slots 2, 4, 5. FREE had physical endpoints at slot 5. No localization claim. P0 and true spatial benefit remain UNTESTED.
+
+### 5.18 H5B2 nuclear witness feedback · 2026-12-17
+
+[Coding execution ZIP](./H5B2/H5B2_Coding_Execution_v1.zip) · [SHA-256](./H5B2/H5B2_Coding_Execution_v1.zip.sha256). ZIP SHA-256 `94bd39b036abc2c9b54937248e19f440fb9ab869323bb616200b82aa1e604034`. Transfer input `a02257cb469933d4a97327c3e6ebe82b3949e248`. Frozen main `95682e82ab669b35b3ce7dcbc0f92258bb8667b1`.
+
+- **Issued to Coding Agent, awaiting return.** Run once from a new directory. Keep R1 panel, seeded arms, H then D, LP counts, original Step0, continuous history envelope, copy lengths including both Vlocal lengths, all other original gates and joint rollback. At each nuclear rejection with witnesses, exchange the failed sites and interval endpoints and midpoints into the next smaller radius at the same parent. Never share new rows between arms or parents.
+- Report all six gaps and focus on physical certification, H acceptance, D refinement and final acceptance at slots 2, 4, 5. Report losses at slots 1 and 3. Record effective new rows, real versus shifted motion, and shared group versus within-group projected gradients by domain. The highest recovered stage alone does not establish net benefit or spatial accuracy.
+- CPU only, single thread, 18 h total. Return only `H5B2_Coding_Return_v1.zip` and its SHA-256 in `transfer/H5B2/`. No outcome or held-out access, EM, production adoption or subsequent task. Preserve future frozen Q4, ALL and Q1–3 targets.
 
 ## 6. Agent and hardware protocol
 
