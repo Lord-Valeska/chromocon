@@ -1,6 +1,6 @@
 # Chromocon — Research status
 
-**Last updated:** 2026-12-18 | **Scope:** post-DAPI research handoff, not a new official scientific contract.
+**Last updated:** 2026-12-19 | **Scope:** post-DAPI research handoff, not a new official scientific contract.
 
 **Read first:** This file is the entry point for a new ChatGPT conversation or agent handoff. Read this file, then the specific pinned contracts or result members required for the current question. Do not load all historical chats, ZIPs, or source trees by default. Scientific changes and production adoption require user approval. Distinguish agent execution status, scientific verdict, and official release status.
 
@@ -30,8 +30,9 @@
 - **Prior blocker (2026-12-17).** [H5B1 v1 blocker](./H5B1/H5B1_v1_Review_CN.md), §5.17.1. Slot 0 stopped at LOCAL_RANK in all arms. Slot 1 stopped at parent P budget construction. Incomplete panel, UNRESOLVED.
 - **First paired pilot (2026-12-17).** [H5B1 R1](./H5B1/H5B1_R1_Review_CN.md), §5.17.3. Execution accepted. REAL 2/6, SHIFT 1/6, FREE 0/6 final. Only slot 1 distinguished the two maps. No held-out gain tested.
 - **Witness feedback review (2026-12-18).** [H5B2](./H5B2/H5B2_Review_CN.md), §5.18.1. Execution accepted. REAL retained slots 1 and 3 and added slot 5 with mean movement 0.006646 μm. No held-out gain tested.
-- **Latest review (2026-12-18).** [H5B3](./H5B3/H5B3_Review_CN.md), §5.19.1. Execution accepted. One corrected REAL proposal passed H and rolled back. All 18 final deltas exactly match H5B2.
-- **Active task (2026-12-18).** [H5B4](./H5B4/H5B4_Coding_Execution_v1.zip), §5.20. Compare FULL and WITHIN proposal gradients for real and shifted Hi-C with a seeded FREE control. Keep full H scoring, DAPI and all physical gates. No held-out or outcome access.
+- **Nuclear correction review (2026-12-18).** [H5B3](./H5B3/H5B3_Review_CN.md), §5.19.1. Execution accepted. One corrected REAL proposal passed H and rolled back. All 18 final deltas exactly match H5B2.
+- **Latest review (2026-12-19).** [H5B4](./H5B4/H5B4_Review_CN.md), §5.20.1. One unanchored chr21 copy explains the increase in movement. Spatial error reduction remains untested.
+- **Active task (2026-12-19).** [H5B5](./H5B5/H5B5_Coding_Execution_v1.zip), §5.21. Twelve new cells, four per FIT stratum. Five primary arms and isolated matched-radius diagnostics. No held-out access or production changes.
 
 ## 2. Frozen foundations and non-negotiable requirements
 
@@ -467,9 +468,25 @@ The read-only audit used the [frozen H4AJ packages](https://github.com/Lord-Vale
 
 [Coding execution ZIP](./H5B4/H5B4_Coding_Execution_v1.zip) · [SHA-256](./H5B4/H5B4_Coding_Execution_v1.zip.sha256). ZIP SHA-256 `029b03631d871029df83e1fc75d4e9b12013c644e408dc67f23dcd9d78ee24d7`. Transfer input `a6affdfa7404afd29c2264c30a1f1fd87bf38ae8`. Frozen main `95682e82ab669b35b3ce7dcbc0f92258bb8667b1`.
 
-- **Issued to Coding Agent, awaiting return.** Five independent arms per fixed FIT gap, ordered REAL_FULL, SHIFT_FULL, FREE, REAL_WITHIN, SHIFT_WITHIN. WITHIN subtracts the gradient of the JS group mass term from the native-pair JS gradient in each domain. No new scoring term. Keep the original complete map for each arm's H gate and retention, H5B3 witness feedback and repair budget, DAPI and joint replay. Lock all five H outcomes before D intensity. No selection across arms.
+- **Completed and reviewed in §5.20.1.** Five independent arms per fixed FIT gap, ordered REAL_FULL, SHIFT_FULL, FREE, REAL_WITHIN, SHIFT_WITHIN. WITHIN subtracts the gradient of the JS group mass term from the native-pair JS gradient in each domain. No new scoring term. Keep the original complete map for each arm's H gate and retention, H5B3 witness feedback and repair budget, DAPI and joint replay. Lock all five H outcomes before D intensity. No selection across arms.
 - Compare physically certified candidates at common radii, selected H and final states separately. Retain all six slots, including zero moves. Report paired displacement and acceptance differences, interactions, original losses and full-copy grid counts. Replay the three unchanged controls via a single frozen digest only after all slots are sealed. Do not infer spatial accuracy from displacement or H scores. Preserve frozen Q4, ALL and Q1–3 targets.
 - Fresh extraction, synthetic five-arm flow with simulated D, counterexamples to within-only acceptance, derivative checks and replay-drift checks passed locally. Only the original server can run the real panel. CPU only, 18 h total, 3 h per slot. Return only `H5B4_Coding_Return_v1.zip` and its checksum in `transfer/H5B4/`. No held-out or previous outcome access, EM, production adoption or follow-up authorization.
+
+### 5.20.1 H5B4 review · 2026-12-19
+
+[Return](./H5B4/H5B4_Coding_Return_v1.zip) · [SHA-256](./H5B4/H5B4_Coding_Return_v1.zip.sha256) · [Review](./H5B4/H5B4_Review_CN.md) · [Return commit d708ee7](https://github.com/Lord-Valeska/chromocon/commit/d708ee730ff8ec1ad8666b16a31d7cb743b658ce). ZIP SHA-256 `53996b510a0d52c003af4640e42b281c70acd6fe11b04159016b484267215f88`.
+
+- **H5B4_COMPLETE / WITHIN_DISTINCT_BOTH_FINAL**, 22,146.99 s. Original three arms reproduced exactly. Checked receipts, gating, 37 certified H proposals, spline displacements and paired summaries. Full server computation was not repeated.
+- REAL_WITHIN accepted 2/6 versus REAL_FULL 3/6. Mean net movement rose from 0.101976 to 0.195606 μm. Omitting slot 1 gives 0.074402 versus 0.073073 μm respectively for FULL and WITHIN. At unanchored fov016/cell008 chr21 copy 1, REAL_WITHIN moved 0.808271 μm, with translation accounting for 69.5% of mean squared displacement. The largest positive contribution to the final H change came from trans. The two WITHIN arms locked at different radii and only REAL_WITHIN needed a successful correction there.
+- Slot 3 was the sole four-way common radius case. The real arm barely changed. The shifted arm accounted for the different direction. Six certified REAL_WITHIN proposals in slots 4 and 5 improved the within component but worsened full H. Retain all full-objective gates. P0 and true spatial gain remain untested.
+
+### 5.21 H5B5 stratified blind replication · 2026-12-19
+
+[Coding execution ZIP](./H5B5/H5B5_Coding_Execution_v1.zip) · [SHA-256](./H5B5/H5B5_Coding_Execution_v1.zip.sha256). ZIP SHA-256 `ae5622162f63a4a3d17a7548186752acbf65786bdcea98e078e67992f2e44851`. Transfer source `d708ee730ff8ec1ad8666b16a31d7cb743b658ce`. Panel SHA-256 `f6cae51522c3e143ea9964fec29fac79da67e2ccee45e098767d5c9cf83aea95`.
+
+- **Issued to Coding Agent, awaiting return.** Exclude the six previous cells. Lock four unanchored copies, four ≥20 Mb internal gaps and four ≥20 Mb terminal gaps by FIT only. Each cell appears once. All four sampled unanchored copies carry QC copy index 1. No inference by parental origin. Five primary arms retain H5B4 first-pass selection, physical certificates, full H gates, DAPI refinement and rollback.
+- After locking H, repeat the four guided arms independently at 0.90, 0.45 and 0.20 μm before DAPI. Store separate certified deltas. Check the shared prefix and forbid any diagnostic candidate from entering D. Report translation, centered RMS, paired differences and leave-one-cell-out sensitivity by stratum. Count REAL_WITHIN final gap mean ≥0.50 μm in at least two cells per category (unanchored or pooled anchored) as descriptive repeat motion only.
+- CPU only, single thread, 48 h total and 5 h per slot. Return only `H5B5_Coding_Return_v1.zip` and its checksum in `transfer/H5B5/`. No held-out identities, coordinates, historic outcome tables, EM, adoption or follow-up. Future authorization and a frozen policy are required for evaluation of the fixed 284 high-error Q4 loci among 1,137 autosomal held-out loci, with cell-balanced Q4 ≥+0.50 μm, ALL ≥+0.10 μm and Q1–3 ≥−0.05 μm.
 
 ## 6. Agent and hardware protocol
 
