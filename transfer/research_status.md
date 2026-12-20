@@ -1,6 +1,6 @@
 # Chromocon — Research status
 
-**Last updated:** 2026-12-20 | **Scope:** post-DAPI research handoff, not a new official scientific contract.
+**Last updated:** 2026-12-21 | **Scope:** post-DAPI research handoff, not a new official scientific contract.
 
 **Read first:** This file is the entry point for a new ChatGPT conversation or agent handoff. Read this file, then the specific pinned contracts or result members required for the current question. Do not load all historical chats, ZIPs, or source trees by default. Scientific changes and production adoption require user approval. Distinguish agent execution status, scientific verdict, and official release status.
 
@@ -34,8 +34,9 @@
 - **Proposal review (2026-12-19).** [H5B4](./H5B4/H5B4_Review_CN.md), §5.20.1. One unanchored chr21 copy explains the increase in movement. Spatial error reduction remains untested.
 - **Stratified review (2026-12-20).** [H5B5](./H5B5/H5B5_Review_CN.md), §5.21.1. No repeated large REAL_WITHIN motion. REAL_FULL and SHIFT_FULL accepted the same nine slots. Spatial gains still untested.
 - **Development evaluation (2026-12-20).** [H5B6](./H5B6/H5B6_Review_CN.md), §5.22.1. REAL_FULL improved one of 284 Q4 rows and moved none of the 101 rows above 3 μm. Sparse target missed. The one-time development evaluation is closed.
-- **Latest review (2026-12-20).** [H5B7A](./H5B7A/H5B7A_Review_CN.md), §5.23.1. Execution accepted with NUMERICAL_LIMITS. Two REAL_FULL copies showed multi-gap motion. Pooled coverage at 0.10 μm trailed the longest-gap arm. Real gain untested.
-- **Active task (2026-12-20).** [H5B7B](./H5B7B/H5B7B_Coding_Execution_v1.zip), §5.24. Compare 5 s and 30 s LP budgets on identical freshly frozen matrices and separately on full optimization paths. Same six copies and four arms, unchanged physical gates. No held-out access or production changes.
+- **Multi-gap pilot (2026-12-20).** [H5B7A](./H5B7A/H5B7A_Review_CN.md), §5.23.1. Execution accepted with NUMERICAL_LIMITS. Two REAL_FULL copies showed multi-gap motion. Pooled coverage at 0.10 μm trailed the longest-gap arm. Real gain untested.
+- **Latest review (2026-12-21).** [H5B7B](./H5B7B/H5B7B_Review_CN.md), §5.24.1. Execution accepted with NUMERICAL_LIMITS. Nominal 5 s and 30 s paths both moved all eight chr5 cores. A critical nominal 5 s call took 24.926 s, leaving the strict-budget comparison unresolved.
+- **Active task (2026-12-21).** [H5B7C](./H5B7C/H5B7C_Coding_Execution_v1.zip), §5.25. Enforce strict admission deadlines on the 139 original H5B7B matrices, then run both four-arm paths on chr5 copy 0 in fov020/cell006 only. No held-out access or production changes.
 
 ## 2. Frozen foundations and non-negotiable requirements
 
@@ -535,9 +536,25 @@ The read-only audit used the [frozen H4AJ packages](https://github.com/Lord-Vale
 
 [Coding execution ZIP](./H5B7B/H5B7B_Coding_Execution_v1.zip) · [SHA-256](./H5B7B/H5B7B_Coding_Execution_v1.zip.sha256). ZIP SHA-256 `6deb3aaa3bf9c60e04300d5b58486b95de5557c1578bec890d999ae73273c326`. Transfer source `0c5bd8e1b935a559deb10133b1a3ca54f93e26bc`. Fixed H5B7A panel SHA-256 `4dbb369a27caeca0c2e7617017cd4d74038b20721bce1d07f07b180728f2a30f`.
 
-- **Issued to Coding Agent, awaiting return.** One fresh 5 s path across all six slots and four arms captures every issued primary and correction LP. Replay all captured inputs at both limits, alternating order and verifying raw and scaled digests. Count solved, certified locally infeasible and unresolved transitions, including regressions and repeatability at 5 s. Historical H5B7A matrix identity is unavailable.
+- **Completed and reviewed in §5.24.1.** One fresh 5 s path across all six slots and four arms captures every issued primary and correction LP. Replay all captured inputs at both limits, alternating order and verifying raw and scaled digests. Count solved, certified locally infeasible and unresolved transitions, including regressions and repeatability at 5 s. Historical H5B7A matrix identity is unavailable.
 - Run the independent 30 s path from the same Step0. Only solver time constants change in the research copy, with 4 vs 24 s for correction attempts within 5 vs 30 s total per LP. Preserve all solver, KKT, nuclear history, length, FIT, full H and DAPI gates. No geometry from the matrix replay may enter either path. Trace newly solved cases only where the full path reaches an identical LP.
 - Report matrix verdict, independent REAL_FULL pooled ≥0.10 μm grid-count difference, copy-equal coverage, other arms and numerical limits separately. NUMERICAL_LIMITS takes precedence over descriptive motion on the 30 s path. No inference of true gain. P0_UNTESTED=true. One CPU thread, zero GPUs, 48 h total, 5 h per slot per full path. Return only `H5B7B_Coding_Return_v1.zip` and checksum under `transfer/H5B7B/`. Keep matrices private, preserve all sites. No held-out data, EM, main changes or follow-up authorization.
+
+### 5.24.1 H5B7B review · 2026-12-21
+
+[Review in Chinese](./H5B7B/H5B7B_Review_CN.md) · [Return](./H5B7B/H5B7B_Coding_Return_v1.zip) · [Checksum](./H5B7B/H5B7B_Coding_Return_v1.zip.sha256). Return commit `ffc0d300a486073d02d62010030756271a1309c9`, ZIP SHA-256 `7d73aa599c1994fbd4b28a16997b2edcae3b978bc8b9dde9373930717c93d06a`.
+
+- **H5B7B_COMPLETE / NUMERICAL_LIMITS.** On 139 frozen LPs, unresolved calls declined from 20 to 7. Nine became solved and six obtained local infeasibility certificates. Two earlier certificates were not recovered. Independent REAL_FULL paths both reached 14 of 28 active cores and the identical 1,118 of 2,567 grid points at ≥0.10 μm. No new held-out evidence.
+- **Timing qualification.** Slot 5, chr5, copy 0, radius 0.20 μm, correction event 115 returned a usable solution after 24.926 s on the nominal 5 s path. It failed in the 5 s matrix replay and solved in 5.590 s in the 30 s replay. All eight cores moved and 616 grid points crossed 0.10 μm on both paths. Strict 5 s equivalence is unproven. Other unresolved cases included chr18 KKT checks and chr12 length restoration.
+- Review checked 566 solver records and replayed all final displacements. Raw private matrices and original absolute controls stayed on the server. Preserve the H5B7B work/private_lp directory for H5B7C. P0_UNTESTED=true, real_gain=UNTESTED.
+
+### 5.25 H5B7C strict LP deadlines and chr5 confirmation · 2026-12-21
+
+[Coding execution ZIP](./H5B7C/H5B7C_Coding_Execution_v1.zip) · [SHA-256](./H5B7C/H5B7C_Coding_Execution_v1.zip.sha256). ZIP SHA-256 `1dc6f070a899445922be25bd46dca0f0528194f78beff3d302affc76ef899bc5`. Transfer source `ffc0d300a486073d02d62010030756271a1309c9`. Frozen LP manifest SHA-256 `9d485fb0625070bdf637382ea16745bed91790949d583d58ab7b23c9deaf0d81`.
+
+- **Issued to Coding Agent, awaiting return.** Read the original 139 private H5B7B matrices by pinned archive, input and scaled hashes. Two passes reverse the order for every matrix, 556 solver calls. Each uses an isolated worker. Parent admission requires receipt strictly before 5/30 s for primary steps and infeasibility certificates, 4/24 s for correction steps. Reject late results and terminate outstanding workers at the total deadline.
+- Only slot 5 gets fresh geometry. From the same Step0, run all four arms once at each limit with unchanged FIT, physical, KKT, length, nuclear history, full H and DAPI gates. Report matrix transitions, timing, eight-core motion and event-115 confirmation separately. Confirmation requires two successful 30 s replays, matching event 115 actually selected and retained, and all eight REAL_FULL cores ≥0.10 μm at the accepted final state. Report residual numerical limits separately with priority in science status. No generalization from this one copy.
+- One CPU thread, zero GPUs, 48 h total and 5 h per full path. Return only `H5B7C_Coding_Return_v1.zip` and checksum under `transfer/H5B7C/`. Preserve previous sites and keep matrices private. No held-out data, outcome tables, EM, production changes or further tasks authorized.
 
 ## 6. Agent and hardware protocol
 
