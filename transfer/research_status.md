@@ -33,8 +33,9 @@
 - **Nuclear correction review (2026-12-18).** [H5B3](./H5B3/H5B3_Review_CN.md), §5.19.1. Execution accepted. One corrected REAL proposal passed H and rolled back. All 18 final deltas exactly match H5B2.
 - **Proposal review (2026-12-19).** [H5B4](./H5B4/H5B4_Review_CN.md), §5.20.1. One unanchored chr21 copy explains the increase in movement. Spatial error reduction remains untested.
 - **Stratified review (2026-12-20).** [H5B5](./H5B5/H5B5_Review_CN.md), §5.21.1. No repeated large REAL_WITHIN motion. REAL_FULL and SHIFT_FULL accepted the same nine slots. Spatial gains still untested.
-- **Latest review (2026-12-20).** [H5B6](./H5B6/H5B6_Review_CN.md), §5.22.1. REAL_FULL improved one of 284 Q4 rows and moved none of the 101 rows above 3 μm. Sparse target missed. The one-time development evaluation is closed.
-- **Active task (2026-12-20).** [H5B7A](./H5B7A/H5B7A_Coding_Execution_v1.zip), §5.23. Joint optimization across eligible gaps of one copy with 45 other copies fixed. Blind motion and cost pilot only. No held-out access, multi-copy updates or production changes.
+- **Development evaluation (2026-12-20).** [H5B6](./H5B6/H5B6_Review_CN.md), §5.22.1. REAL_FULL improved one of 284 Q4 rows and moved none of the 101 rows above 3 μm. Sparse target missed. The one-time development evaluation is closed.
+- **Latest review (2026-12-20).** [H5B7A](./H5B7A/H5B7A_Review_CN.md), §5.23.1. Execution accepted with NUMERICAL_LIMITS. Two REAL_FULL copies showed multi-gap motion. Pooled coverage at 0.10 μm trailed the longest-gap arm. Real gain untested.
+- **Active task (2026-12-20).** [H5B7B](./H5B7B/H5B7B_Coding_Execution_v1.zip), §5.24. Compare 5 s and 30 s LP budgets on identical freshly frozen matrices and separately on full optimization paths. Same six copies and four arms, unchanged physical gates. No held-out access or production changes.
 
 ## 2. Frozen foundations and non-negotiable requirements
 
@@ -517,10 +518,26 @@ The read-only audit used the [frozen H4AJ packages](https://github.com/Lord-Vale
 
 [Coding execution ZIP](./H5B7A/H5B7A_Coding_Execution_v1.zip) · [SHA-256](./H5B7A/H5B7A_Coding_Execution_v1.zip.sha256). ZIP SHA-256 `1d374640c04eefab2878246d623136fc5dd62d23ad5431d329570e03138fdbbe`. Transfer source `5abed6fe7e23f56deb9a81b6f7d8590d5564d317`. Panel SHA-256 `4dbb369a27caeca0c2e7617017cd4d74038b20721bce1d07f07b180728f2a30f`.
 
-- **Issued to Coding Agent, awaiting return.** FIT-only panel of six copies in six cells, two each with 2, 4 and 8 eligible gaps, 28 gaps total. Two Vlocal cases. Exclude the twelve prior H5B5 target copies. From independent frozen Step0 states optimize one copy at a time. Other copies remain fixed but interactions and whole-cell imaging reflect its movement.
+- **Completed and reviewed in §5.23.1.** FIT-only panel of six copies in six cells, two each with 2, 4 and 8 eligible gaps, 28 gaps total. Two Vlocal cases. Exclude the twelve prior H5B5 target copies. From independent frozen Step0 states optimize one copy at a time. Other copies remain fixed but interactions and whole-cell imaging reflect its movement.
 - REAL_FULL, SHIFT_FULL and FREE use all eligible gaps jointly. REAL_SINGLE uses the longest eligible gap under the same solve limits. Preserve full near/far/trans H, H locks before DAPI refinement, FIT, per-copy length including both Vlocal scales, fixed banks, local caps and original continuous nuclear and physical certificates. Accept or roll back the entire trial. Require exact H and final reconstruction using sealed deltas and rounding residuals.
 - Report timing, LP counts, rejections, paired coverage and final displacement across the same domains. Count cores with mean displacement ≥0.10 μm over their central 20%. At least two such cores on at least two REAL_FULL copies yields MULTI_GAP_REPEATED, one copy yields MULTI_GAP_SINGLE, none yields MULTI_GAP_NOT_SEEN. NUMERICAL_LIMITS takes precedence. This tests motion only. No held-out identities, XYZ or outcome tables. P0_UNTESTED=true and real_gain=UNTESTED.
 - One CPU thread, zero GPUs, 48 h total and 5 h per slot. Return only `H5B7A_Coding_Return_v1.zip` and checksum in `transfer/H5B7A/`. No EM, follow-up, production adoption or main changes.
+
+### 5.23.1 H5B7A review · 2026-12-20
+
+[Review in Chinese](./H5B7A/H5B7A_Review_CN.md) · [Return](./H5B7A/H5B7A_Coding_Return_v1.zip) · [Checksum](./H5B7A/H5B7A_Coding_Return_v1.zip.sha256). Return commit `0c5bd8e1b935a559deb10133b1a3ca54f93e26bc`, ZIP SHA-256 `99209f15788bdee02d6b5e8942fa91bd67d125c5dbb0f7115fc1c906e07c6831`.
+
+- **H5B7A_COMPLETE / NUMERICAL_LIMITS.** Descriptive MULTI_GAP_REPEATED. REAL_FULL accepted 3/6, with 6/28 active cores on two copies. DAPI refinement took the ≥0.10 μm count from 187 to 502, adding 315 on chr16. REAL_SINGLE reached 560 of the same 2,567 grid points, SHIFT_FULL 848 and FREE 520. Copy-equal mean displacement favored joint real motion (0.1596 vs 0.0944 μm), but the sign reversed without chr21. No stable coverage advantage or demonstrated real-map specificity.
+- Of 39 nuclear correction LPs, 19 were unresolved. Fourteen of those timed out on every attempt. Four additional primary LP calls lacked a usable result with no attempt-level cause recorded. Length restoration and physical rejections remain separate issues. Both 8-gap REAL_FULL trials had no H step. No held-out XYZ or outcome tables opened, P0_UNTESTED=true and real_gain=UNTESTED.
+- Review replayed sealed displacement and coverage, validated H locks, hashes and recorded gates. Exact absolute-control recovery relies on server checks. Original LP matrices were not returned. The dated proposal in the review was subsequently approved as §5.24.
+
+### 5.24 H5B7B LP time budget and feasibility · 2026-12-20
+
+[Coding execution ZIP](./H5B7B/H5B7B_Coding_Execution_v1.zip) · [SHA-256](./H5B7B/H5B7B_Coding_Execution_v1.zip.sha256). ZIP SHA-256 `6deb3aaa3bf9c60e04300d5b58486b95de5557c1578bec890d999ae73273c326`. Transfer source `0c5bd8e1b935a559deb10133b1a3ca54f93e26bc`. Fixed H5B7A panel SHA-256 `4dbb369a27caeca0c2e7617017cd4d74038b20721bce1d07f07b180728f2a30f`.
+
+- **Issued to Coding Agent, awaiting return.** One fresh 5 s path across all six slots and four arms captures every issued primary and correction LP. Replay all captured inputs at both limits, alternating order and verifying raw and scaled digests. Count solved, certified locally infeasible and unresolved transitions, including regressions and repeatability at 5 s. Historical H5B7A matrix identity is unavailable.
+- Run the independent 30 s path from the same Step0. Only solver time constants change in the research copy, with 4 vs 24 s for correction attempts within 5 vs 30 s total per LP. Preserve all solver, KKT, nuclear history, length, FIT, full H and DAPI gates. No geometry from the matrix replay may enter either path. Trace newly solved cases only where the full path reaches an identical LP.
+- Report matrix verdict, independent REAL_FULL pooled ≥0.10 μm grid-count difference, copy-equal coverage, other arms and numerical limits separately. NUMERICAL_LIMITS takes precedence over descriptive motion on the 30 s path. No inference of true gain. P0_UNTESTED=true. One CPU thread, zero GPUs, 48 h total, 5 h per slot per full path. Return only `H5B7B_Coding_Return_v1.zip` and checksum under `transfer/H5B7B/`. Keep matrices private, preserve all sites. No held-out data, EM, main changes or follow-up authorization.
 
 ## 6. Agent and hardware protocol
 
