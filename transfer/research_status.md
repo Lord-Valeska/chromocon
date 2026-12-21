@@ -35,8 +35,9 @@
 - **Stratified review (2026-12-20).** [H5B5](./H5B5/H5B5_Review_CN.md), §5.21.1. No repeated large REAL_WITHIN motion. REAL_FULL and SHIFT_FULL accepted the same nine slots. Spatial gains still untested.
 - **Development evaluation (2026-12-20).** [H5B6](./H5B6/H5B6_Review_CN.md), §5.22.1. REAL_FULL improved one of 284 Q4 rows and moved none of the 101 rows above 3 μm. Sparse target missed. The one-time development evaluation is closed.
 - **Multi-gap pilot (2026-12-20).** [H5B7A](./H5B7A/H5B7A_Review_CN.md), §5.23.1. Execution accepted with NUMERICAL_LIMITS. Two REAL_FULL copies showed multi-gap motion. Pooled coverage at 0.10 μm trailed the longest-gap arm. Real gain untested.
-- **Latest review (2026-12-21).** [H5B7B](./H5B7B/H5B7B_Review_CN.md), §5.24.1. Execution accepted with NUMERICAL_LIMITS. Nominal 5 s and 30 s paths both moved all eight chr5 cores. A critical nominal 5 s call took 24.926 s, leaving the strict-budget comparison unresolved.
-- **Active task (2026-12-21).** [H5B7C](./H5B7C/H5B7C_Coding_Execution_v1.zip), §5.25. Enforce strict admission deadlines on the 139 original H5B7B matrices, then run both four-arm paths on chr5 copy 0 in fov020/cell006 only. No held-out access or production changes.
+- **LP budget review (2026-12-21).** [H5B7B](./H5B7B/H5B7B_Review_CN.md), §5.24.1. Execution accepted with NUMERICAL_LIMITS. Nominal 5 s and 30 s paths both moved all eight chr5 cores. A critical nominal 5 s call took 24.926 s, leaving the strict-budget comparison unresolved.
+- **Latest review (2026-12-21).** [H5B7C](./H5B7C/H5B7C_Review_CN.md), §5.25.1. Strict 30 s retained all eight chr5 cores. Strict 5 s retained none in REAL_FULL. The accepted 30 s motion came from H alone and only 1/728 grid points reached 0.20 μm. Numerical limits remain. Coordinate improvement is untested.
+- **Active task (2026-12-21).** [H5B7D](./H5B7D/H5B7D_Coding_Execution_v1.zip), §5.26. One blind four-arm run per cell on four previously untargeted cells with eight eligible gaps each. Strict 30 s LP and 24 s correction-step cutoffs. Require accepted REAL_FULL motion in all eight cores on at least three of four copies. No held-out access or subsequent stage authorized.
 
 ## 2. Frozen foundations and non-negotiable requirements
 
@@ -552,9 +553,26 @@ The read-only audit used the [frozen H4AJ packages](https://github.com/Lord-Vale
 
 [Coding execution ZIP](./H5B7C/H5B7C_Coding_Execution_v1.zip) · [SHA-256](./H5B7C/H5B7C_Coding_Execution_v1.zip.sha256). ZIP SHA-256 `1dc6f070a899445922be25bd46dca0f0528194f78beff3d302affc76ef899bc5`. Transfer source `ffc0d300a486073d02d62010030756271a1309c9`. Frozen LP manifest SHA-256 `9d485fb0625070bdf637382ea16745bed91790949d583d58ab7b23c9deaf0d81`.
 
-- **Issued to Coding Agent, awaiting return.** Read the original 139 private H5B7B matrices by pinned archive, input and scaled hashes. Two passes reverse the order for every matrix, 556 solver calls. Each uses an isolated worker. Parent admission requires receipt strictly before 5/30 s for primary steps and infeasibility certificates, 4/24 s for correction steps. Reject late results and terminate outstanding workers at the total deadline.
+- **Completed and reviewed in §5.25.1.** Read the original 139 private H5B7B matrices by pinned archive, input and scaled hashes. Two passes reverse the order for every matrix, 556 solver calls. Each uses an isolated worker. Parent admission requires receipt strictly before 5/30 s for primary steps and infeasibility certificates, 4/24 s for correction steps. Reject late results and terminate outstanding workers at the total deadline.
 - Only slot 5 gets fresh geometry. From the same Step0, run all four arms once at each limit with unchanged FIT, physical, KKT, length, nuclear history, full H and DAPI gates. Report matrix transitions, timing, eight-core motion and event-115 confirmation separately. Confirmation requires two successful 30 s replays, matching event 115 actually selected and retained, and all eight REAL_FULL cores ≥0.10 μm at the accepted final state. Report residual numerical limits separately with priority in science status. No generalization from this one copy.
 - One CPU thread, zero GPUs, 48 h total and 5 h per full path. Return only `H5B7C_Coding_Return_v1.zip` and checksum under `transfer/H5B7C/`. Preserve previous sites and keep matrices private. No held-out data, outcome tables, EM, production changes or further tasks authorized.
+
+### 5.25.1 H5B7C review · 2026-12-21
+
+[Review in Chinese](./H5B7C/H5B7C_Review_CN.md) · [Return](./H5B7C/H5B7C_Coding_Return_v1.zip) · [Checksum](./H5B7C/H5B7C_Coding_Return_v1.zip.sha256). Return commit `971b548341efff9b39dbf118ace2891dbdddfed6`, ZIP SHA-256 `862a368085f88e242b1b4f545f34bb04362ab01b6f2265c19dddff3cf8e8884a`.
+
+- **H5B7C_COMPLETE / NUMERICAL_LIMITS.** Both CONFIRMED_30 and EIGHT_RETAINED passed. Two order-reversed passes over 139 frozen matrices had zero within-budget status disagreements. Each pass left 23 unresolved at 5 s and 7 at 30 s. Event 115 timed out on all three strict short calls. Two replays and the new full path produced identical 30 s steps in 5.705, 5.697 and 5.740 s, all below the strict 24 s correction cutoff. There was one full geometry run per budget.
+- On fov020/cell006 chr5 copy 0, REAL_FULL retained 8/8 cores and 616/728 grid sites at ≥0.10 μm under 30 s, versus zero under 5 s. One grid site reached 0.20 μm and none reached 0.50 μm. Translation accounted for 0.36% of displacement energy. The H endpoint passed joint acceptance. Nuclear history rejected all D refinements. Reconstructed displacement splines gave a supplementary continuous core lower bound of 0.100906 μm.
+- At 30 s, SHIFT_FULL and FREE retained no active cores, REAL_SINGLE retained one and 192/728 grid sites at ≥0.10 μm. This measures motion on a single copy. Held-out coordinates and outcomes stayed closed. P0_UNTESTED=true and real_gain=UNTESTED.
+
+### 5.26 H5B7D blind eight-gap replication across cells · 2026-12-21
+
+[Coding execution ZIP](./H5B7D/H5B7D_Coding_Execution_v1.zip) · [SHA-256](./H5B7D/H5B7D_Coding_Execution_v1.zip.sha256). ZIP SHA-256 `16681d0eb7deff855e57677d1c734d9c48792b56a06eb769c195f47c2c83d075`. Based on transfer commit `971b548341efff9b39dbf118ace2891dbdddfed6`. Expected panel SHA-256 `4fecaf2bcc6dc222c55a65ab9fe82946e4ef8522a1ee64bf835fa58724fff0cf`.
+
+- **Issued to Coding Agent, awaiting return.** Exclude all 23 prior H5B target cells. FIT-only enumeration leaves 14 eligible copies in four of the five remaining cells. A fixed hash selects fov007/cell014 chr4 copy 1, fov015/cell011 chr3 copy 0, fov019/cell003 chr7 copy 1 and fov024/cell001 chr1 copy 0. All belong to the original developmental cohort and lack Vlocal.
+- Each arm starts independently from Step0. Only one copy can move. Preserve all length, FIT, nuclear history, physical and replay gates. Lock all H proposals before DAPI refinement. Apply strict LP deadlines of 30 s and 24 s for correction steps. No private matrix replay or timing sweep.
+- EIGHT_REPLICATED requires ≥3/4 REAL_FULL final acceptances with **all eight** gap cores each reaching ≥0.10 μm mean displacement across 33 samples in the central 20%. Count no-step and rollback outcomes as zero. Report numerical limits separately, retain 4 cells and 32 gaps per arm, and show paired differences against SHIFT_FULL, FREE and REAL_SINGLE with 0.10/0.20/0.50 μm grid coverage. A blocked run stays unresolved. No ranking by outcomes, multi-step extension, held-out evaluation or production adoption.
+- One CPU thread, zero GPUs, 48 h total, 5 h per cell including all four arms. Upload only `H5B7D_Coding_Return_v1.zip` and its checksum to `transfer/H5B7D/`. Preserve previous sites. Await independent review before any further work.
 
 ## 6. Agent and hardware protocol
 
