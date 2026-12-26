@@ -1,6 +1,6 @@
 # Chromocon — Research status
 
-**Last updated:** 2026-12-25 | **Scope:** post-DAPI research handoff, not a new official scientific contract.
+**Last updated:** 2026-12-26 | **Scope:** post-DAPI research handoff, not a new official scientific contract.
 
 **Read first:** This file is the entry point for a new ChatGPT conversation or agent handoff. Read this file, then the specific pinned contracts or result members required for the current question. Do not load all historical chats, ZIPs, or source trees by default. Scientific changes and production adoption require user approval. Distinguish agent execution status, scientific verdict, and official release status.
 
@@ -41,8 +41,8 @@
 - **Dynamic constraints review (2026-12-21).** [H5B7E](./H5B7E/H5B7E_Review_CN.md), §5.27.1. Dynamic LP improved resolution. Neither H5B7D nor H5B7E improved the single moved Q4 point at final acceptance. No >3 μm row was targeted. The H5B8A suggestion in the original review was superseded.
 - **Initial competition review (2026-12-22).** [H6A](./H6A/H6A_Review_CN.md), §5.28.1. Execution accepted. INSUFFICIENT_TAIL_COVERAGE. All 14 H assignments matched STATIC. Three Q4 and zero GT3 points moved at final acceptance.
 - **Pilot review (2026-12-23).** [H6B](./H6B/H6B_Review_CN.md), §5.29.1. One 3.993 μm certified final centroid shift. Zero held-out points in six target windows. Joint and static assignments matched. INSUFFICIENT_TAIL_COVERAGE.
-- **Latest review (2026-12-25).** [H6D](./H6D/H6D_Review_CN.md), §5.31.1. Execution accepted. DIRECTION_NOT_DEMONSTRATED. The small extreme-error subset warrants further study. Final mean error increased.
-- **Active task (2026-12-25).** [Adjusted H6E](./H6E/H6E_Coding_Execution_v1.zip), §5.32. Continuous 3D search with all CCMP gates intact. Measure actual ≥2, ≥3 and ≥4 μm reductions among initially high-error held-out points.
+- **Latest review (2026-12-26).** [H6E v1](./H6E/H6E_Review_CN.md), §5.32.1. MAIN_DRIFT after three local H barriers. Execution blocked, held-out error and direction untested.
+- **Active task (2026-12-26).** [H6E R1](./H6E/H6E_Coding_Execution_R1.zip), §5.33. Clean isolated rerun. Measure multi-micrometer held-out gains and harms among long moves rejected by the global Hi-C gate, with unchanged physics and final acceptance.
 - **Previous review (2026-12-24).** [H6C](./H6C/H6C_Review_CN.md), §5.30.1. Execution accepted, NO_ALLOCATION_CONTRAST. Of 39 core Q4 records, 11 moved and all worsened. All 8 moved GT3 records worsened. Pause expansion. See the newly approved directional test below.
 - **Standing user decision (2026-12-21).** Include held-out evaluation in every round. Freeze all predictions before opening measurements and report actual high-error changes in the same return. See §2.
 
@@ -681,10 +681,26 @@ The read-only audit used the [frozen H4AJ packages](https://github.com/Lord-Vale
 
 [Execution ZIP](./H6E/H6E_Coding_Execution_v1.zip) · [SHA-256](./H6E/H6E_Coding_Execution_v1.zip.sha256). Transfer parent `625745848482d0a4936e7eb3b88acb21e5bf4ab5`. ZIP SHA-256 `8b40643008dbdf77b9e0d47ea6d444b8ef57d9805f93c03ae4bace1c9ca5a28a`.
 
-- **Approved, awaiting execution.** Repeat the same metadata-only schedule to compare effect magnitudes on this internal development panel. Keep all 28 Step0 cells as background. Never use previous outcomes or held-out XYZ/errors for optimization, gating or scheduling. Separate independent single-copy interventions. Lock all H choices before D and all decisions before XYZ.
+- **Blocked and reviewed in §5.32.1.** Repeat the same metadata-only schedule to compare effect magnitudes on this internal development panel. Keep all 28 Step0 cells as background. Never use previous outcomes or held-out XYZ/errors for optimization, gating or scheduling. Separate independent single-copy interventions. Lock all H choices before D and all decisions before XYZ.
 - Eight paths per supported slot pair TRUE and MATCH across sliding, turning, bending with coordinated flanks, and far deformation. Continuous target optimization from 2/4/6/8/9 μm seeds, controlled by a 9 μm control-point displacement budget. Record all certified advances. Up to ten shared H candidates undergo full observation checks. Keep the original per-copy lengths including Vlocal full and coarse, FIT, N/P/L/F, local caps, steric grid, frozen banks, and continuous nuclear history with Bernstein certificates. No history reset or physical trade-offs. Primary F rolls back failed first choices. Prelocked fallback is secondary.
 - Primary endpoint is the actual reduction in fixed-copy Z-aware error in GT4 core records. Count ≥2/3/4 μm gains and losses, distinct cells, GT5, GT3, Q4, disjoint bands, off-window effects, matched controls and full-panel safety. Separate displacement, best observed path, candidate selection, DAPI and final gate losses. A favorable development signal requires ≥2 μm final gains in at least two cells plus the predefined magnitude, control, safety and numerical checks in SPEC_CN.md. No inference of physical impossibility from a search failure.
-- Offline, synthetic physics with shortened paths and simulated DAPI, metadata isolation and mock 1,176-row evaluation checks only. Real outcomes pending. CPU only, up to three single-thread workers, 240 hours total, original strict 30/24 s LP timing. Return only `H6E_Coding_Return_v1.zip` and its checksum under `transfer/H6E/`. No subsequent stage or main changes. P0_UNTESTED=true.
+- Offline, synthetic physics with shortened paths and simulated DAPI, metadata isolation and mock 1,176-row evaluation checks only. See §5.32.1 for the return. CPU only, up to three single-thread workers, 240 hours total, original strict 30/24 s LP timing. Return only `H6E_Coding_Return_v1.zip` and its checksum under `transfer/H6E/`. No subsequent stage or main changes. P0_UNTESTED=true.
+
+### 5.32.1 H6E v1 review · 2026-12-26
+
+[Review in Chinese](./H6E/H6E_Review_CN.md) · [Return](./H6E/H6E_Coding_Return_v1.zip) · [Checksum](./H6E/H6E_Coding_Return_v1.zip.sha256). Return commit `7ca4795f594cd1bf9ef32c4c51d7497dcd9ef48c`. SHA-256 `c20fc0badbca0d43b16490a6bc4488bcb61cb63480ff10213f3d73641503fce3`.
+
+- **H6E_BLOCKED / UNRESOLVED.** The H worker reported MAIN_DRIFT after g00. Initial and final workspace digests differed. The changed files cannot be identified from the return. Remote main unchanged. Three group barriers, 12 of 53 slots, no global H seal, no D, no XYZ access or outcome tables. The 62 scheduled core records are coverage only. Scientific gain and direction are untested.
+- The review replayed 343 advances, 102 banked alternatives, 792 choices and 1,141 LP event links. In seven of twelve slots core peak displacement reached ≥3 μm. Two TRUE first choices reached this distance, one passed the original global H gate. Four banked candidates reached ≥4 μm. Two had local support only and two passed the global gate only. Displacement alone cannot establish improvement. Treat partial evidence as conditional on the unverified workspace.
+
+### 5.33 H6E R1 isolated execution and locked veto analysis · 2026-12-26
+
+[Execution ZIP](./H6E/H6E_Coding_Execution_R1.zip) · [SHA-256](./H6E/H6E_Coding_Execution_R1.zip.sha256). Parent `7ca4795f594cd1bf9ef32c4c51d7497dcd9ef48c`. ZIP SHA-256 `2b41ee28f094254a6c779671a78f3dcf43dcd230319f06a89faefc03e729f189`.
+
+- **Approved, awaiting execution.** Fresh isolated main at `95682e82ab669b35b3ce7dcbc0f92258bb8667b1`. No reuse of v1 artifacts. Verify frozen assets, source identities, protected input inventory, per-group drift and H/D checkpoint digests. Resume only a verified external interruption of this R1 before freeze. Block on drift. Keep old evidence intact.
+- Unchanged metadata-only schedule, Step0 and FIT, Vlocal and full per-copy contour lengths, local arc caps, original N/P/L/F, steric grid, frozen history envelope and continuous Bernstein checks. Same search, scoring, controls, DAPI refinement, whole-map acceptance, rollback and primary verdict as §5.32. All groups freeze before opening XYZ. This is internal development evaluation. P0_UNTESTED=true.
+- Primary additional question concerns GT4 and GT5 core held-out records with actual H displacement ≥3 μm at that locus, plus ≥2 and ≥4 sensitivity. Count Z-aware gains and losses ≥2, ≥3 and ≥4 μm for globally vetoed H candidates, the vetoed TRUE first choice, passed H candidates and all four local support × global pass combinations. Separate candidate-record counts, unique points and distinct cells, paired opportunities, D preservation and true F. Explicitly distinguish any available gain from a selected gain. The diagnostic cannot override any gate.
+- Local checks passed for the extracted package, unchanged protected sources, synthetic isolation and drift detection, checkpoint recovery and tampering, four-way attribution and mock scoring of 1,176 records. Real outcomes pending. CPU only, up to three single-thread workers, 240 h total including interruption, original 30/24 s LP limits. Return only `H6E_Coding_Return_R1.zip` and its SHA-256 sidecar to `transfer/H6E/` on `transfer/research-state`. No main edits or further stage.
 
 ## 6. Agent and hardware protocol
 
