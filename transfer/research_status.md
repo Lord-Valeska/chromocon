@@ -41,8 +41,8 @@
 - **Dynamic constraints review (2026-12-21).** [H5B7E](./H5B7E/H5B7E_Review_CN.md), §5.27.1. Dynamic LP improved resolution. Neither H5B7D nor H5B7E improved the single moved Q4 point at final acceptance. No >3 μm row was targeted. The H5B8A suggestion in the original review was superseded.
 - **Initial competition review (2026-12-22).** [H6A](./H6A/H6A_Review_CN.md), §5.28.1. Execution accepted. INSUFFICIENT_TAIL_COVERAGE. All 14 H assignments matched STATIC. Three Q4 and zero GT3 points moved at final acceptance.
 - **Pilot review (2026-12-23).** [H6B](./H6B/H6B_Review_CN.md), §5.29.1. One 3.993 μm certified final centroid shift. Zero held-out points in six target windows. Joint and static assignments matched. INSUFFICIENT_TAIL_COVERAGE.
-- **Latest review (2026-12-26).** [H6E v1](./H6E/H6E_Review_CN.md), §5.32.1. MAIN_DRIFT after three local H barriers. Execution blocked, held-out error and direction untested.
-- **Active task (2026-12-26).** [H6E R1](./H6E/H6E_Coding_Execution_R1.zip), §5.33. Clean isolated rerun. Measure multi-micrometer held-out gains and harms among long moves rejected by the global Hi-C gate, with unchanged physics and final acceptance.
+- **Latest review (2026-12-26).** [H6E R1 return](./H6E/H6E_Coding_Return_R1.zip), §5.33.1. Blocked at image staging, no H or D solves and no held-out access.
+- **Engineering correction (2026-12-26).** [H6E R2](./H6E/H6E_Coding_Execution_R2.zip), §5.33.2. Prepared for a fresh run. The research question and all scientific gates remain as in §5.33.
 - **Previous review (2026-12-24).** [H6C](./H6C/H6C_Review_CN.md), §5.30.1. Execution accepted, NO_ALLOCATION_CONTRAST. Of 39 core Q4 records, 11 moved and all worsened. All 8 moved GT3 records worsened. Pause expansion. See the newly approved directional test below.
 - **Standing user decision (2026-12-21).** Include held-out evaluation in every round. Freeze all predictions before opening measurements and report actual high-error changes in the same return. See §2.
 
@@ -697,10 +697,23 @@ The read-only audit used the [frozen H4AJ packages](https://github.com/Lord-Vale
 
 [Execution ZIP](./H6E/H6E_Coding_Execution_R1.zip) · [SHA-256](./H6E/H6E_Coding_Execution_R1.zip.sha256). Parent `7ca4795f594cd1bf9ef32c4c51d7497dcd9ef48c`. ZIP SHA-256 `2b41ee28f094254a6c779671a78f3dcf43dcd230319f06a89faefc03e729f189`.
 
-- **Approved, awaiting execution.** Fresh isolated main at `95682e82ab669b35b3ce7dcbc0f92258bb8667b1`. No reuse of v1 artifacts. Verify frozen assets, source identities, protected input inventory, per-group drift and H/D checkpoint digests. Resume only a verified external interruption of this R1 before freeze. Block on drift. Keep old evidence intact.
+- **Blocked during isolation, see §5.33.1.** Fresh isolated main at `95682e82ab669b35b3ce7dcbc0f92258bb8667b1`. No reuse of v1 artifacts. Verify frozen assets, source identities, protected input inventory, per-group drift and H/D checkpoint digests. Resume only a verified external interruption of this R1 before freeze. Block on drift. Keep old evidence intact.
 - Unchanged metadata-only schedule, Step0 and FIT, Vlocal and full per-copy contour lengths, local arc caps, original N/P/L/F, steric grid, frozen history envelope and continuous Bernstein checks. Same search, scoring, controls, DAPI refinement, whole-map acceptance, rollback and primary verdict as §5.32. All groups freeze before opening XYZ. This is internal development evaluation. P0_UNTESTED=true.
 - Primary additional question concerns GT4 and GT5 core held-out records with actual H displacement ≥3 μm at that locus, plus ≥2 and ≥4 sensitivity. Count Z-aware gains and losses ≥2, ≥3 and ≥4 μm for globally vetoed H candidates, the vetoed TRUE first choice, passed H candidates and all four local support × global pass combinations. Separate candidate-record counts, unique points and distinct cells, paired opportunities, D preservation and true F. Explicitly distinguish any available gain from a selected gain. The diagnostic cannot override any gate.
-- Local checks passed for the extracted package, unchanged protected sources, synthetic isolation and drift detection, checkpoint recovery and tampering, four-way attribution and mock scoring of 1,176 records. Real outcomes pending. CPU only, up to three single-thread workers, 240 h total including interruption, original 30/24 s LP limits. Return only `H6E_Coding_Return_R1.zip` and its SHA-256 sidecar to `transfer/H6E/` on `transfer/research-state`. No main edits or further stage.
+- Local checks passed for the extracted package, unchanged protected sources, synthetic isolation and drift detection, checkpoint recovery and tampering, four-way attribution and mock scoring of 1,176 records. No R1 scientific outcomes. CPU only, up to three single-thread workers, 240 h total including interruption, original 30/24 s LP limits. Return only `H6E_Coding_Return_R1.zip` and its SHA-256 sidecar to `transfer/H6E/` on `transfer/research-state`. No main edits or further stage.
+
+### 5.33.1 H6E R1 return review · 2026-12-26
+
+[Return](./H6E/H6E_Coding_Return_R1.zip) · [SHA-256](./H6E/H6E_Coding_Return_R1.zip.sha256). Commit `aad9697f5198595e0e346be88c018e08b9796252`. ZIP SHA-256 `b643a62fce56a891ce11513e17c099d8f3da7ac6bf7b383a6e33d8c2d64f8c07`.
+
+- **H6E_R1_BLOCKED / UNRESOLVED.** The package digest, return checksum and internal manifest agree. COPY_SCOPE in isolate.py lines 61 and 42 at 42.006 s. The failing line stages dapi_source or masked_dapi_path. The actual field and string are absent from the return. The R1 guard rejected an in-repository absolute path in a synthetic reproduction. No checkpoint, no optimization, no XYZ or outcome access. Do not resume v1 or R1. P0_UNTESTED=true.
+
+### 5.33.2 H6E R2 image path repair · 2026-12-26
+
+[Execution ZIP](./H6E/H6E_Coding_Execution_R2.zip) · [SHA-256](./H6E/H6E_Coding_Execution_R2.zip.sha256). Parent `aad9697f5198595e0e346be88c018e08b9796252`. SHA-256 `01034b946dcb50a814defad2ea4271b93920aa36185a3ac9deca1745bd024c16`.
+
+- Prepared, not executed. Only the three signed image fields can use an original-root absolute path matching the same cell and registered file. Copy, CCMP mask checks and DAPI loading use the same isolated files. Preserve the original manifest bytes, identity and hash checks. Verify all 28 cells and 84 images before starting long solves. No changes to physics, search, observation scores, veto diagnostic, held-out lock, thresholds, resource limits or primary verdict.
+- R1 COPY_SCOPE reproduced with synthetic inputs. Local R2 checks covered mixed path forms, invalid paths, 28 synthetic cell loads compared with the original loader, drift, checkpoint recovery, tampering, offline tests and 1,176 mock records. The server manifest and true images remain to be verified on site. Return only `H6E_Coding_Return_R2.zip` and its checksum under `transfer/H6E/`. No subsequent research stage or production change.
 
 ## 6. Agent and hardware protocol
 
