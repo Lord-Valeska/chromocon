@@ -1,6 +1,6 @@
 # Chromocon — Research status
 
-**Last updated:** 2026-12-26 | **Scope:** post-DAPI research handoff, not a new official scientific contract.
+**Last updated:** 2026-12-29 | **Scope:** post-DAPI research handoff, not a new official scientific contract.
 
 **Read first:** This file is the entry point for a new ChatGPT conversation or agent handoff. Read this file, then the specific pinned contracts or result members required for the current question. Do not load all historical chats, ZIPs, or source trees by default. Scientific changes and production adoption require user approval. Distinguish agent execution status, scientific verdict, and official release status.
 
@@ -41,8 +41,8 @@
 - **Dynamic constraints review (2026-12-21).** [H5B7E](./H5B7E/H5B7E_Review_CN.md), §5.27.1. Dynamic LP improved resolution. Neither H5B7D nor H5B7E improved the single moved Q4 point at final acceptance. No >3 μm row was targeted. The H5B8A suggestion in the original review was superseded.
 - **Initial competition review (2026-12-22).** [H6A](./H6A/H6A_Review_CN.md), §5.28.1. Execution accepted. INSUFFICIENT_TAIL_COVERAGE. All 14 H assignments matched STATIC. Three Q4 and zero GT3 points moved at final acceptance.
 - **Pilot review (2026-12-23).** [H6B](./H6B/H6B_Review_CN.md), §5.29.1. One 3.993 μm certified final centroid shift. Zero held-out points in six target windows. Joint and static assignments matched. INSUFFICIENT_TAIL_COVERAGE.
-- **Latest review (2026-12-26).** [H6E R1 return](./H6E/H6E_Coding_Return_R1.zip), §5.33.1. Blocked at image staging, no H or D solves and no held-out access.
-- **Engineering correction (2026-12-26).** [H6E R2](./H6E/H6E_Coding_Execution_R2.zip), §5.33.2. Prepared for a fresh run. The research question and all scientific gates remain as in §5.33.
+- **Latest review (2026-12-29).** [H6E R2](./H6E/H6E_R2_Review_CN.md), §5.33.3. H sealed, D blocked by isolated checkout drift. No held-out access. Large movements are verified, spatial accuracy remains unresolved.
+- **Approved task (2026-12-29).** [H6E R3](./H6E/H6E_Coding_Execution_R3.zip), §5.33.4. Reconstruct and independently recertify the exact R2 H bank, run D from scratch, lock predictions and score high-error held-out records including all globally vetoed H candidates. Awaiting server execution.
 - **Previous review (2026-12-24).** [H6C](./H6C/H6C_Review_CN.md), §5.30.1. Execution accepted, NO_ALLOCATION_CONTRAST. Of 39 core Q4 records, 11 moved and all worsened. All 8 moved GT3 records worsened. Pause expansion. See the newly approved directional test below.
 - **Standing user decision (2026-12-21).** Include held-out evaluation in every round. Freeze all predictions before opening measurements and report actual high-error changes in the same return. See §2.
 
@@ -714,6 +714,21 @@ The read-only audit used the [frozen H4AJ packages](https://github.com/Lord-Vale
 
 - Prepared, not executed. Only the three signed image fields can use an original-root absolute path matching the same cell and registered file. Copy, CCMP mask checks and DAPI loading use the same isolated files. Preserve the original manifest bytes, identity and hash checks. Verify all 28 cells and 84 images before starting long solves. No changes to physics, search, observation scores, veto diagnostic, held-out lock, thresholds, resource limits or primary verdict.
 - R1 COPY_SCOPE reproduced with synthetic inputs. Local R2 checks covered mixed path forms, invalid paths, 28 synthetic cell loads compared with the original loader, drift, checkpoint recovery, tampering, offline tests and 1,176 mock records. The server manifest and true images remain to be verified on site. Return only `H6E_Coding_Return_R2.zip` and its checksum under `transfer/H6E/`. No subsequent research stage or production change.
+
+### 5.33.3 H6E R2 return review · 2026-12-29
+
+[Chinese review](./H6E/H6E_R2_Review_CN.md) · [Return](./H6E/H6E_Coding_Return_R2.zip) · [Checksum](./H6E/H6E_Coding_Return_R2.zip.sha256) · [Return commit dbb2127](https://github.com/Lord-Valeska/chromocon/commit/dbb212738a73b8752881678e6c22af392443648f). SHA-256 `8bb579e225f1f7e47278a26a965ecc72f337d591ef190268c72212d27ee5f44f`. Execution release `cd62cd10dc362d9d4584c73ac2ef490674395165`.
+
+- H6E_R2_BLOCKED / UNRESOLVED. 263,752.64 s, CPU only. All 84 image checks passed. All 14 H groups sealed, 4 D groups committed. The post-group checks for D g04–g06 recorded 4,626 changed file entries in the isolated checkout. HEAD and index stayed fixed. Cause unknown. Never resume the blocked run. No final lock, no held-out XYZ or outcome tables, real_gain=UNTESTED, P0_UNTESTED=true.
+- Verified H receipts and 5,382 H LP event links including one rejected LP. The 53 independent interventions in 26 cells cover 62 core records. There were 1,834 certified advances and 459 bank entries. At the auxiliary core peak threshold of 3 μm, 103 of 121 candidates passed the global H test. Of 18 vetoed entries, five were locally positive and one was a TRUE first choice. Twelve of 13 remote TRUE winners passed. None of these counts measures actual error reduction.
+
+### 5.33.4 H6E R3 approved replay and evaluation · 2026-12-29
+
+[Execution](./H6E/H6E_Coding_Execution_R3.zip) · [Checksum](./H6E/H6E_Coding_Execution_R3.zip.sha256). Parent `dbb212738a73b8752881678e6c22af392443648f`. Execution SHA-256 `234026d84de4511f85581d9c4cb59e8bc95c2ea5eb04ccf68cd3f29dab16e8a3`. Fetch this package and the pinned R2 return with both sidecars. Server execution pending.
+
+- Diagnose the original isolated checkout read-only when its authenticated ledger is available. Build a new private write-protected input tree, verify the 4,188 inputs, regenerate the schedule and contact backgrounds, then replay only the sealed H evidence. Reconstruct every endpoint from Step0 and delta plus roundoff, verify absolute hashes and rerun strict CCMP physical certification. Recompute local scores, bank, TRUE/MATCH/GENERAL and null rankings, GL4/8 global H decisions and original LP evidence. Require identical H seal `90c585557b134fa1ac2f4f1c455da1ea4444d05fe6dadc338c89dea88f455132`. Any mismatch stops execution.
+- No new H search, no inherited D state. Recompute all 14 D groups with original gates and rollback. Score once after independent freeze. Prioritize GT4/GT5 at actual locus displacement ≥3 μm, also ≥2/4. Report gains and losses ≥2/3/4 μm for all H vetoes, vetoed TRUE winners, passed winners, paired opportunities, D preservation, delivered TRUE final gains, controls and off-target effects. The inherited unresolved LP precludes a favorable verdict under the unchanged numerical rule. Report all outcomes regardless.
+- Offline checks include R2 H prefix and bank replay, synthetic curve reconstruction, tampering and failed recertification, isolated input and image checks, checkpoint safeguards and synthetic 1,176-row evaluation. These do not replace server recertification. CPU only, up to three single-thread workers, 240 hours per R3 run, unchanged 30/24 s LP timing. Return only H6E_Coding_Return_R3.zip and its SHA-256 sidecar under transfer/H6E/. No next stage or production change.
 
 ## 6. Agent and hardware protocol
 
