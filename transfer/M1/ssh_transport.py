@@ -11,7 +11,7 @@ READY='transfer/M1/READY.json'
 BATCH=12
 HERE=Path(__file__).resolve().parent
 def git(repo,*args):
-    return subprocess.check_output(['git','-c','core.hooksPath=/dev/null','-c','core.autocrlf=false','-c','push.followTags=false','-c','pack.threads=2','-C',str(repo),*args])
+    return subprocess.check_output(['git','-c','core.hooksPath=/dev/null','-c','core.autocrlf=false','-c','push.followTags=false','-c','pack.threads=2','-c','pack.window=0','-c','pack.compression=1','-C',str(repo),*args])
 def head(repo):return git(repo,'rev-parse','HEAD').decode().strip()
 def remote(repo):
     row=git(repo,'ls-remote','--exit-code',SSH,REF).decode().split()
@@ -33,7 +33,7 @@ def push_files(repo,bundle,paths,msg):
     need(set(git(repo,'diff','--cached','--name-only','-z').decode().strip('\0').split('\0'))==set(paths),'STAGED')
     for path in paths:
         need(git(repo,'rev-parse',':'+path)==git(repo,'hash-object','--no-filters',str(bundle/Path(path).name)),'FILTERED')
-    git(repo,'commit','-q','-m',msg)
+    git(repo,'-c','gc.auto=0','commit','-q','-m',msg)
     git(repo,'push','--no-follow-tags','--no-recurse-submodules',SSH,'HEAD:'+REF)
     need(head(repo)==remote(repo),'PUSH_READBACK')
 def allowed_delta(repo,base,parts):
@@ -95,6 +95,7 @@ def start(root,work,top):
     need(shutil.disk_usage(work).free>total+2**30,'PACK_SPACE')
     checksum=v.pack(root,bundle,mf,extra)
     size=sum(f.stat().st_size for f in bundle.iterdir())
+    print("M1_PACKED_BYTES",size,flush=True)
     need(shutil.disk_usage(work).free>total+size*2+2**30,'REHEARSAL_SPACE')
     with tempfile.TemporaryDirectory(dir=work) as tmp:
         dest=Path(tmp)/'unpacked';dest.mkdir()
@@ -115,6 +116,7 @@ def pull(root,work,top):
     need(sha(f)==r['index_sha256'],'BAD_INDEX')
     extra=t.mread(f)['quarantine']
     need(digest(local.encode(extra))==r['quarantine_sha256'],'SIDECAR')
+    local.layout(root)
     local.official(root,installed=True)
     counts=v.restore(top/DIR,r['index_sha256'],root,work,root,work,extra)
     need(counts==(r['volumes'],r['files'],r['bytes']),'COUNT')

@@ -83,6 +83,7 @@ def restore(out,checksum,root,work,dest,side,extra):
         else:required+=n
     need(shutil.disk_usage(dest).free>required+2**30,'DEST_SPACE')
     extract(out,idx,dest,side)
+    print("M1_EVIDENCE_TARGET",local.restore_diff(extra,dest),flush=True)
     pins,_,images,raw,live=m.catalog(lambda k:m.git(root,'show',m.MAIN+':'+m.safe(k)),m.tree(root),work)
     m.fill(dest,pins,images,live)
     need(not (set(mf)&raw),'RAW')
