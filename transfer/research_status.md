@@ -1,6 +1,6 @@
 # Chromocon — Research status
 
-**Last updated:** 2026-12-29 | **Scope:** post-DAPI research handoff, not a new official scientific contract.
+**Last updated:** 2027-01-01 | **Scope:** post-DAPI research handoff, not a new official scientific contract.
 
 **Read first:** This file is the entry point for a new ChatGPT conversation or agent handoff. Read this file, then the specific pinned contracts or result members required for the current question. Do not load all historical chats, ZIPs, or source trees by default. Scientific changes and production adoption require user approval. Distinguish agent execution status, scientific verdict, and official release status.
 
@@ -8,6 +8,10 @@
 
 - Repository: `Lord-Valeska/chromocon`; default branch `main`; verified remote main HEAD `95682e82ab669b35b3ce7dcbc0f92258bb8667b1` (DAPI official baseline publication). CCMP predecessor `ed2e6cde56d2db9234a409fbe3e6a2b6f09074e6`.
 - CCMP is frozen; DAPI observation model is locked but not validated as a reconstruction improvement. DAPI remains mandatory. H-stage research does not change either official release.
+- **Current action (2027-01-01).** Research is paused during the instance migration. Await explicit clearance before H6F execution.
+- **Latest acceptance.** [H6E R3 review](./H6E/H6E_R3_Review_CN.md), §5.33.5. COMPLETE / LARGE_GAIN_NOT_SELECTED. Two core GT5 records had ≥4 μm improvement available. TRUE selected neither. Only one record could still achieve that threshold after common gates.
+- **Approved, on hold.** H6F, §5.34. Reuse the fixed R3 candidate bank and strict CCMP physics. Freeze predictions before held-out evaluation. No execution authorization until user release.
+
 - Latest full-cohort reconstruction: **H4AJ Resume**, return commit `1d3f7ad620c325a314dd8e26d412eb10976c7b88` on the original `transfer/h4aj-20261215` branch. `H4AJ_PARTIAL`, `science_status=NOT_DEMONSTRATED`, `official_parity=PASS`, `production_adoption=false`, `P0_UNTESTED=true`, `oracle=false`, `development_validation=true`.
 - All 28 cells passed baseline preflight; previous 10-cell prefix recertified, remaining 18 processed, 87 changes committed and frozen before evaluation (133 candidates passed all gates). Official autosomal held-out evaluation has 1,137 loci. H4AJ did not improve spatial reconstruction: Z-aware mean 1.7260433818 → 1.7263883958 μm (gain −0.0003450141 μm). Euclidean mean 1.7802481051 → 1.7805200206 μm.
 - **Research decision (2026-12-16).** H3C3 already established widespread first-order mobility and certified finite displacements at the tested sites. The proposed repeat genome-wide H4B1 mobility census is withdrawn. See section 3.1 for the original results and section 5 for the H4AJ audit. The open problems are choosing the correct single-cell conformation from feasible alternatives and achieving broader search coverage. The H4B1 theory review is complete. The H4B2 fixed-candidate experiment is complete. H4B3A theory, literature and synthetic checks reviewed with corrections. H4B3B and the subsequent H4B4 reviews are indexed below.
@@ -41,8 +45,6 @@
 - **Dynamic constraints review (2026-12-21).** [H5B7E](./H5B7E/H5B7E_Review_CN.md), §5.27.1. Dynamic LP improved resolution. Neither H5B7D nor H5B7E improved the single moved Q4 point at final acceptance. No >3 μm row was targeted. The H5B8A suggestion in the original review was superseded.
 - **Initial competition review (2026-12-22).** [H6A](./H6A/H6A_Review_CN.md), §5.28.1. Execution accepted. INSUFFICIENT_TAIL_COVERAGE. All 14 H assignments matched STATIC. Three Q4 and zero GT3 points moved at final acceptance.
 - **Pilot review (2026-12-23).** [H6B](./H6B/H6B_Review_CN.md), §5.29.1. One 3.993 μm certified final centroid shift. Zero held-out points in six target windows. Joint and static assignments matched. INSUFFICIENT_TAIL_COVERAGE.
-- **Latest review (2026-12-29).** [H6E R2](./H6E/H6E_R2_Review_CN.md), §5.33.3. H sealed, D blocked by isolated checkout drift. No held-out access. Large movements are verified, spatial accuracy remains unresolved.
-- **Approved task (2026-12-29).** [H6E R3](./H6E/H6E_Coding_Execution_R3.zip), §5.33.4. Reconstruct and independently recertify the exact R2 H bank, run D from scratch, lock predictions and score high-error held-out records including all globally vetoed H candidates. Awaiting server execution.
 - **Previous review (2026-12-24).** [H6C](./H6C/H6C_Review_CN.md), §5.30.1. Execution accepted, NO_ALLOCATION_CONTRAST. Of 39 core Q4 records, 11 moved and all worsened. All 8 moved GT3 records worsened. Pause expansion. See the newly approved directional test below.
 - **Standing user decision (2026-12-21).** Include held-out evaluation in every round. Freeze all predictions before opening measurements and report actual high-error changes in the same return. See §2.
 
@@ -724,11 +726,23 @@ The read-only audit used the [frozen H4AJ packages](https://github.com/Lord-Vale
 
 ### 5.33.4 H6E R3 approved replay and evaluation · 2026-12-29
 
-[Execution](./H6E/H6E_Coding_Execution_R3.zip) · [Checksum](./H6E/H6E_Coding_Execution_R3.zip.sha256). Parent `dbb212738a73b8752881678e6c22af392443648f`. Execution SHA-256 `234026d84de4511f85581d9c4cb59e8bc95c2ea5eb04ccf68cd3f29dab16e8a3`. Fetch this package and the pinned R2 return with both sidecars. Server execution pending.
+[Execution](./H6E/H6E_Coding_Execution_R3.zip) · [Checksum](./H6E/H6E_Coding_Execution_R3.zip.sha256). Parent `dbb212738a73b8752881678e6c22af392443648f`. Execution SHA-256 `234026d84de4511f85581d9c4cb59e8bc95c2ea5eb04ccf68cd3f29dab16e8a3`. Fetch this package and the pinned R2 return with both sidecars. Server execution completed. See §5.33.5.
 
 - Diagnose the original isolated checkout read-only when its authenticated ledger is available. Build a new private write-protected input tree, verify the 4,188 inputs, regenerate the schedule and contact backgrounds, then replay only the sealed H evidence. Reconstruct every endpoint from Step0 and delta plus roundoff, verify absolute hashes and rerun strict CCMP physical certification. Recompute local scores, bank, TRUE/MATCH/GENERAL and null rankings, GL4/8 global H decisions and original LP evidence. Require identical H seal `90c585557b134fa1ac2f4f1c455da1ea4444d05fe6dadc338c89dea88f455132`. Any mismatch stops execution.
 - No new H search, no inherited D state. Recompute all 14 D groups with original gates and rollback. Score once after independent freeze. Prioritize GT4/GT5 at actual locus displacement ≥3 μm, also ≥2/4. Report gains and losses ≥2/3/4 μm for all H vetoes, vetoed TRUE winners, passed winners, paired opportunities, D preservation, delivered TRUE final gains, controls and off-target effects. The inherited unresolved LP precludes a favorable verdict under the unchanged numerical rule. Report all outcomes regardless.
 - Offline checks include R2 H prefix and bank replay, synthetic curve reconstruction, tampering and failed recertification, isolated input and image checks, checkpoint safeguards and synthetic 1,176-row evaluation. These do not replace server recertification. CPU only, up to three single-thread workers, 240 hours per R3 run, unchanged 30/24 s LP timing. Return only H6E_Coding_Return_R3.zip and its SHA-256 sidecar under transfer/H6E/. No next stage or production change.
+
+### 5.33.5 H6E R3 independent review · 2027-01-01
+
+[Chinese review](./H6E/H6E_R3_Review_CN.md) · [Return](./H6E/H6E_Coding_Return_R3.zip) · [Checksum](./H6E/H6E_Coding_Return_R3.zip.sha256) · [Commit 156f7ab](https://github.com/Lord-Valeska/chromocon/commit/156f7ab840db666a00699471e07c082f1f3e5cb0). Return SHA-256 `06c1e5390ab3b2d2229760143570a4d70de05d9dc52e732c9be41f20a3666283`. Execution release `5e31712f20b1549d3204532f7bdf42de0891784f`.
+
+- H6E_R3_COMPLETE / LARGE_GAIN_NOT_SELECTED. All 14 H groups recertified from R2. All 459 D endpoints recomputed, 149 passed common gates. The 4,188 old pins matched. Drift affected file modes and change times. R3 completed all 28 checkpoints and 61 drift audits with independent post-lock evaluation. One unresolved H LP remains. Development diagnostics only, P0_UNTESTED=true.
+- GT4 core, 7 records in 7 cells. Of four records with ≥2 μm improvement available, none was chosen by TRUE. Mean Z-aware error rose from 7.328 to 8.212 μm. One globally vetoed option would have improved one record by 3.282 μm, but was not the TRUE winner. GT5 core, 5 records in 5 cells. Two records had globally passing options improving ≥4 μm. Both retained such an option after D and one after common final gates. TRUE missed both. GENERAL realized one. Worst TRUE final harm was 5.944 μm.
+- Across 1,137 autosomal held-out records, error rose from 1.72604 to 1.78078 μm. Six improved, 18 worsened, 11 worsened by ≥2 μm and none improved by ≥2 μm. Retain all strict physics and global gates. No production adoption.
+
+### 5.34 H6F approved design, on hold · 2027-01-01
+
+Reuse the exact 459 paired R3 candidates, all original physics, gates, rollback and timing evidence. Compare general propensity, specific partner information and independent support across partner chromosomes at controlled displacement. Only the post-lock evaluator identifies the two core GT5 records whose best bank H gain is ≥4 μm. Score selection, D retention and realized final gain separately. With the frozen bank and gates at most two can be recognized at H and one delivered at F. Report all harms and full-panel controls. The proposal is approved but execution is explicitly paused. No H6F run or agent launch.
 
 ## 6. Agent and hardware protocol
 
