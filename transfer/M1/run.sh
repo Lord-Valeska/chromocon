@@ -9,14 +9,18 @@ ROOT=/data/projects/VirtualGenome/chromocon
 URL=https://github.com/Lord-Valeska/chromocon.git
 SSH=git@github.com:Lord-Valeska/chromocon.git
 BRANCH=migration/brev-m1
-[[ $# == 1 && ( $1 == inspect || $1 == push || $1 == pull ) ]]
+[[ ( $# == 1 && ( $1 == inspect || $1 == push ) ) || ( $# == 3 && $1 == pull && $2 =~ ^[a-f0-9]{40}$ && $3 =~ ^[a-f0-9]{64}$ ) ]]
+export GIT_TERMINAL_PROMPT=0
 cd "$HERE"
 TOP=$(git rev-parse --show-toplevel)
 [[ "$TOP/transfer/M1" == "$HERE" && "$TOP" != "$ROOT" && "$TOP" != "$ROOT/"* ]]
 [[ $(git branch --show-current) == "$BRANCH" ]]
 [[ $(git remote get-url origin) == "$URL" || $(git remote get-url origin) == "$SSH" ]]
 [[ -z $(git status --porcelain) ]]
-if [[ $1 == pull ]]; then [[ -f READY.json ]]; else [[ ! -e READY.json ]]; fi
+if [[ $1 == pull ]]; then
+  [[ -f READY.json && $(git rev-parse HEAD) == "$2" ]]
+  echo "$3  READY.json" | sha256sum -c -
+else [[ ! -e READY.json ]]; fi
 PY=/data/envs/r6ga/bin/python
 if [[ ! -x "$PY" ]]; then PY=$(command -v python3); fi
 "$PY" -I -c 'import sys;assert sys.version_info >= (3,11)'
@@ -50,10 +54,6 @@ if [[ $1 != pull ]]; then
   "$PY" -B -s "$HERE/transfer.py" inspect
   if [[ $1 == inspect ]]; then exit 0; fi
 fi
-if ! gh api --hostname github.com repos/Lord-Valeska/chromocon --jq '.permissions.push' | grep -qx true; then
-  echo 'M1_DRAFT_AUTH_REQUIRED (authorized operator only, no secrets in chat)' >&2
-  exit 3
-fi
 if [[ $1 == pull && ! -e "$ROOT/.git" ]]; then
   if [[ ! -e "$ROOT" ]]; then
     git clone -q --branch main --single-branch "$URL" "$ROOT"
@@ -67,20 +67,4 @@ if [[ $1 == pull && ! -e "$ROOT/.git" ]]; then
   fi
 fi
 [[ $(git -C "$ROOT" rev-parse HEAD) == "$MAIN" ]]
-if [[ $1 == push ]]; then
-  "$PY" -B -s "$HERE/transfer.py" push
-  cd "$HERE"
-  [[ -z $(git status --porcelain) ]]
-  cp -n "$W/verified.json" READY.json
-  cmp READY.json "$W/verified.json"
-  git add -f -- READY.json
-  git commit -m 'Record M1 remote restore verification for Brev handoff' --only -- READY.json
-  git push "$SSH" "HEAD:refs/heads/$BRANCH"
-  git fetch -q "$SSH" "refs/heads/$BRANCH"
-  [[ $(git rev-parse FETCH_HEAD) == $(git rev-parse HEAD) ]]
-  git show FETCH_HEAD:transfer/M1/READY.json | cmp - "$W/verified.json"
-  echo "M1_REMOTE_VERIFIED $(git rev-parse HEAD) $(sha256sum READY.json | cut -d' ' -f1)"
-else
-  read -r rid digest < <("$PY" -I -c 'import json,sys; x=json.load(open(sys.argv[1]));print(int(x["release"]),x["ready_sha256"])' "$HERE/READY.json")
-  "$PY" -B -s "$HERE/transfer.py" pull "$rid" "$digest"
-fi
+exec "$PY" -B -s "$HERE/ssh_transport.py" "$@"
