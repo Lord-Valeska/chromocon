@@ -13,6 +13,7 @@ LINKS={'docs/Chromocon_Official_'+q+'_Contract_v1.0.md':'contracts/Chromocon_Off
        for q in ('Evaluation','Initialization','PreEM')}
 LINKS[ABS]='/data/projects/VirtualGenome/chromocon/'+DIFF
 STASH='stash0.git.patch'
+HISTORICAL_STASH='7ef7eb3f1018e025799d66ea7713ee616711ad12'
 NOTES=('states/step0/README.md','states/step0/batch1_verification.json')
 ALLOWED={RULE:'handoff.mdc.txt',DIFF:'dataset_contract_amendment.diff',STASH:STASH,
          NOTES[0]:'step0_README.md',NOTES[1]:'step0_batch1_verification.json'}
@@ -60,14 +61,38 @@ def layout(root):
             dest='docs/'+target
             need(dest in rows and read_entry(root,dest) is not None,'CONTRACT_TARGET')
     return rows,ix
+def historical_patch(root,tag,parents):
+    """Read the four trees by object ID. Do not consult today's ignore rules or index."""
+    need(tag==HISTORICAL_STASH,'STASH_ID')
+    base,index,untracked=parents
+    def only(ref,name):
+        entries=git(root,'--no-replace-objects','ls-tree','-z',ref).split(b'\0')
+        need(len(entries)==2 and not entries[-1],'STASH_SCOPE')
+        header,path=entries[0].split(b'\t',1)
+        mode,kind,oid=header.split()
+        need(path==name and kind==b'blob' and mode in (b'100644',b'100755'),'STASH_ENTRY')
+        return mode,oid
+    old,original=only(base,b'README.md')
+    _,staged=only(index,b'README.md')
+    new,current=only(tag,b'README.md')
+    need(original==staged==current and old==b'100644' and new==b'100755','STASH_README')
+    mode,oid=only(untracked,b'.gitignore')
+    data=git(root,'--no-replace-objects','cat-file','blob',oid.decode())
+    need(data==b'data/\n','STASH_IGNORE')
+    # Deterministic two-entry patch relative to the first commit. No commit metadata.
+    return (b'diff --git a/.gitignore b/.gitignore\nnew file mode '+mode+
+            b'\nindex '+b'0'*len(oid)+b'..'+oid+b'\n--- /dev/null\n+++ b/.gitignore\n@@ -0,0 +1 @@\n+'+data+
+            b'diff --git a/README.md b/README.md\nold mode '+old+b'\nnew mode '+new+b'\n')
+
 def stash_patch(root):
     ids=git(root,'stash','list','--format=%H').splitlines()
     if not ids:return None
     need(len(ids)==1,'STASH_COUNT')
     tag=ids[0].decode()
-    parents=git(root,'rev-list','--parents','-n','1',tag).decode().split()[1:]
+    headers=git(root,'--no-replace-objects','cat-file','commit',tag).split(b'\n\n',1)[0]
+    parents=[line[7:].decode() for line in headers.splitlines() if line.startswith(b'parent ')]
     need(len(parents) in (2,3),'STASH_PARENT')
-    if len(parents)==3:need(not git(root,'ls-tree','-r',parents[2]),'STASH_EXTRA')
+    if len(parents)==3:return historical_patch(root,tag,parents)
     base,index=parents[:2]
     # Only the reviewed two-file stash. No metadata, other files, ignored contents or commit message.
     opts=['diff','--no-ext-diff','--no-textconv','--no-renames']

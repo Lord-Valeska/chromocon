@@ -13,10 +13,36 @@ def test(tmp):
     g('init','-q','-b','main')
     def put(k,b):
         f=root/k;f.parent.mkdir(parents=True,exist_ok=True);f.write_bytes(b)
+    put('README.md',b'unchanged\n')
+    (root/'README.md').chmod(0o644)
+    g('add','README.md');g('commit','-qm','first')
+    (root/'README.md').chmod(0o755)
+    put('.gitignore',b'data/\n')
+    g('stash','push','-u','-qm','fixture')
+    tag=g('rev-parse','stash').decode().strip()
+    parents=g('rev-list','--parents','-n','1',tag).decode().split()[1:]
+    assert len(parents)==3 and g('diff','--name-only',parents[0],tag)==b'README.md\n'
+    assert g('show',parents[2]+':.gitignore')==b'data/\n'
+    rejected(lambda:L.stash_patch(root))  # fixture is not the pinned production ID
+    L.HISTORICAL_STASH=tag
+    def wrong_tree(files):
+        rows=[]
+        for name,mode,data in files:
+            oid=subprocess.check_output(['git','-C',root,'hash-object','-w','--stdin'],input=data).strip()
+            rows.append(mode+b' blob '+oid+b'\t'+name+b'\n')
+        return subprocess.check_output(['git','-C',root,'mktree'],input=b''.join(rows)).decode().strip()
+    item=(b'.gitignore',b'100644',b'data/\n')
+    for entries in [[item,(b'extra',b'100644',b'other')],[(b'.gitignore',b'100644',b'wrong\n')],
+                    [(b'.gitignore',b'120000',b'data/\n')]]:
+        wrong=wrong_tree(entries)
+        rejected(lambda:L.historical_patch(root,tag,parents[:2]+[wrong]))
+    wrong=wrong_tree([(b'README.md',b'100644',b'other')])
+    rejected(lambda:L.historical_patch(root,tag,[parents[0],wrong,parents[2]]))
     L.EXPECTED=M.digest(b'synthetic so')
     put(L.SO,b'synthetic so')
     put('configs/ccmp_toolchain_lock.json',json.dumps(dict(steric_so=L.EXPECTED)).encode())
-    put(L.RULE,b'baseline');put('.gitignore',b'/reports/\n/states/\n');put('README.md',b'unchanged\n')
+    official=b'/reports/\n/states/\n#'.ljust(1309,b'x')+b'\n'
+    put(L.RULE,b'baseline');put('.gitignore',official)
     for k,target in L.LINKS.items():
         f=root/k;f.parent.mkdir(parents=True,exist_ok=True);f.symlink_to(target)
         if k!=L.ABS:put('docs/'+target,b'contract')
@@ -25,9 +51,6 @@ def test(tmp):
     M.MAIN=g('rev-parse','HEAD').decode().strip()
     assert len(M.tree(root))==513
     assert L.collect(root)[1]['absolute_target']=='MISSING_ON_SOURCE'
-    put('.gitignore',b'/reports/\n/states/\nscratch/\n')
-    (root/'README.md').chmod(0o755)
-    g('stash','push','-qm','scratch')
     put(L.DIFF,b'diff --git a/file b/file\n')
     for k in L.NOTES:put(k,b'safe note\n')
     for k in [L.SO]+['f'+str(i) for i in range(226)]:(root/k).chmod(0o777)
@@ -44,6 +67,22 @@ def test(tmp):
     h=L.quarantine(x,work)
     target=tmp/'restore';target.mkdir()
     assert L.quarantine(x,target)==h
+    assert stats['stash']=='ISOLATED' and L.collect(root)[0]==x
+    patch=target/'quarantine'/L.STASH
+    assert patch.read_bytes()==(work/'quarantine'/L.STASH).read_bytes()
+    # Check patch semantics in a separate disposable checkout of the synthetic first commit.
+    scratch=tmp/'synthetic-first'
+    g('clone','--no-local','-q',str(root),str(scratch))
+    def check(*a):return subprocess.check_output(['git','-C',scratch,'-c','core.fileMode=true',*a])
+    check('checkout','-q','--detach',parents[0])
+    check('apply','--check',str(patch));check('apply','--index',str(patch))
+    assert check('diff','--cached','--name-only')==b'.gitignore\nREADME.md\n'
+    for name,ref in [('.gitignore',parents[2]),('README.md',tag)]:
+        mode,kind,oid=g('ls-tree',ref,name).split(b'\t',1)[0].split()
+        assert kind==b'blob' and check('ls-files','-s',name).split()[:2]==[mode,oid]
+    assert (scratch/'.gitignore').read_bytes()==b'data/\n'
+    assert (root/'.gitignore').read_bytes()==official and g('stash','list','--format=%H').splitlines()==[tag.encode()]
+    assert not (target/'.gitignore').exists()
     assert L.restore_diff(x,target)=='VERIFIED' and (target/L.DIFF).read_bytes()==(root/L.DIFF).read_bytes()
     (target/L.DIFF).write_text('conflict')
     rejected(lambda:L.restore_diff(x,target))
@@ -54,7 +93,8 @@ def test(tmp):
     f.unlink();f.write_text(L.LINKS[L.ABS]);rejected(lambda:L.collect(root))
     f.unlink();f.symlink_to(L.LINKS[L.ABS])
     z=root/'README.md';z.unlink();z.symlink_to(root/L.DIFF);rejected(lambda:L.collect(root))
-    print('M1_R3_LAYOUT_PASS 513 509 4 227 1')
+    print('M1_R4_LAYOUT_PASS 513 509 4 227 1')
+    print('M1_R4_STASH_PASS 3 6 1310 ISOLATED')
 if __name__=='__main__':
     if not __debug__:raise SystemExit('requires assertions')
     for k in list(os.environ):
