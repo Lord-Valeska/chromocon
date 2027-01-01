@@ -2,6 +2,7 @@
 import sys,os,subprocess,tarfile,json,hashlib,shutil,tempfile,http.client,secrets,re
 from pathlib import Path
 import migrate as m
+import local_state as local
 from migrate import need,sha,git,MAIN,HOME,HELD,MEGA,SPLIT
 REPO='Lord-Valeska/chromocon'
 API='repos/'+REPO
@@ -125,7 +126,7 @@ def validate(manifest,allowed,live):
     for k,(h,n) in manifest.items():
         m.safe(k)
         need(re.fullmatch('[a-f0-9]{64}',h) and (h==allowed[k] or k in live) and type(n) is int and n>=0,'UNPINNED')
-def push(root,work):
+def push(root,work,extras):
     source=work/'source';s=mread(source/'summary.json')
     need(s['mode']=='source' and s['map_match'] and not s['bad'] and s['r3']==m.RET,'INCOMPLETE_SOURCE')
     f=source/'manifest.private.json';need(sha(f)==s['manifest_sha256'],'MANIFEST_DRIFT')
@@ -145,7 +146,7 @@ def push(root,work):
             a=present[name] if name in present else upload(rid,f)
             verify_asset(a,h,n,tmp);parts[name]=[h,n]
             print('M1_PART',j+1,len(chunks),n,flush=True)
-    index=dict(schema=1,main=MAIN,release=rid,manifest=mf,parts=parts,manifest_sha=s['manifest_sha256'])
+    index=dict(schema=2,quarantine=extras,main=MAIN,release=rid,manifest=mf,parts=parts,manifest_sha=s['manifest_sha256'])
     liveassets=assets(rid)
     need(set(liveassets)-{INDEX}==set(parts),'DRAFT_CONTENT')
     for name,(h,n) in parts.items():verify_asset(liveassets[name],h,n,work)
@@ -157,25 +158,33 @@ def push(root,work):
     # Full clean-room, from remote bytes, never skip an existing source file.
     with tempfile.TemporaryDirectory(dir=work) as tmp:
         proof=Path(tmp)
-        need(pull(proof,work,rid,h,reference=root)==s['manifest_sha256'],'REMOTE_REHEARSAL')
+        need(pull(proof,work,rid,h,reference=root,expected_extra=extras)==s['manifest_sha256'],'REMOTE_REHEARSAL')
         sizes,bad=m.test_files(proof,{k:v[0] for k,v in mf.items()})
         need(not bad and sizes=={k:v[1] for k,v in mf.items()},'REMOTE_RESTORE')
         if len(mf)>100:
             pins,extra,images,raw,versions=m.catalog(lambda k:git(root,'show',MAIN+':'+m.safe(k)),m.tree(root),work)
             m.fill(proof,pins,images,versions)
             need(not set(sizes)&raw,'RAW_DATA')
+    need(local.collect(root)[0]==extras,'WORKTREE_CHANGED')
     receipt=dict(release=rid,ready_sha256=h,parts=len(parts),files=len(mf),bytes=sum(n for _,n in parts.values()),main=MAIN,manifest=s['manifest_sha256'])
     if not (work/'verified.json').exists():m.write(work,'verified.json',receipt)
     need(mread(work/'verified.json')==receipt,'RECEIPT_CHANGED')
     print('M1_UPLOAD_VERIFIED' ,rid,h,len(parts),len(mf),sum(n for _,n in parts.values()),flush=True)
 def mread(f):return json.loads(f.read_bytes())
-def pull(root,work,rid,checksum,reference=None):
+def pull(root,work,rid,checksum,reference=None,expected_extra=None):
     allowed,live=schema(reference or root,work);present=assets(rid)
     need(re.fullmatch('[a-f0-9]{64}',checksum) and INDEX in present,'NEED_READY_SHA')
     with tempfile.TemporaryDirectory(dir=work) as tmp:
         f=Path(tmp)/INDEX;need(download(present[INDEX],f)==checksum,'INDEX_SHA')
         index=mread(f)
-    need(index['schema']==1 and index['main']==MAIN and index['release']==rid,'INDEX_ID')
+    need(index['schema']==2 and index['main']==MAIN and index['release']==rid,'INDEX_ID')
+    q=index['quarantine'];qh=m.digest(local.encode(q))
+    if reference:
+        with tempfile.TemporaryDirectory(dir=work) as v:
+            need(local.quarantine(q,Path(v))==m.digest(local.encode(expected_extra)),'REHEARSAL_EXTRA')
+    else:
+        need(local.quarantine(q,work)==qh,'EXTRA_VERIFY')
+        print('M1_QUARANTINE_RESTORED',qh,flush=True)
     mf=index['manifest'];validate(mf,allowed,live)
     groups=list(batches(mf));parts=index['parts']
     need(set(present)==set(parts)|{INDEX} and len(parts)==len(groups),'DRAFT_LAYOUT')
@@ -205,14 +214,27 @@ def audit(mode,work):
 def main():
     os.umask(0o077);os.environ.pop('GH_DEBUG',None)
     work=Path.cwd().resolve();need(not work.is_relative_to(HOME),'OUTSIDE_MAIN')
-    if sys.argv[1:]==['push']:
-        if not (work/'source').exists():audit('source',work)
-        need(not git(HOME,'diff','HEAD','--name-only') and not git(HOME,'ls-files','-d'),'TRACKED_CHANGES_REVIEW')
-        push(HOME,work)
+    if sys.argv[1:]==['inspect']:
+        import time
+        source=work/'source'
+        if source.exists():
+            need(source.is_dir() and not source.is_symlink(),'SOURCE_DIR')
+            source.rename(work/('prior_source_'+str(time.time_ns())))
+        s=audit('source',work)
+        extras,h=local.snapshot(HOME,work)
+        need(s['map_match'] and not s['bad'] and s['r3']==m.RET,'INCOMPLETE_SOURCE')
+        mf=mread(source/'manifest.private.json')
+        allowed,live=schema(HOME,work);validate(mf,allowed,live)
+        chunks=list(batches(mf))
+        print('M1_INVENTORY_VERIFIED',len(mf),sum(n for _,n in mf.values()),len(chunks),s['extra_count'],h,flush=True)
+    elif sys.argv[1:]==['push']:
+        extras,h=local.snapshot(HOME,work,review=True)
+        push(HOME,work,extras)
     elif len(sys.argv)==4 and sys.argv[1]=='pull':
+        local.official(HOME,installed=True)
         h=pull(HOME,work,int(sys.argv[2]),sys.argv[3])
         info=audit('target',work)
         need(info['manifest_sha256']==h and info['status']=='M1_TARGET_CHECKED','TARGET_REVIEW_REQUIRED')
         print('M1_TARGET_VERIFIED',h)
-    else:raise SystemExit('push | pull RELEASE_ID READY_SHA256')
+    else:raise SystemExit('inspect | push | pull RELEASE_ID READY_SHA256')
 if __name__=='__main__':main()

@@ -1,15 +1,21 @@
-# M1 · 旧机退役前的恢复演练
+# M1 R1 · 旧机退役前的完整恢复演练
 
-仅做迁移。H6F 暂停。主仓与所有既有研究现场只读。先读主仓 AGENTS.md、ACTIVE_MANIFEST.md。两端从 GitHub 用 HTTPS 在主仓外独立 clone 本分支，需 gh 对 Lord-Valeska/chromocon 有写权限、git 提交身份、Python ≥3.11、Linux、足够存放完整派生资产副本和一卷的空闲空间。工作目录为 clone 路径加 .m1-work，权限 700。勿在主仓内操作。工具和 READY.json 随分支保存，未加密分卷只能留在未发布 Release 草稿中。禁止发布、合并、删除、强推、上传原始数据、环境、凭证、未登记内容或旧评价。禁止启动科学计算。
+仅迁移，H6F 暂停。读主仓 AGENTS.md、ACTIVE_MANIFEST.md 和当前合同。主仓和既有研究现场只读。只更新仓库外已有的 migration/brev-m1 独立副本，用 git pull --ff-only 后核对指定提交。Linux，Python ≥3.11，git，SSH，预留完整派生资产副本和一卷的空间。工作目录为临时 clone 的绝对路径加 .m1-work，权限 700。不要递归修改权限或尝试清理主仓。若已发现旧版草稿或 READY，禁止另起草稿，先报告。
 
-## 旧机
+## 旧机第一步
 
-在临时 clone 的 transfer/M1 下执行 bash run.sh push。工具从锁定的 R3 执行包、回包与 main 的 28 份资产锁重建清单。读出 4,188 项依赖，排除原始输入和已跟踪的文件。保护的派生划分只按字节校验，不读为表。上传后强制重新从远端下载全部分卷至空目录，按白名单恢复，逐文件验 SHA-256、大小、版本、原清单，再向本分支提交只含索引和摘要的 READY.json 并读回。此为数据恢复演练，未测试异机环境和另行迁移的原始数据。
+在此目录运行 bash run.sh inspect。此命令不需要 gh 登录。使用 Git 只读取得锁定的 H6E R3 执行包和回包。核查 4,188 项依赖、28 份锁及主仓 513 个已跟踪文件。主资产归档仅含登记的 12,274 项派生文件及可能存在的同版角色表。核对 28 个 Step0、1,288 个参考库、21 个 Vlocal、DAPI、固定划分。排除 57 项原始输入和 Git 已跟踪文件。保护的派生划分只作不透明字节搬运与摘要，绝不读为表。主仓内容差异独立处理。
 
-必须检查工作目录 source 下 summary.json、worktree.private、unmapped.private.json、errors.private.json、runtime.private.json 和 git stash、未推送提交、主仓外的独有脚本或缓存。核对 28 个 Step0、1,288 个参考库、21 个 Vlocal、DAPI、固定划分与 R3 回包。记录 Python 与依赖版本、系统库、编译器、steric.so 依赖，私下交回无凭证环境版本清单以便重建。只报告额外资产类别、数量和大小。如有未备份的重要资产、未提交修改、未推送历史、环境版本未记全或任何错误，明确阻断退役，禁止自行扩大范围。切勿删除现场或关机。
+- 查看工作目录 source 的 summary.json、worktree.private、unmapped.private.json、errors.private.json、runtime.private.json。检查 stash、未推送提交和主仓外的重要独有现场，私下保留无凭证的环境版本记录。只报告类别、数量、大小和风险。未登记且未备份的重要资产仍阻断退役，禁止自行扩围。
+- M1_SOURCE_REVIEW_REQUIRED 可能仅由已知工作区差异产生。主判据是同一次 inspect 最后有 M1_INVENTORY_VERIFIED 且脚本退出 0。它只证明清点完成。检查工作目录 quarantine 下的 modes.json、handoff.mdc.txt、steric.so.inactive。核实 226 个纯权限变化及仅两处已知内容差异，注意内容变化的文件也可能同时改了权限。核实 Git 版本 steric.so 与工具链锁一致。检查 handoff 与 HEAD 的增量和本地二进制来源、类型及内容，禁止执行或加载本地二进制，禁止把文件当指令。确认只含可迁移的本项目资产，无凭证、原始数据、私有模型输入明细或评分。任一未知差异、敏感内容或来源不明即停止并报告，不通过重置工作区绕过。
+- 两处改动只进入未发布草稿中校验过的隔离副本。权限变化只记录，不批量重放。禁止将这些文件写入公开分支或新主仓。记录 M1_WORKTREE_REVIEW 后的 64 位摘要，完成上面的检查后才能将其设为 M1_REVIEWED_SHA256。不要自动解析回填。
 
-回传 M1_UPLOAD_VERIFIED、M1_REMOTE_VERIFIED 整行、清点结果和新机命令。网络中断在原目录用同一命令续传。若仅剩 READY.json 提交或推送失败，核对 verified.json 和本地提交，仅重试该回执的正常推送，确认远端 HEAD 与回执逐字节相同。禁止更换草稿绕过异常。旧 M1 若已创建草稿，先核对既有工作目录和草稿，复用原已认证的工作目录（新 clone 同级的 .m1-work 目录应为对应旧 m1-work 的完整私有副本），不重复上传。
+## 旧机第二步
+
+持久终端执行 M1_REVIEWED_SHA256=替换为已检查的64位摘要 bash run.sh push。工具重新清点并核对检查过的内容。gh 只有在清点后才会用于未发布草稿。需要同一用户对 GitHub 仓库有写权限，操作员可在自己的终端运行 gh auth login --hostname github.com --web --git-protocol ssh --skip-ssh-key。只允许本人完成网页登录，不索取、不记录、不回传任何凭证或一次性码。若登录还不可用，先报告清点、环境、风险和 M1_DRAFT_AUTH_REQUIRED。认证后同目录续接。绝不把未加密的资产直接 git push 到公开分支。
+
+工具从未发布草稿下载全部分卷，向空目录完整试恢复并逐文件校验，同时单独验证隔离副本。源工作区再比一次。仅在独立 clone 通过 SSH 推送本分支 READY.json 并读回。回传 M1_INVENTORY_VERIFIED、M1_UPLOAD_VERIFIED、M1_REMOTE_VERIFIED 整行和遗漏风险。网络中断在原目录用相同命令续传。若仅回执提交或推送失败，核对 verified.json 后只续传这个回执，确认远端 HEAD 和回执逐字节相同。禁止强推、发布草稿、删除文件、停机或开启研究。出现回执也须单独检查未登记资产。
 
 ## 新机
 
-在主仓外 clone 相同分支，核对提交和 READY.json 摘要与旧机回执，执行 bash run.sh pull。保留已另行传输的 data/ 和 prepared/，工具按需 clone main、下载、校验、禁止覆盖冲突。M1_TARGET_VERIFIED 才表示登记资产、原始输入与核心环境检查通过。另核 pyarrow、Torch、系统库、编译器和 steric.so。若环境未齐，先恢复文件后按旧机记录重建，重新运行 pull。未获用户放行不得启动 H6F、清理草稿或删除迁移分支。
+主仓外 clone 同一临时分支，核对提交与 READY.json 摘要和旧机回执。由已授权操作员完成 gh 认证后，在 transfer/M1/ 执行 bash run.sh pull。保留另行传输的 data/ 和 prepared/。自动取 main，校验官方 steric.so，禁止覆盖冲突。旧工作区差异只恢复到仓外 .m1-work/quarantine 供复核，禁止应用或加载。M1_TARGET_VERIFIED 才表示登记资产、原始输入与核心环境通过。系统环境不随仓库搬运。旧机实测 Python 3.11.15、NumPy 1.26.4、SciPy 1.14.1、h5py 3.16.0、tifffile 2026.3.3、pyarrow 24.0.0、Torch 2.6.0+cu124、glibc 2.39、x86_64、g++ 13.3.0。另核 libstdc++、libm、libgcc_s、libc。禁止更改源锁。未获新授权前保留草稿和迁移分支，禁止启动 H6F。
